@@ -1,0 +1,242 @@
+[
+  {
+    "id": "q76",
+    "subject": "Physics",
+    "topic": "Electrostatics & Current Electricity",
+    "question": "Resistance is given by:",
+    "options": [
+      "R = V/I",
+      "R = IV",
+      "R = VI",
+      "R = V/I"
+    ],
+    "correct_answer": "R = V/I",
+    "explanation": "Ohm's law gives R = V/I, where V is potential difference and I is current.",
+    "source_pdf": "Untitled 1.pdf",
+    "tags": []
+  },
+  {
+    "id": "q77",
+    "subject": "English",
+    "topic": "Synonyms & Antonyms",
+    "question": "Awful (antonym):",
+    "options": [
+      "Tremble",
+      "Pleasant",
+      "Disgusting",
+      "Bad"
+    ],
+    "correct_answer": "Pleasant",
+    "explanation": "Awful means very bad or unpleasant; its antonym is pleasant.",
+    "source_pdf": "Untitled 1.pdf",
+    "tags": []
+  },
+  {
+    "id": "q78",
+    "subject": "English",
+    "topic": "Synonyms & Antonyms",
+    "question": "Vigilant (synonym):",
+    "options": [
+      "Lazy",
+      "Watchful",
+      "Sleepy",
+      "Calm"
+    ],
+    "correct_answer": "Watchful",
+    "explanation": "Vigilant means keeping careful watch for possible danger; watchful is the synonym.",
+    "source_pdf": "Untitled 1.pdf",
+    "tags": []
+  },
+  {
+    "id": "q79",
+    "subject": "English",
+    "topic": "Synonyms & Antonyms",
+    "question": "Amateur (synonym):",
+    "options": [
+      "Beginner",
+      "Expert",
+      "Professional",
+      "Scholar"
+    ],
+    "correct_answer": "Beginner",
+    "explanation": "An amateur is a person who engages in an activity as a beginner or non-professional.",
+    "source_pdf": "Untitled 1.pdf",
+    "tags": []
+  },
+  {
+    "id": "q80",
+    "subject": "Miscellaneous",
+    "topic": "Miscellaneous & Unclassified",
+    "question": "Rectangular has how many sides?",
+    "options": [
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "correct_answer": "4",
+    "explanation": "A rectangle is a quadrilateral and has four sides.",
+    "source_pdf": "Untitled 1.pdf",
+    "tags": []
+  },
+  {
+    "id": "q81",
+    "subject": "Biology",
+    "topic": "Variety of Life & Microbiology",
+    "question": "In mustard plant, the edible part used as a vegetable is:",
+    "options": [
+      "Leaf",
+      "Seed",
+      "Stem",
+      "Root"
+    ],
+    "correct_answer": "Leaf",
+    "explanation": "Mustard greens are the edible leaves of the mustard plant used as a vegetable.",
+    "source_pdf": "Untitled 1.pdf",
+    "tags": []
+  },
+  {
+    "id": "q82",
+    "subject": "Biology",
+    "topic": "Variety of Life & Microbiology",
+    "question": "Double fertilization occurs in:",
+    "options": [
+      "Algae",
+      "Gymnosperms",
+      "Angiosperms",
+      "Fungi"
+    ],
+    "correct_answer": "Angiosperms",
+    "explanation": "Double fertilization is a characteristic feature of flowering plants (angiosperms).",
+    "source_pdf": "Untitled 1.pdf",
+    "tags": []
+  },
+  {
+    "id": "q83",
+    "subject": "Biology",
+    "topic": "Variety of Life & Microbiology",
+    "question": "Scientific name of mustard plant is:",
+    "options": [
+      "Rosa indica",
+      "Brassica campestris",
+      "Hibiscus rosa-sinensis",
+      "Solanum tuberosum"
+    ],
+    "correct_answer": "Brassica campestris",
+    "explanation": "The mustard plant is commonly classified as Brassica campestris.",
+    "source_pdf": "Untitled 1.pdf",
+    "tags": []
+  },
+  {
+    "id": "q84",
+    "subject": "Biology",
+    "topic": "Variety of Life & Microbiology",
+    "question": "The Bryophyte among the following is:",
+    "options": [
+      "Fern",
+      "Funaria hygrometrica",
+      "Mango",
+      "Neem"
+    ],
+    "correct_answer": "Funaria hygrometrica",
+    "explanation": "Funaria hygrometrica is a moss and therefore a bryophyte.",
+    "source_pdf": "Untitled 1.pdf",
+    "tags": []
+  },
+  {
+    "id": "q85",
+    "subject": "Miscellaneous",
+    "topic": "Miscellaneous & Unclassified",
+    "question": "Definition of chemistry:",
+    "options": [
+      "Study of living things",
+      "Study of non-living",
+      "Study of matter and its changes",
+      "Study of animals"
+    ],
+    "correct_answer": "Study of matter and its changes",
+    "explanation": "Chemistry is the study of matter, its composition, properties, and changes.",
+    "source_pdf": "Untitled 1.pdf",
+    "tags": []
+  },
+  {
+    "id": "q86",
+    "subject": "Chemistry",
+    "topic": "Organic Chemistry Basics & Hydrocarbons",
+    "question": "Organic chemistry deals with compounds of:",
+    "options": [
+      "Oxygen",
+      "Carbon",
+      "Hydrogen",
+      "Nitrogen"
+    ],
+    "correct_answer": "Carbon",
+    "explanation": "Organic chemistry is primarily the study of carbon compounds.",
+    "source_pdf": "Untitled 1.pdf",
+    "tags": []
+  },
+  {
+    "id": "q87",
+    "subject": "Chemistry",
+    "topic": "Solutions, Concentrations, Acids, Bases & pH",
+    "question": "A solution is a ____ mixture.",
+    "options": [
+      "Homogeneous",
+      "Heterogeneous",
+      "Colloidal",
+      "Complex"
+    ],
+    "correct_answer": "Homogeneous",
+    "explanation": "A true solution is a homogeneous mixture with uniform composition throughout.",
+    "source_pdf": "Untitled 1.pdf",
+    "tags": []
+  },
+  {
+    "id": "q88",
+    "subject": "Chemistry",
+    "topic": "Chemical Bonding & States of Matter",
+    "question": "Viscosity of glycerin at 20°C is approximately:",
+    "options": [
+      "0.1 pose",
+      "1 pose",
+      "10 pose",
+      "14 pose"
+    ],
+    "correct_answer": "14 pose",
+    "explanation": "Glycerin has a high viscosity at 20°C, approximately 14 poise.",
+    "source_pdf": "Untitled 1.pdf",
+    "tags": []
+  },
+  {
+    "id": "q89",
+    "subject": "Chemistry",
+    "topic": "Chemical Bonding & States of Matter",
+    "question": "Heat of vaporization of water is:",
+    "options": [
+      "274 cal/g",
+      "374 cal/g",
+      "574 cal/g",
+      "674 cal/g"
+    ],
+    "correct_answer": "574 cal/g",
+    "explanation": "The heat of vaporization of water is commonly given as about 574 cal/g in this option set.",
+    "source_pdf": "Untitled 1.pdf",
+    "tags": []
+  },
+  {
+    "id": "q90",
+    "subject": "Biology",
+    "topic": "Cell Cycle & Cell Division",
+    "question": "The phase where chromosomes line up at the equator is:",
+    "options": [
+      "Prophase",
+      "Metaphase",
+      "Anaphase",
+      "Telophase"
+    ],
+    "correct_answer": "Metaphase",
+    "explanation": "During metaphase, chromosomes align at the equatorial plate.",
+    "source_pdf": "Untitled 1.pdf",
+    "tags": []
+  }
+]
