@@ -1,0 +1,53 @@
+[
+  {
+    "id": "q2",
+    "orig_id": "q77",
+    "subject": "English",
+    "topic": "Synonyms & Antonyms",
+    "question": "Awful (antonym):",
+    "options": [
+      "Tremble",
+      "Pleasant",
+      "Disgusting",
+      "Bad"
+    ],
+    "correct_answer": "Pleasant",
+    "explanation": "Awful means very bad or unpleasant; its antonym is pleasant.",
+    "source_pdf": "Untitled 1.pdf",
+    "tags": []
+  },
+  {
+    "id": "q3",
+    "orig_id": "q78",
+    "subject": "English",
+    "topic": "Synonyms & Antonyms",
+    "question": "Vigilant (synonym):",
+    "options": [
+      "Lazy",
+      "Watchful",
+      "Sleepy",
+      "Calm"
+    ],
+    "correct_answer": "Watchful",
+    "explanation": "Vigilant means keeping careful watch for possible danger; watchful is the synonym.",
+    "source_pdf": "Untitled 1.pdf",
+    "tags": []
+  },
+  {
+    "id": "q4",
+    "orig_id": "q79",
+    "subject": "English",
+    "topic": "Synonyms & Antonyms",
+    "question": "Amateur (synonym):",
+    "options": [
+      "Beginner",
+      "Expert",
+      "Professional",
+      "Scholar"
+    ],
+    "correct_answer": "Beginner",
+    "explanation": "An amateur is a person who engages in an activity as a beginner or non-professional.",
+    "source_pdf": "Untitled 1.pdf",
+    "tags": []
+  }
+]

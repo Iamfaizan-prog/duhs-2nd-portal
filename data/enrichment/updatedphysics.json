@@ -1,0 +1,2011 @@
+[
+  {
+    "id": "q63",
+    "verified_answer": "Electric charge",
+    "explanation": "Time, length, and mass are base quantities; electric charge is derived from current × time.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q64",
+    "verified_answer": "Velocity",
+    "explanation": "Speed is the magnitude of velocity.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q65",
+    "verified_answer": "Particle physics",
+    "explanation": "Particle physics deals with subatomic particles.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q66",
+    "verified_answer": "Uniform velocity",
+    "explanation": "Equal distances in equal time intervals means uniform speed; if motion is along a straight line, it is uniform velocity.",
+    "answer_status": "verified",
+    "confidence": "medium"
+  },
+  {
+    "id": "q67",
+    "verified_answer": "X-rays",
+    "explanation": "0.33 nm = 3.3 Å, which lies in the X-ray region.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q68",
+    "verified_answer": "Radio waves",
+    "explanation": "Radio waves have the lowest frequency among the listed electromagnetic waves.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q69",
+    "verified_answer": "MLT⁻²",
+    "explanation": "Force = mass × acceleration, so dimensions are M·L·T⁻².",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q70",
+    "verified_answer": "Newton meter",
+    "explanation": "Torque is force × perpendicular distance, so its SI unit is newton meter.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q78",
+    "verified_answer": "Kelvin",
+    "explanation": "The SI unit of thermodynamic temperature is kelvin.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q82",
+    "verified_answer": "0°C",
+    "explanation": "Water freezes at 0°C at standard atmospheric pressure.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q83",
+    "verified_answer": "Electron",
+    "explanation": "The electron has a negative charge.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q86",
+    "verified_answer": "3 × 10⁸ m/s",
+    "explanation": "The speed of light in vacuum is approximately 3 × 10⁸ m/s.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q88",
+    "verified_answer": "Pascal",
+    "explanation": "The SI unit of pressure is pascal.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q89",
+    "verified_answer": "Nucleus",
+    "explanation": "The center of an atom is the nucleus.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q92",
+    "verified_answer": "Ammeter",
+    "explanation": "An ammeter measures electric current.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q93",
+    "verified_answer": "Kinetic energy",
+    "explanation": "Energy possessed by a moving body is kinetic energy.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q95",
+    "verified_answer": "Friction",
+    "explanation": "Friction opposes relative motion.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q98",
+    "verified_answer": "Charles’ Law",
+    "explanation": "Charles’ law states V/T = constant at constant pressure.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q99",
+    "verified_answer": "Neutron",
+    "explanation": "The neutron has no electric charge.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q104",
+    "verified_answer": "Thermometer",
+    "explanation": "A thermometer measures temperature.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q106",
+    "verified_answer": "Coulomb",
+    "explanation": "The SI unit of electric charge is coulomb.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q107",
+    "verified_answer": "Density",
+    "explanation": "Density is mass per unit volume.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q109",
+    "verified_answer": "Increases",
+    "explanation": "Assuming the question asks the effect of a dielectric on capacitance, inserting a dielectric increases capacitance.",
+    "answer_status": "verified",
+    "confidence": "medium"
+  },
+  {
+    "id": "q110",
+    "verified_answer": "Half life",
+    "explanation": "Half-life is the time for half of a radioactive sample to decay.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q111",
+    "verified_answer": "Annihilation of matter",
+    "explanation": "Electron–positron annihilation converts matter into photons.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q112",
+    "verified_answer": "Interference of light",
+    "explanation": "Interference demonstrates the wave nature of light.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q114",
+    "verified_answer": "Constant",
+    "explanation": "Kinematic equations for uniform acceleration apply when acceleration is constant.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q115",
+    "verified_answer": "Maximum",
+    "explanation": "In SHM, potential energy is maximum at extreme positions.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q116",
+    "verified_answer": "Zero",
+    "explanation": "A constant current produces no change in magnetic flux, so induced emf is zero.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q117",
+    "verified_answer": "Specific heat of substance",
+    "explanation": "The principle of heat exchange is used to determine specific heat capacity.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q118",
+    "verified_answer": "Same as car",
+    "explanation": "By Newton’s third law, the force on the fly equals the force on the car in magnitude.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q119",
+    "verified_answer": "400–700 nm",
+    "explanation": "Visible light is approximately 400–700 nm.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q120",
+    "verified_answer": "22.22%",
+    "explanation": "T₁ = 450 K, T₂ = 350 K; η = 1 − 350/450 = 22.22%.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q121",
+    "verified_answer": "Diffraction of light",
+    "explanation": "Bending of light around obstacles is diffraction.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q122",
+    "verified_answer": "Less than constituents",
+    "explanation": "The nucleus has less mass than its separated constituents due to binding energy.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q123",
+    "verified_answer": "Independent of origin location",
+    "explanation": "A couple has zero resultant force, so its moment is independent of the origin.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q124",
+    "verified_answer": "Electromagnetic waves",
+    "explanation": "Electromagnetic waves do not require a material medium.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q125",
+    "verified_answer": "Radioactivity",
+    "explanation": "Radioactivity is the natural decay of unstable heavy nuclides.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q126",
+    "verified_answer": "Rectification",
+    "explanation": "A PN junction diode converts AC to DC by rectification.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q127",
+    "verified_answer": "Remains constant",
+    "explanation": "Beta emission changes atomic number but leaves mass number unchanged.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q128",
+    "verified_answer": "Number of protons",
+    "explanation": "Atomic number Z is the number of protons.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q130",
+    "verified_answer": "Decreasing",
+    "explanation": "Resistance is inversely proportional to cross-sectional area.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q131",
+    "verified_answer": "41",
+    "explanation": "The motion equation is missing, so the value cannot be independently verified. Flagged for manual review.",
+    "answer_status": "manual_review",
+    "confidence": "low"
+  },
+  {
+    "id": "q132",
+    "verified_answer": "Work function",
+    "explanation": "The minimum energy needed to eject an electron is the work function.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q133",
+    "verified_answer": "Decreasing pressure",
+    "explanation": "At constant temperature, gas volume increases when pressure decreases.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q135",
+    "verified_answer": "Doping",
+    "explanation": "Adding impurities to semiconductors is doping.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q136",
+    "verified_answer": "Motional E.M.F",
+    "explanation": "Moving a conductor in a magnetic field produces motional emf.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q138",
+    "verified_answer": "1200 C",
+    "explanation": "Q = It = 2 A × 600 s = 1200 C.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q139",
+    "verified_answer": "Radioactivity",
+    "explanation": "Radioactive elements emit invisible ionizing radiations.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q193",
+    "verified_answer": "Joule",
+    "explanation": "The SI unit of energy/work is joule.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q194",
+    "verified_answer": "Ampere",
+    "explanation": "The SI unit of electric current is ampere.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q195",
+    "verified_answer": "10⁻⁶ second",
+    "explanation": "One microsecond is 10⁻⁶ s.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q204",
+    "verified_answer": "Ampere",
+    "explanation": "The SI unit of current is ampere.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q205",
+    "verified_answer": "Joule",
+    "explanation": "The SI unit of work/energy is joule.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q206",
+    "verified_answer": "10⁻⁶ s",
+    "explanation": "One microsecond equals 10⁻⁶ s.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q207",
+    "verified_answer": "Scalar quantity",
+    "explanation": "Speed is a scalar quantity.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q208",
+    "verified_answer": "Newton",
+    "explanation": "Force is measured in newtons.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q209",
+    "verified_answer": "Watt",
+    "explanation": "Power is measured in watts.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q210",
+    "verified_answer": "Force × distance",
+    "explanation": "Work is force times distance in the direction of force.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q211",
+    "verified_answer": "Ammeter",
+    "explanation": "An ammeter measures electric current.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q212",
+    "verified_answer": "V = IR",
+    "explanation": "Ohm’s law gives potential difference V = IR.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q213",
+    "verified_answer": "Power",
+    "explanation": "Power is the rate of doing work.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q215",
+    "verified_answer": "Steel",
+    "explanation": "Sound travels fastest in solids; steel is the solid option.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q216",
+    "verified_answer": "Distance",
+    "explanation": "A light-year is the distance light travels in one year.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q217",
+    "verified_answer": "Nucleus",
+    "explanation": "The center of an atom is the nucleus.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q218",
+    "verified_answer": "Ohm",
+    "explanation": "The SI unit of resistance is ohm.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q219",
+    "verified_answer": "Negative",
+    "explanation": "An electron has negative charge.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q220",
+    "verified_answer": "Kinetic energy",
+    "explanation": "A moving object possesses kinetic energy.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q221",
+    "verified_answer": "Echo",
+    "explanation": "Reflection of sound is heard as an echo.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q222",
+    "verified_answer": "Voltmeter",
+    "explanation": "A voltmeter measures potential difference.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q223",
+    "verified_answer": "746 watts",
+    "explanation": "1 horsepower ≈ 746 W.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q277",
+    "verified_answer": "Joule",
+    "explanation": "The SI unit of work is joule.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q278",
+    "verified_answer": "Gravitational mass",
+    "explanation": "In F = ma, m is inertial mass, not gravitational mass. No correct option is present; flagged for manual review.",
+    "answer_status": "manual_review",
+    "confidence": "low"
+  },
+  {
+    "id": "q281",
+    "verified_answer": "m/s²",
+    "explanation": "Acceleration is measured in m/s².",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q286",
+    "verified_answer": "Dot product",
+    "explanation": "The dot product of two vectors is a scalar.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q288",
+    "verified_answer": "10⁵ N/m²",
+    "explanation": "1 dyne/cm² = 0.1 N/m², so 10⁶ dyne/cm² = 10⁵ N/m².",
+    "answer_status": "corrected",
+    "confidence": "high"
+  },
+  {
+    "id": "q291",
+    "verified_answer": "Heat",
+    "explanation": "Joule is the SI unit of energy and also used for heat; both Heat and Energy are defensible. Flagged for manual review.",
+    "answer_status": "manual_review",
+    "confidence": "low"
+  },
+  {
+    "id": "q292",
+    "verified_answer": "Kelvin",
+    "explanation": "The SI unit of temperature is kelvin.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q293",
+    "verified_answer": "Weber",
+    "explanation": "The SI unit of magnetic flux is weber.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q295",
+    "verified_answer": "Instantaneous speed",
+    "explanation": "A speedometer measures instantaneous speed.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q300",
+    "verified_answer": "386 m/s",
+    "explanation": "The speed of sound in air at about 100°C is approximately 386 m/s.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q302",
+    "verified_answer": "Pressure",
+    "explanation": "Pascal is the SI unit of pressure.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q304",
+    "verified_answer": "Measuring wavelength",
+    "explanation": "A diffraction grating is used to measure wavelength.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q305",
+    "verified_answer": "Heat and work",
+    "explanation": "Thermodynamics deals mainly with heat, work, and energy transformations.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q306",
+    "verified_answer": "1 Å",
+    "explanation": "Electron microscopes have resolution around 0.1 nm, i.e. about 1 Å.",
+    "answer_status": "corrected",
+    "confidence": "medium"
+  },
+  {
+    "id": "q307",
+    "verified_answer": "Inertial mass",
+    "explanation": "Mass in Newton’s second law is inertial mass.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q308",
+    "verified_answer": "Vector",
+    "explanation": "Momentum has both magnitude and direction, so it is a vector.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q315",
+    "verified_answer": "Momentum",
+    "explanation": "Momentum is the only vector quantity among the options.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q316",
+    "verified_answer": "Zero",
+    "explanation": "Constant speed in a straight line means zero acceleration.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q317",
+    "verified_answer": "Gravity",
+    "explanation": "Earth’s atmosphere is held by gravity.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q323",
+    "verified_answer": "574 cal/g",
+    "explanation": "The standard latent heat of vaporization of water is about 540 cal/g; 574 cal/g is not the standard value. Flagged for manual review.",
+    "answer_status": "manual_review",
+    "confidence": "low"
+  },
+  {
+    "id": "q324",
+    "verified_answer": "10^5 \\, \\text{N/m}^2",
+    "explanation": "1 dyne/cm² = 0.1 N/m², so 10⁶ dyne/cm² = 10⁵ N/m².",
+    "answer_status": "corrected",
+    "confidence": "high"
+  },
+  {
+    "id": "q325",
+    "verified_answer": "386 m/s",
+    "explanation": "The speed of sound in air at about 100°C is approximately 386 m/s.",
+    "answer_status": "corrected",
+    "confidence": "high"
+  },
+  {
+    "id": "q327",
+    "verified_answer": "Quantity that can be measured",
+    "explanation": "A physical quantity is a measurable quantity.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q328",
+    "verified_answer": "Length",
+    "explanation": "Length is a physical quantity; love, anger, and beauty are not.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q329",
+    "verified_answer": "7",
+    "explanation": "There are seven SI base quantities.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q330",
+    "verified_answer": "metre",
+    "explanation": "The SI unit of length is metre.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q331",
+    "verified_answer": "kilogram",
+    "explanation": "The SI unit of mass is kilogram.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q332",
+    "verified_answer": "second",
+    "explanation": "The SI unit of time is second.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q333",
+    "verified_answer": "Ampere",
+    "explanation": "The SI unit of electric current is ampere.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q334",
+    "verified_answer": "Mole",
+    "explanation": "The SI unit of amount of substance is mole.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q335",
+    "verified_answer": "Candela",
+    "explanation": "The SI unit of luminous intensity is candela.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q336",
+    "verified_answer": "m",
+    "explanation": "The symbol for metre is m.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q337",
+    "verified_answer": "kg",
+    "explanation": "The symbol for kilogram is kg.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q338",
+    "verified_answer": "s",
+    "explanation": "The symbol for second is s.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q339",
+    "verified_answer": "K",
+    "explanation": "The symbol for kelvin is K.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q340",
+    "verified_answer": "A",
+    "explanation": "The symbol for ampere is A.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q341",
+    "verified_answer": "mol",
+    "explanation": "The symbol for mole is mol.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q342",
+    "verified_answer": "cd",
+    "explanation": "The symbol for candela is cd.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q343",
+    "verified_answer": "Force",
+    "explanation": "Force is a derived quantity, not a base quantity.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q344",
+    "verified_answer": "Temperature",
+    "explanation": "Temperature is a base quantity.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q345",
+    "verified_answer": "International System of Units",
+    "explanation": "SI stands for International System of Units.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q346",
+    "verified_answer": "7",
+    "explanation": "There are seven SI base units.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q347",
+    "verified_answer": "Temperature",
+    "explanation": "A thermometer measures temperature.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q348",
+    "verified_answer": "Current",
+    "explanation": "An ammeter measures current.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q349",
+    "verified_answer": "Time",
+    "explanation": "A stopwatch measures time.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q350",
+    "verified_answer": "Mass",
+    "explanation": "A balance measures mass.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q351",
+    "verified_answer": "Length",
+    "explanation": "A metre rule measures length.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q352",
+    "verified_answer": "Temperature",
+    "explanation": "Kelvin is the unit of temperature.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q353",
+    "verified_answer": "Current",
+    "explanation": "Ampere is the unit of electric current.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q354",
+    "verified_answer": "Amount of Substance",
+    "explanation": "Mole is the unit of amount of substance.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q355",
+    "verified_answer": "Luminous Intensity",
+    "explanation": "Candela is the unit of luminous intensity.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q356",
+    "verified_answer": "Base Quantities",
+    "explanation": "Length, mass, and time are base quantities.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q357",
+    "verified_answer": "Physical Quantity",
+    "explanation": "A measurable quantity expressed numerically is a physical quantity.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q358",
+    "verified_answer": "Happiness",
+    "explanation": "Happiness is not a physical quantity.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q359",
+    "verified_answer": "centimetre",
+    "explanation": "The CGS unit of length is centimetre.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q360",
+    "verified_answer": "gram",
+    "explanation": "The CGS unit of mass is gram.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q361",
+    "verified_answer": "100 cm",
+    "explanation": "1 metre = 100 cm.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q362",
+    "verified_answer": "1000 g",
+    "explanation": "1 kg = 1000 g.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q363",
+    "verified_answer": "60 s",
+    "explanation": "1 minute = 60 s.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q364",
+    "verified_answer": "3600 s",
+    "explanation": "1 hour = 3600 s.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q365",
+    "verified_answer": "Vernier Calipers",
+    "explanation": "Vernier calipers are more precise than a metre rule or tape for small lengths.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q366",
+    "verified_answer": "Units made by combining base units",
+    "explanation": "Derived units are formed from base units.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q367",
+    "verified_answer": "Derived Quantity",
+    "explanation": "Area is a derived quantity.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q368",
+    "verified_answer": "m2",
+    "explanation": "The SI unit of area is m².",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q369",
+    "verified_answer": "Length × Breadth",
+    "explanation": "Area of a rectangle is length × breadth.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q370",
+    "verified_answer": "m3",
+    "explanation": "The SI unit of volume is m³.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q371",
+    "verified_answer": "Length × Breadth × Height",
+    "explanation": "Volume of a rectangular solid is length × breadth × height.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q372",
+    "verified_answer": "m/s",
+    "explanation": "The SI unit of speed is m/s.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q373",
+    "verified_answer": "Distance / Time",
+    "explanation": "Speed = distance/time.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q374",
+    "verified_answer": "m/s",
+    "explanation": "The SI unit of velocity is m/s.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q375",
+    "verified_answer": "m/s2",
+    "explanation": "The SI unit of acceleration is m/s².",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q376",
+    "verified_answer": "Velocity / Time",
+    "explanation": "Acceleration is change in velocity per unit time; the option means velocity/time.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q377",
+    "verified_answer": "Newton",
+    "explanation": "The SI unit of force is newton.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q378",
+    "verified_answer": "kg m/s2",
+    "explanation": "1 N = 1 kg·m/s².",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q379",
+    "verified_answer": "Mass × Acceleration",
+    "explanation": "Force = mass × acceleration.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q380",
+    "verified_answer": "Joule",
+    "explanation": "The SI unit of work is joule.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q381",
+    "verified_answer": "Force × Distance",
+    "explanation": "Work = force × distance.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q382",
+    "verified_answer": "Joule",
+    "explanation": "The SI unit of energy is joule.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q383",
+    "verified_answer": "Watt",
+    "explanation": "The SI unit of power is watt.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q384",
+    "verified_answer": "Work / Time",
+    "explanation": "Power = work/time.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q385",
+    "verified_answer": "Pascal",
+    "explanation": "The SI unit of pressure is pascal.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q386",
+    "verified_answer": "Force / Area",
+    "explanation": "Pressure = force/area.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q387",
+    "verified_answer": "kg/m3",
+    "explanation": "The SI unit of density is kg/m³.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q388",
+    "verified_answer": "Mass / Volume",
+    "explanation": "Density = mass/volume.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q389",
+    "verified_answer": "kg m/s",
+    "explanation": "The SI unit of momentum is kg·m/s.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q390",
+    "verified_answer": "Mass × Velocity",
+    "explanation": "Momentum = mass × velocity.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q391",
+    "verified_answer": "1 / Time Period",
+    "explanation": "Frequency = 1/period.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q392",
+    "verified_answer": "Coulomb (C)",
+    "explanation": "The SI unit of charge is coulomb.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q393",
+    "verified_answer": "Volt (V)",
+    "explanation": "The SI unit of potential difference is volt.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q394",
+    "verified_answer": "Ohm (Ω)",
+    "explanation": "The SI unit of resistance is ohm.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q395",
+    "verified_answer": "Newton",
+    "explanation": "Newton is a derived unit.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q396",
+    "verified_answer": "Kelvin",
+    "explanation": "Kelvin is a base unit, not derived.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q397",
+    "verified_answer": "Work",
+    "explanation": "Joule is the unit of work/energy.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q398",
+    "verified_answer": "Power",
+    "explanation": "Watt is the unit of power.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q399",
+    "verified_answer": "Pressure",
+    "explanation": "Pascal is the unit of pressure.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q400",
+    "verified_answer": "Force",
+    "explanation": "Newton is the unit of force.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q401",
+    "verified_answer": "1 N × 1 m",
+    "explanation": "1 J = 1 N × 1 m.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q402",
+    "verified_answer": "1 J / 1 s",
+    "explanation": "1 W = 1 J/s.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q403",
+    "verified_answer": "1 N / 1 m2",
+    "explanation": "1 Pa = 1 N/m².",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q404",
+    "verified_answer": "Newton metre (N m)",
+    "explanation": "The unit of torque is newton metre.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q405",
+    "verified_answer": "N s",
+    "explanation": "Impulse = force × time, so unit is N·s.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q406",
+    "verified_answer": "Force",
+    "explanation": "kg·m/s² is the unit of force.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q407",
+    "verified_answer": "Energy",
+    "explanation": "kg·m²/s² is the unit of energy.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q408",
+    "verified_answer": "Density",
+    "explanation": "kg/m³ is the unit of density.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q409",
+    "verified_answer": "Acceleration",
+    "explanation": "m/s² is the unit of acceleration.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q411",
+    "verified_answer": "θ = S / r",
+    "explanation": "Angle in radians = arc length/radius.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q412",
+    "verified_answer": "Arc Length",
+    "explanation": "In θ = S/r, S is arc length.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q413",
+    "verified_answer": "Radius",
+    "explanation": "In θ = S/r, r is radius.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q414",
+    "verified_answer": "1 Radian",
+    "explanation": "If S = r, θ = 1 radian.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q415",
+    "verified_answer": "57.3°",
+    "explanation": "1 radian ≈ 57.3°.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q416",
+    "verified_answer": "2π Radian",
+    "explanation": "A full circle is 2π radians.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q417",
+    "verified_answer": "360°",
+    "explanation": "A full circle is 360°.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q418",
+    "verified_answer": "180° = π Radian",
+    "explanation": "A half circle is 180° or π radians.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q419",
+    "verified_answer": "π/2 Radian",
+    "explanation": "A quarter circle is π/2 radians.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q420",
+    "verified_answer": "π/2 Radian",
+    "explanation": "90° = π/2 radians.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q421",
+    "verified_answer": "π Radian",
+    "explanation": "180° = π radians.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q422",
+    "verified_answer": "2π Radian",
+    "explanation": "360° = 2π radians.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q423",
+    "verified_answer": "Dimensionless",
+    "explanation": "Radian is a ratio of lengths, so it is dimensionless.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q424",
+    "verified_answer": "Because m / m cancel",
+    "explanation": "Radian = arc length/radius, so length units cancel.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q425",
+    "verified_answer": "2D / Circle",
+    "explanation": "Radian is used for plane angles in 2D/circular geometry.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q426",
+    "verified_answer": "1 Radian",
+    "explanation": "θ = S/r = 2/2 = 1 radian.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q427",
+    "verified_answer": "2 Radian",
+    "explanation": "θ = 4/2 = 2 radians.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q428",
+    "verified_answer": "2 Radian",
+    "explanation": "θ = 6/3 = 2 radians.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q429",
+    "verified_answer": "0.5 Radian",
+    "explanation": "θ = 2/4 = 0.5 radian.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q430",
+    "verified_answer": "1 Radian",
+    "explanation": "1 radian ≈ 57.3°, which is larger than 1°.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q431",
+    "verified_answer": "3.14",
+    "explanation": "π ≈ 3.14.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q432",
+    "verified_answer": "360°",
+    "explanation": "2π radians = 360°.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q433",
+    "verified_answer": "Solid Angle",
+    "explanation": "Steradian is the unit of solid angle.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q434",
+    "verified_answer": "Angle",
+    "explanation": "θ is the symbol for angle.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q435",
+    "verified_answer": "S = r θ",
+    "explanation": "Arc length S = rθ.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q436",
+    "verified_answer": "r = S / θ",
+    "explanation": "From θ = S/r, r = S/θ.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q437",
+    "verified_answer": "10 m",
+    "explanation": "S = rθ = 5 × 2 = 10 m.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q438",
+    "verified_answer": "π / 180",
+    "explanation": "1° = π/180 radians.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q439",
+    "verified_answer": "180 / π",
+    "explanation": "1 radian = 180/π degrees.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q440",
+    "verified_answer": "Radian",
+    "explanation": "Radian is the supplementary unit for plane angle.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q441",
+    "verified_answer": "Steradian",
+    "explanation": "Steradian is the supplementary unit for solid angle.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q442",
+    "verified_answer": "Radian",
+    "explanation": "The angle whose arc equals radius is 1 radian.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q443",
+    "verified_answer": "3π/2 Radian",
+    "explanation": "270° = 3π/2 radians.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q444",
+    "verified_answer": "Word added before unit to make it large or small",
+    "explanation": "A prefix is added before a unit to indicate a multiple or fraction.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q445",
+    "verified_answer": "Before unit",
+    "explanation": "Prefixes are written before the unit.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q446",
+    "verified_answer": "103",
+    "explanation": "Kilo means 10³; the option is printed as 103.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q447",
+    "verified_answer": "1000 m",
+    "explanation": "1 km = 1000 m.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q448",
+    "verified_answer": "k",
+    "explanation": "The symbol for kilo is k.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q449",
+    "verified_answer": "106",
+    "explanation": "Mega means 10⁶; option printed as 106.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q450",
+    "verified_answer": "M",
+    "explanation": "The symbol for mega is M.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q451",
+    "verified_answer": "109",
+    "explanation": "Giga means 10⁹; option printed as 109.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q452",
+    "verified_answer": "G",
+    "explanation": "The symbol for giga is G.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q453",
+    "verified_answer": "1012",
+    "explanation": "Tera means 10¹²; option printed as 1012.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q454",
+    "verified_answer": "10−3",
+    "explanation": "Milli means 10⁻³.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q455",
+    "verified_answer": "m",
+    "explanation": "The symbol for milli is m.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q456",
+    "verified_answer": "10−6",
+    "explanation": "Micro means 10⁻⁶.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q457",
+    "verified_answer": "µ",
+    "explanation": "The symbol for micro is µ.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q458",
+    "verified_answer": "10−9",
+    "explanation": "Nano means 10⁻⁹.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q459",
+    "verified_answer": "n",
+    "explanation": "The symbol for nano is n.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q460",
+    "verified_answer": "10−12",
+    "explanation": "Pico means 10⁻¹².",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q461",
+    "verified_answer": "0.001 m",
+    "explanation": "1 mm = 0.001 m.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q462",
+    "verified_answer": "10−6 m",
+    "explanation": "1 micrometre = 10⁻⁶ m.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q464",
+    "verified_answer": "106 m",
+    "explanation": "1 megametre = 10⁶ m.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q465",
+    "verified_answer": "109 m",
+    "explanation": "1 gigametre = 10⁹ m.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q466",
+    "verified_answer": "10−3 g",
+    "explanation": "1 mg = 10⁻³ g.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q467",
+    "verified_answer": "10−6 g",
+    "explanation": "1 µg = 10⁻⁶ g.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q468",
+    "verified_answer": "Giga",
+    "explanation": "Giga is the largest prefix among the options.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q469",
+    "verified_answer": "Nano",
+    "explanation": "Nano is the smallest prefix among the options.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q470",
+    "verified_answer": "10−1",
+    "explanation": "Deci means 10⁻¹.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q471",
+    "verified_answer": "10−2",
+    "explanation": "Centi means 10⁻².",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q472",
+    "verified_answer": "101",
+    "explanation": "Deca means 10¹; option printed as 101.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q473",
+    "verified_answer": "102",
+    "explanation": "Hecto means 10²; option printed as 102.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q474",
+    "verified_answer": "0.01 m",
+    "explanation": "1 cm = 0.01 m.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q475",
+    "verified_answer": "0.1 m",
+    "explanation": "1 dm = 0.1 m.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q476",
+    "verified_answer": "Large or small",
+    "explanation": "Prefixes can make a unit larger or smaller.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q477",
+    "verified_answer": "To make numbers easy",
+    "explanation": "Prefixes make very large or small numbers easier to express.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q478",
+    "verified_answer": "2000 m",
+    "explanation": "2 km = 2000 m.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q479",
+    "verified_answer": "0.003 m",
+    "explanation": "3 mm = 0.003 m.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q480",
+    "verified_answer": "5 × 10−6 m",
+    "explanation": "5 µm = 5 × 10⁻⁶ m.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q481",
+    "verified_answer": "109 bytes",
+    "explanation": "1 GB = 10⁹ bytes in SI decimal usage.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q482",
+    "verified_answer": "106 bytes",
+    "explanation": "1 MB = 10⁶ bytes.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q483",
+    "verified_answer": "Giga > Mega > Kilo > Milli",
+    "explanation": "This is the correct decreasing order of prefixes.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q484",
+    "verified_answer": "Kilometre",
+    "explanation": "Kilo + metre = kilometre.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q485",
+    "verified_answer": "Millimetre",
+    "explanation": "Milli + metre = millimetre.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q486",
+    "verified_answer": "Nanometre",
+    "explanation": "Nano + metre = nanometre.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q487",
+    "verified_answer": "Microsecond",
+    "explanation": "Micro + second = microsecond.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q488",
+    "verified_answer": "N × 10n",
+    "explanation": "Scientific notation is N × 10ⁿ; option printed as N × 10n.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q489",
+    "verified_answer": "1 and 10",
+    "explanation": "In scientific notation, N is between 1 and 10.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q490",
+    "verified_answer": "2.5 × 103",
+    "explanation": "2500 = 2.5 × 10³.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q491",
+    "verified_answer": "1 × 10−3",
+    "explanation": "0.001 = 1 × 10⁻³.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q492",
+    "verified_answer": "1 × 103",
+    "explanation": "1000 = 1 × 10³.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q493",
+    "verified_answer": "5 × 104",
+    "explanation": "50000 = 5 × 10⁴.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q495",
+    "verified_answer": "To write very large or small numbers in short form",
+    "explanation": "Scientific notation is used to express very large or small numbers compactly.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q496",
+    "verified_answer": "Positive",
+    "explanation": "For large numbers, the power of 10 is positive.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q497",
+    "verified_answer": "Negative",
+    "explanation": "For small numbers, the power of 10 is negative.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q498",
+    "verified_answer": "1 × 102",
+    "explanation": "100 = 1 × 10².",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q499",
+    "verified_answer": "1 × 101",
+    "explanation": "10 = 1 × 10¹.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q500",
+    "verified_answer": "1 × 100",
+    "explanation": "1 = 1 × 10⁰.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q501",
+    "verified_answer": "1 × 10−1",
+    "explanation": "0.1 = 1 × 10⁻¹.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q502",
+    "verified_answer": "1 × 10−2",
+    "explanation": "0.01 = 1 × 10⁻².",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q503",
+    "verified_answer": "3 × 103",
+    "explanation": "3000 = 3 × 10³.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q504",
+    "verified_answer": "4.5 × 104",
+    "explanation": "45000 = 4.5 × 10⁴.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q505",
+    "verified_answer": "5 × 10−4",
+    "explanation": "0.0005 = 5 × 10⁻⁴.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q506",
+    "verified_answer": "1 × 10−7",
+    "explanation": "0.0000001 = 1 × 10⁻⁷.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q507",
+    "verified_answer": "6 × 106",
+    "explanation": "6000000 = 6 × 10⁶.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q508",
+    "verified_answer": "2 × 10−3",
+    "explanation": "0.002 = 2 × 10⁻³.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q509",
+    "verified_answer": "25 × 102",
+    "explanation": "25 × 10² is not proper scientific notation because 25 is not between 1 and 10.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q510",
+    "verified_answer": "1.5 × 103",
+    "explanation": "1.5 × 10³ is valid scientific notation.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q511",
+    "verified_answer": "2500",
+    "explanation": "2.5 × 10³ = 2500.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q512",
+    "verified_answer": "0.0012",
+    "explanation": "1.2 × 10⁻³ = 0.0012.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q513",
+    "verified_answer": "6.02 × 1023",
+    "explanation": "Avogadro number is 6.02 × 10²³.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q514",
+    "verified_answer": "3 × 108 m/s",
+    "explanation": "300000000 m/s = 3 × 10⁸ m/s.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q515",
+    "verified_answer": "9.11 × 10−31 kg",
+    "explanation": "Electron mass is approximately 9.11 × 10⁻³¹ kg.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q516",
+    "verified_answer": "Positive",
+    "explanation": "Moving the decimal left gives a positive power of 10.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q517",
+    "verified_answer": "Negative",
+    "explanation": "Moving the decimal right gives a negative power of 10.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q518",
+    "verified_answer": "7.5 × 103",
+    "explanation": "7500 = 7.5 × 10³.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q519",
+    "verified_answer": "2.5 × 10−4",
+    "explanation": "0.00025 = 2.5 × 10⁻⁴.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q520",
+    "verified_answer": "1.2 × 105",
+    "explanation": "120000 = 1.2 × 10⁵, not 1.2 × 10⁴.",
+    "answer_status": "corrected",
+    "confidence": "high"
+  },
+  {
+    "id": "q521",
+    "verified_answer": "V/T = constant",
+    "explanation": "Charles’ law states V/T is constant at constant pressure.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q522",
+    "verified_answer": "Chemical",
+    "explanation": "Energy stored in food is chemical energy.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q523",
+    "verified_answer": "Hydrogen",
+    "explanation": "Hydrogen has the least density among the listed gases.",
+    "answer_status": "verified",
+    "confidence": "high"
+  }
+]

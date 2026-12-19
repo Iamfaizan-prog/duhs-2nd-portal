@@ -1,0 +1,128 @@
+[
+  {
+    "id": "q61",
+    "verified_answer": "Ester",
+    "explanation": "Alcohol + carboxylic acid gives an ester via esterification.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q62",
+    "verified_answer": "NH₄Cl",
+    "explanation": "NH₃ + HCl → NH₄Cl, ammonium chloride.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q71",
+    "verified_answer": "V/T = constant",
+    "explanation": "Charles’ law states volume is directly proportional to absolute temperature at constant pressure.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q72",
+    "verified_answer": "Number of neutrons",
+    "explanation": "Isotopes have the same atomic number but different neutron numbers.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q73",
+    "verified_answer": "Polymorphous",
+    "explanation": "A substance existing in more than one crystalline form is polymorphous.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q74",
+    "verified_answer": "Decreases",
+    "explanation": "Ionization energy decreases down a group as atomic size increases and valence electrons are farther from the nucleus.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q75",
+    "verified_answer": "Cation",
+    "explanation": "Al³⁺ is a positively charged ion, hence a cation.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q76",
+    "verified_answer": "Two immiscible substances",
+    "explanation": "Filter paper is used to separate an insoluble solid from a liquid; none of the options exactly matches. Existing option is retained but flagged for manual review.",
+    "answer_status": "manual_review",
+    "confidence": "low"
+  },
+  {
+    "id": "q77",
+    "verified_answer": "Sodium carbonate",
+    "explanation": "Washing soda is sodium carbonate, commonly Na₂CO₃·10H₂O.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q79",
+    "verified_answer": "Fermentation",
+    "explanation": "Fermentation converts sugars into alcohol.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q80",
+    "verified_answer": "Air",
+    "explanation": "Air is a homogeneous mixture of gases.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q81",
+    "verified_answer": "Oxygen",
+    "explanation": "Atomic number 8 identifies oxygen.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q84",
+    "verified_answer": "Nitrogen",
+    "explanation": "Nitrogen is the main component of air, about 78% by volume.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q85",
+    "verified_answer": "Protons",
+    "explanation": "Atomic number equals the number of protons in the nucleus.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q87",
+    "verified_answer": "Hydrogen",
+    "explanation": "Hydrogen has the lowest molar mass among the listed gases, so it has the least density under comparable conditions.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q90",
+    "verified_answer": "Hydrogen",
+    "explanation": "Hydrogen is the most abundant element in the universe.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q91",
+    "verified_answer": "Na",
+    "explanation": "The chemical symbol of sodium is Na.",
+    "answer_status": "verified",
+    "confidence": "high"
+  },
+  {
+    "id": "q94",
+    "verified_answer": "Gaining or losing electrons",
+    "explanation": "A neutral atom becomes an ion by gaining or losing electrons.",
+    "answer_status": "verified",
+    "confidence": "high"
+  }
+]

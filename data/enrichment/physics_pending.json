@@ -1,0 +1,4020 @@
+[
+  {
+    "id": "q63",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "Which of the following is not a fundamental quantity?",
+    "options": [
+      "Time",
+      "Electric charge",
+      "Length",
+      "Mass"
+    ],
+    "correct_answer": "Electric charge",
+    "source_pdf": "JSMU BS Medical Technology Entry Test Held on 24 January 2025.txt"
+  },
+  {
+    "id": "q64",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "Speed is the magnitude of:",
+    "options": [
+      "Displacement",
+      "Velocity",
+      "Acceleration",
+      "Force"
+    ],
+    "correct_answer": "Velocity",
+    "source_pdf": "JSMU BS Medical Technology Entry Test Held on 24 January 2025.txt"
+  },
+  {
+    "id": "q65",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "Branch of physics dealing with subatomic particles is called:",
+    "options": [
+      "Nuclear physics",
+      "Quantum physics",
+      "Particle physics",
+      "Atomic physics"
+    ],
+    "correct_answer": "Particle physics",
+    "source_pdf": "JSMU BS Medical Technology Entry Test Held on 24 January 2025.txt"
+  },
+  {
+    "id": "q66",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "A body covering equal distances in equal time intervals shows:",
+    "options": [
+      "Uniform acceleration",
+      "Variable motion",
+      "Uniform velocity",
+      "Retardation"
+    ],
+    "correct_answer": "Uniform velocity",
+    "source_pdf": "JSMU BS Medical Technology Entry Test Held on 24 January 2025.txt"
+  },
+  {
+    "id": "q67",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "The wavelength 0.33 nm corresponds to:",
+    "options": [
+      "Gamma rays",
+      "X-rays",
+      "Ultraviolet rays",
+      "Infrared rays"
+    ],
+    "correct_answer": "X-rays",
+    "source_pdf": "JSMU BS Medical Technology Entry Test Held on 24 January 2025.txt"
+  },
+  {
+    "id": "q68",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "The lowest frequency is observed in:",
+    "options": [
+      "Radio waves",
+      "Microwaves",
+      "Visible light",
+      "Gamma rays"
+    ],
+    "correct_answer": "Radio waves",
+    "source_pdf": "JSMU BS Medical Technology Entry Test Held on 24 January 2025.txt"
+  },
+  {
+    "id": "q69",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "The dimensional formula of force is:",
+    "options": [
+      "MLT⁻¹",
+      "ML²T⁻²",
+      "MLT⁻²",
+      "M⁰L¹T⁻²"
+    ],
+    "correct_answer": "MLT⁻²",
+    "source_pdf": "JSMU BS Medical Technology Entry Test Held on 24 January 2025.txt"
+  },
+  {
+    "id": "q70",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "SI unit of torque is:",
+    "options": [
+      "Joule",
+      "Pascal",
+      "Watt",
+      "Newton meter"
+    ],
+    "correct_answer": "Newton meter",
+    "source_pdf": "JSMU BS Medical Technology Entry Test Held on 24 January 2025.txt"
+  },
+  {
+    "id": "q78",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "The SI unit of temperature is:",
+    "options": [
+      "Celsius",
+      "Fahrenheit",
+      "Kelvin",
+      "Joule"
+    ],
+    "correct_answer": "Kelvin",
+    "source_pdf": "JSMU BS Medical Technology Entry Test Held on 24 January 2025.txt"
+  },
+  {
+    "id": "q82",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "Water freezes at:",
+    "options": [
+      "0°C",
+      "32°C",
+      "100°C",
+      "273°C"
+    ],
+    "correct_answer": "0°C",
+    "source_pdf": "JSMU BS Medical Technology Entry Test Held on 24 January 2025.txt"
+  },
+  {
+    "id": "q83",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "Which particle has a negative charge?",
+    "options": [
+      "Proton",
+      "Electron",
+      "Neutron",
+      "Nucleus"
+    ],
+    "correct_answer": "Electron",
+    "source_pdf": "JSMU BS Medical Technology Entry Test Held on 24 January 2025.txt"
+  },
+  {
+    "id": "q86",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "The velocity of light is approximately:",
+    "options": [
+      "3 × 10⁸ m/s",
+      "3 × 10⁶ m/s",
+      "3 × 10⁵ m/s",
+      "3 × 10⁴ m/s"
+    ],
+    "correct_answer": "3 × 10⁸ m/s",
+    "source_pdf": "JSMU BS Medical Technology Entry Test Held on 24 January 2025.txt"
+  },
+  {
+    "id": "q88",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "The SI unit of pressure is:",
+    "options": [
+      "Bar",
+      "Pascal",
+      "Torr",
+      "Newton"
+    ],
+    "correct_answer": "Pascal",
+    "source_pdf": "JSMU BS Medical Technology Entry Test Held on 24 January 2025.txt"
+  },
+  {
+    "id": "q89",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "The center of an atom is called:",
+    "options": [
+      "Proton",
+      "Nucleus",
+      "Neutron",
+      "Orbit"
+    ],
+    "correct_answer": "Nucleus",
+    "source_pdf": "JSMU BS Medical Technology Entry Test Held on 24 January 2025.txt"
+  },
+  {
+    "id": "q92",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "The device used to measure electric current is:",
+    "options": [
+      "Voltmeter",
+      "Ammeter",
+      "Ohmmeter",
+      "Galvanometer"
+    ],
+    "correct_answer": "Ammeter",
+    "source_pdf": "JSMU BS Medical Technology Entry Test Held on 24 January 2025.txt"
+  },
+  {
+    "id": "q93",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "The energy possessed by a moving body is:",
+    "options": [
+      "Kinetic energy",
+      "Potential energy",
+      "Thermal energy",
+      "Chemical energy"
+    ],
+    "correct_answer": "Kinetic energy",
+    "source_pdf": "JSMU BS Medical Technology Entry Test Held on 24 January 2025.txt"
+  },
+  {
+    "id": "q95",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "The force opposing motion is called:",
+    "options": [
+      "Inertia",
+      "Friction",
+      "Gravity",
+      "Tension"
+    ],
+    "correct_answer": "Friction",
+    "source_pdf": "JSMU BS Medical Technology Entry Test Held on 24 January 2025.txt"
+  },
+  {
+    "id": "q98",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "The law stating V/T = constant is:",
+    "options": [
+      "Boyle’s Law",
+      "Charles’ Law",
+      "Avogadro’s Law",
+      "Dalton’s Law"
+    ],
+    "correct_answer": "Charles’ Law",
+    "source_pdf": "JSMU BS Medical Technology Entry Test Held on 24 January 2025.txt"
+  },
+  {
+    "id": "q99",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "Which particle has no charge?",
+    "options": [
+      "Proton",
+      "Electron",
+      "Neutron",
+      "Positron"
+    ],
+    "correct_answer": "Neutron",
+    "source_pdf": "JSMU BS Medical Technology Entry Test Held on 24 January 2025.txt"
+  },
+  {
+    "id": "q104",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "Device used to measure temperature:",
+    "options": [
+      "Barometer",
+      "Hygrometer",
+      "Thermometer",
+      "Manometer"
+    ],
+    "correct_answer": "Thermometer",
+    "source_pdf": "JSMU BS Medical Technology Entry Test Held on 24 January 2025.txt"
+  },
+  {
+    "id": "q106",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "SI unit of electric charge is:",
+    "options": [
+      "Coulomb",
+      "Ampere",
+      "Volt",
+      "Ohm"
+    ],
+    "correct_answer": "Coulomb",
+    "source_pdf": "JSMU BS Medical Technology Entry Test Held on 24 January 2025.txt"
+  },
+  {
+    "id": "q107",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "The ratio of mass to volume of a substance is:",
+    "options": [
+      "Force",
+      "Density",
+      "Pressure",
+      "Weight"
+    ],
+    "correct_answer": "Density",
+    "source_pdf": "JSMU BS Medical Technology Entry Test Held on 24 January 2025.txt"
+  },
+  {
+    "id": "q109",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "Dielectric material between capacitor plates:",
+    "options": [
+      "Decreases",
+      "Increases",
+      "Remains constant",
+      "Zero"
+    ],
+    "correct_answer": "Increases",
+    "source_pdf": "JSMU BSN DPT PHARM D PAST PAPER.txt"
+  },
+  {
+    "id": "q110",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "Time for radioactive element to decay to half:",
+    "options": [
+      "Law of radioactive decay",
+      "Decay constant",
+      "Half life",
+      "Decay Time"
+    ],
+    "correct_answer": "Half life",
+    "source_pdf": "JSMU BSN DPT PHARM D PAST PAPER.txt"
+  },
+  {
+    "id": "q111",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "Electron and positron converting to photons:",
+    "options": [
+      "Photoelectric effect",
+      "Pair production",
+      "Annihilation of matter",
+      "Compton effect"
+    ],
+    "correct_answer": "Annihilation of matter",
+    "source_pdf": "JSMU BSN DPT PHARM D PAST PAPER.txt"
+  },
+  {
+    "id": "q112",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "Phenomenon showing wave nature of light:",
+    "options": [
+      "Photoelectric effect",
+      "Compton scattering",
+      "Interference of light",
+      "Pair production"
+    ],
+    "correct_answer": "Interference of light",
+    "source_pdf": "JSMU BSN DPT PHARM D PAST PAPER.txt"
+  },
+  {
+    "id": "q114",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "Kinetic equations valid when acceleration is:",
+    "options": [
+      "Increasing",
+      "Decreasing",
+      "Vary with time",
+      "Constant"
+    ],
+    "correct_answer": "Constant",
+    "source_pdf": "JSMU BSN DPT PHARM D PAST PAPER.txt"
+  },
+  {
+    "id": "q115",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "Potential energy at extreme positions in SHM:",
+    "options": [
+      "Minimum",
+      "Maximum",
+      "Zero",
+      "Greater than kinetic energy"
+    ],
+    "correct_answer": "Maximum",
+    "source_pdf": "JSMU BSN DPT PHARM D PAST PAPER.txt"
+  },
+  {
+    "id": "q116",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "Constant current through coil, induced emf:",
+    "options": [
+      "Self-inductance",
+      "Zero",
+      "Mutual-inductance",
+      "Back emf"
+    ],
+    "correct_answer": "Zero",
+    "source_pdf": "JSMU BSN DPT PHARM D PAST PAPER.txt"
+  },
+  {
+    "id": "q117",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "Law of heat exchange determines:",
+    "options": [
+      "Coefficient of linear expansion",
+      "Coefficient of volume expansion",
+      "Ideal gas constant",
+      "Specific heat of substance"
+    ],
+    "correct_answer": "Specific heat of substance",
+    "source_pdf": "JSMU BSN DPT PHARM D PAST PAPER.txt"
+  },
+  {
+    "id": "q118",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "Force on housefly when hit by car:",
+    "options": [
+      "Much greater than car",
+      "Much lesser than car",
+      "Same as car",
+      "10 times less"
+    ],
+    "correct_answer": "Same as car",
+    "source_pdf": "JSMU BSN DPT PHARM D PAST PAPER.txt"
+  },
+  {
+    "id": "q119",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "Visible light wavelength range:",
+    "options": [
+      "100–400 nm",
+      "400–700 nm",
+      "700–1000 nm",
+      "1000–1500 nm"
+    ],
+    "correct_answer": "400–700 nm",
+    "source_pdf": "JSMU BSN DPT PHARM D PAST PAPER.txt"
+  },
+  {
+    "id": "q120",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "Efficiency of Carnot engine (177°C to 77°C):",
+    "options": [
+      "22.22%",
+      "23.23%",
+      "25.25%",
+      "30.30%"
+    ],
+    "correct_answer": "22.22%",
+    "source_pdf": "JSMU BSN DPT PHARM D PAST PAPER.txt"
+  },
+  {
+    "id": "q121",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "Light bending around obstacle:",
+    "options": [
+      "Diffraction of light",
+      "Interference of light",
+      "Reflection of light",
+      "Polarization of light"
+    ],
+    "correct_answer": "Diffraction of light",
+    "source_pdf": "JSMU BSN DPT PHARM D PAST PAPER.txt"
+  },
+  {
+    "id": "q122",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "Mass of nucleus in free state:",
+    "options": [
+      "Greater than constituents",
+      "Equal to constituents",
+      "Less than constituents",
+      "Far greater than constituents"
+    ],
+    "correct_answer": "Less than constituents",
+    "source_pdf": "JSMU BSN DPT PHARM D PAST PAPER.txt"
+  },
+  {
+    "id": "q123",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "Couple moment is:",
+    "options": [
+      "Dependent on origin location",
+      "Independent of origin location",
+      "Zero",
+      "Scalar product"
+    ],
+    "correct_answer": "Independent of origin location",
+    "source_pdf": "JSMU BSN DPT PHARM D PAST PAPER.txt"
+  },
+  {
+    "id": "q124",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "Wave not needing material medium:",
+    "options": [
+      "Sound waves",
+      "Waves on string",
+      "Electromagnetic waves",
+      "Waves on water"
+    ],
+    "correct_answer": "Electromagnetic waves",
+    "source_pdf": "JSMU BSN DPT PHARM D PAST PAPER.txt"
+  },
+  {
+    "id": "q125",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "Natural decay of heavy nuclides:",
+    "options": [
+      "Emission spectra",
+      "Nuclear fusion",
+      "Nuclear fission",
+      "Radioactivity"
+    ],
+    "correct_answer": "Radioactivity",
+    "source_pdf": "JSMU BSN DPT PHARM D PAST PAPER.txt"
+  },
+  {
+    "id": "q126",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "PN junction converts AC to DC:",
+    "options": [
+      "Rectification",
+      "Amplification",
+      "Doping",
+      "Integrated circuit"
+    ],
+    "correct_answer": "Rectification",
+    "source_pdf": "JSMU BSN DPT PHARM D PAST PAPER.txt"
+  },
+  {
+    "id": "q127",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "Beta emission effect on mass number:",
+    "options": [
+      "Remains constant",
+      "Decreases by 1",
+      "Increases by 1",
+      "Decreases by 2"
+    ],
+    "correct_answer": "Remains constant",
+    "source_pdf": "JSMU BSN DPT PHARM D PAST PAPER.txt"
+  },
+  {
+    "id": "q128",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "Atomic number Z represents:",
+    "options": [
+      "Electric field",
+      "Thermal expansion",
+      "Heat engine",
+      "Number of protons"
+    ],
+    "correct_answer": "Number of protons",
+    "source_pdf": "JSMU BSN DPT PHARM D PAST PAPER.txt"
+  },
+  {
+    "id": "q130",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "Increasing cross-sectional area of conductor, resistance:",
+    "options": [
+      "Zero",
+      "Constant",
+      "Increasing",
+      "Decreasing"
+    ],
+    "correct_answer": "Decreasing",
+    "source_pdf": "JSMU BSN DPT PHARM D PAST PAPER.txt"
+  },
+  {
+    "id": "q131",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "Cyclist position at t=2s (given motion eq):",
+    "options": [
+      "36",
+      "38",
+      "41",
+      "43"
+    ],
+    "correct_answer": "41",
+    "source_pdf": "JSMU BSN DPT PHARM D PAST PAPER.txt"
+  },
+  {
+    "id": "q132",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "Energy to eject electron in photoelectric effect:",
+    "options": [
+      "Wave nature of light",
+      "Compton scattering",
+      "Melting point",
+      "Work function"
+    ],
+    "correct_answer": "Work function",
+    "source_pdf": "JSMU BSN DPT PHARM D PAST PAPER.txt"
+  },
+  {
+    "id": "q133",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "Gas volume increases by:",
+    "options": [
+      "Decreasing pressure",
+      "Increasing pressure",
+      "Doubling force",
+      "Increasing weight"
+    ],
+    "correct_answer": "Decreasing pressure",
+    "source_pdf": "JSMU BSN DPT PHARM D PAST PAPER.txt"
+  },
+  {
+    "id": "q135",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "Adding impurities to semiconductors:",
+    "options": [
+      "Crystallography",
+      "Rectification",
+      "Intrinsic defects",
+      "Doping"
+    ],
+    "correct_answer": "Doping",
+    "source_pdf": "JSMU BSN DPT PHARM D PAST PAPER.txt"
+  },
+  {
+    "id": "q136",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "Potential difference across conductor moved in magnetic field:",
+    "options": [
+      "Self-Induction",
+      "Mutual Induction",
+      "Motional E.M.F",
+      "Electrostatic potential"
+    ],
+    "correct_answer": "Motional E.M.F",
+    "source_pdf": "JSMU BSN DPT PHARM D PAST PAPER.txt"
+  },
+  {
+    "id": "q138",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "Charge flow in 10 min with 2A current:",
+    "options": [
+      "1200 C",
+      "600 C",
+      "500 C",
+      "20 C"
+    ],
+    "correct_answer": "1200 C",
+    "source_pdf": "JSMU BSN DPT PHARM D PAST PAPER.txt"
+  },
+  {
+    "id": "q139",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "Elements emitting invisible radiations:",
+    "options": [
+      "Spectroscopy",
+      "Radioactivity",
+      "Gravimetry",
+      "Chromatography"
+    ],
+    "correct_answer": "Radioactivity",
+    "source_pdf": "JSMU BSN DPT PHARM D PAST PAPER.txt"
+  },
+  {
+    "id": "q193",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "Unit of energy/work is:",
+    "options": [
+      "Joule",
+      "Watt",
+      "Pascal",
+      "Newton"
+    ],
+    "correct_answer": "Joule",
+    "source_pdf": "JSMU DPT Entry Test Held on 17 January 2025.txt"
+  },
+  {
+    "id": "q194",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "Unit of electric current is:",
+    "options": [
+      "Volt",
+      "Coulomb",
+      "Ampere",
+      "Ohm"
+    ],
+    "correct_answer": "Ampere",
+    "source_pdf": "JSMU DPT Entry Test Held on 17 January 2025.txt"
+  },
+  {
+    "id": "q195",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "One microsecond is equal to:",
+    "options": [
+      "10⁻⁶ second",
+      "10⁻³ second",
+      "10⁻⁹ second",
+      "10⁶ second"
+    ],
+    "correct_answer": "10⁻⁶ second",
+    "source_pdf": "JSMU DPT Entry Test Held on 17 January 2025.txt"
+  },
+  {
+    "id": "q204",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "The SI unit of current is:",
+    "options": [
+      "Volt",
+      "Ampere",
+      "Ohm",
+      "Coulomb"
+    ],
+    "correct_answer": "Ampere",
+    "source_pdf": "JSMU DPT Entry Test Held on 17 January 2025.txt"
+  },
+  {
+    "id": "q205",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "Unit of work or energy is:",
+    "options": [
+      "Joule",
+      "Newton",
+      "Watt",
+      "Erg"
+    ],
+    "correct_answer": "Joule",
+    "source_pdf": "JSMU DPT Entry Test Held on 17 January 2025.txt"
+  },
+  {
+    "id": "q206",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "One microsecond equals:",
+    "options": [
+      "10⁻⁶ s",
+      "10⁻⁹ s",
+      "10⁻³ s",
+      "10⁶ s"
+    ],
+    "correct_answer": "10⁻⁶ s",
+    "source_pdf": "JSMU DPT Entry Test Held on 17 January 2025.txt"
+  },
+  {
+    "id": "q207",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "Speed is a:",
+    "options": [
+      "Vector quantity",
+      "Scalar quantity",
+      "Derived unit",
+      "Dimensionless unit"
+    ],
+    "correct_answer": "Scalar quantity",
+    "source_pdf": "JSMU DPT Entry Test Held on 17 January 2025.txt"
+  },
+  {
+    "id": "q208",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "Force is measured in:",
+    "options": [
+      "Joule",
+      "Newton",
+      "Pascal",
+      "Watt"
+    ],
+    "correct_answer": "Newton",
+    "source_pdf": "JSMU DPT Entry Test Held on 17 January 2025.txt"
+  },
+  {
+    "id": "q209",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "Unit of power is:",
+    "options": [
+      "Watt",
+      "Newton",
+      "Joule",
+      "Coulomb"
+    ],
+    "correct_answer": "Watt",
+    "source_pdf": "JSMU DPT Entry Test Held on 17 January 2025.txt"
+  },
+  {
+    "id": "q210",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "Work is equal to:",
+    "options": [
+      "Force × distance",
+      "Mass × acceleration",
+      "Power × time",
+      "Energy × velocity"
+    ],
+    "correct_answer": "Force × distance",
+    "source_pdf": "JSMU DPT Entry Test Held on 17 January 2025.txt"
+  },
+  {
+    "id": "q211",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "The instrument to measure electric current is:",
+    "options": [
+      "Ammeter",
+      "Voltmeter",
+      "Galvanometer",
+      "Ohmmeter"
+    ],
+    "correct_answer": "Ammeter",
+    "source_pdf": "JSMU DPT Entry Test Held on 17 January 2025.txt"
+  },
+  {
+    "id": "q212",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "The formula for potential difference is:",
+    "options": [
+      "V = IR",
+      "F = ma",
+      "P = mv",
+      "Q = mcΔT"
+    ],
+    "correct_answer": "V = IR",
+    "source_pdf": "JSMU DPT Entry Test Held on 17 January 2025.txt"
+  },
+  {
+    "id": "q213",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "The rate of doing work is called:",
+    "options": [
+      "Energy",
+      "Power",
+      "Force",
+      "Pressure"
+    ],
+    "correct_answer": "Power",
+    "source_pdf": "JSMU DPT Entry Test Held on 17 January 2025.txt"
+  },
+  {
+    "id": "q215",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "Sound travels fastest in:",
+    "options": [
+      "Air",
+      "Water",
+      "Steel",
+      "Vacuum"
+    ],
+    "correct_answer": "Steel",
+    "source_pdf": "JSMU DPT Entry Test Held on 17 January 2025.txt"
+  },
+  {
+    "id": "q216",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "Light year is the unit of:",
+    "options": [
+      "Time",
+      "Distance",
+      "Speed",
+      "Energy"
+    ],
+    "correct_answer": "Distance",
+    "source_pdf": "JSMU DPT Entry Test Held on 17 January 2025.txt"
+  },
+  {
+    "id": "q217",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "The center of the atom is called:",
+    "options": [
+      "Proton",
+      "Nucleus",
+      "Neutron",
+      "Electron"
+    ],
+    "correct_answer": "Nucleus",
+    "source_pdf": "JSMU DPT Entry Test Held on 17 January 2025.txt"
+  },
+  {
+    "id": "q218",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "Electric resistance unit is:",
+    "options": [
+      "Ohm",
+      "Volt",
+      "Ampere",
+      "Coulomb"
+    ],
+    "correct_answer": "Ohm",
+    "source_pdf": "JSMU DPT Entry Test Held on 17 January 2025.txt"
+  },
+  {
+    "id": "q219",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "Charge of an electron is:",
+    "options": [
+      "Positive",
+      "Negative",
+      "Neutral",
+      "Variable"
+    ],
+    "correct_answer": "Negative",
+    "source_pdf": "JSMU DPT Entry Test Held on 17 January 2025.txt"
+  },
+  {
+    "id": "q220",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "The energy stored in a moving object is:",
+    "options": [
+      "Kinetic energy",
+      "Potential energy",
+      "Chemical energy",
+      "Electrical energy"
+    ],
+    "correct_answer": "Kinetic energy",
+    "source_pdf": "JSMU DPT Entry Test Held on 17 January 2025.txt"
+  },
+  {
+    "id": "q221",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "Reflection of sound is called:",
+    "options": [
+      "Echo",
+      "Refraction",
+      "Diffraction",
+      "Reverberation"
+    ],
+    "correct_answer": "Echo",
+    "source_pdf": "JSMU DPT Entry Test Held on 17 January 2025.txt"
+  },
+  {
+    "id": "q222",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "The device used to measure voltage is:",
+    "options": [
+      "Ammeter",
+      "Voltmeter",
+      "Ohmmeter",
+      "Barometer"
+    ],
+    "correct_answer": "Voltmeter",
+    "source_pdf": "JSMU DPT Entry Test Held on 17 January 2025.txt"
+  },
+  {
+    "id": "q223",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "1 horsepower is equal to:",
+    "options": [
+      "746 watts",
+      "1000 watts",
+      "500 watts",
+      "640 watts"
+    ],
+    "correct_answer": "746 watts",
+    "source_pdf": "JSMU DPT Entry Test Held on 17 January 2025.txt"
+  },
+  {
+    "id": "q277",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "Unit of work is:",
+    "options": [
+      "Watt",
+      "Joule",
+      "Newton",
+      "Pascal"
+    ],
+    "correct_answer": "Joule",
+    "source_pdf": "JSMU PHARM D Entry Test Held on 3 January 2025.txt"
+  },
+  {
+    "id": "q278",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "In F = ma, ‘m’ represents:",
+    "options": [
+      "Molecular mass",
+      "Gravitational mass",
+      "Atomic mass",
+      "Weight"
+    ],
+    "correct_answer": "Gravitational mass",
+    "source_pdf": "JSMU PHARM D Entry Test Held on 3 January 2025.txt"
+  },
+  {
+    "id": "q281",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "The unit of acceleration is:",
+    "options": [
+      "m/s",
+      "m/s²",
+      "N",
+      "J"
+    ],
+    "correct_answer": "m/s²",
+    "source_pdf": "JSMU PHARM D Entry Test Held on 3 January 2025.txt"
+  },
+  {
+    "id": "q286",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "When two vectors combine to form a scalar, it is called:",
+    "options": [
+      "Cross product",
+      "Dot product",
+      "Vector addition",
+      "Vector subtraction"
+    ],
+    "correct_answer": "Dot product",
+    "source_pdf": "JSMU PHARM D Entry Test Held on 3 January 2025.txt"
+  },
+  {
+    "id": "q288",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "10⁶ dyne/cm² equals:",
+    "options": [
+      "10³ N/m²",
+      "10⁴ N/m²",
+      "10⁵ N/m²",
+      "10⁷ N/m²"
+    ],
+    "correct_answer": "10⁷ N/m²",
+    "source_pdf": "JSMU PHARM D Entry Test Held on 3 January 2025.txt"
+  },
+  {
+    "id": "q291",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "Joule is the SI unit of:",
+    "options": [
+      "Heat",
+      "Power",
+      "Force",
+      "Energy"
+    ],
+    "correct_answer": "Heat",
+    "source_pdf": "JSMU PHARM D Entry Test Held on 3 January 2025.txt"
+  },
+  {
+    "id": "q292",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "SI unit of temperature is:",
+    "options": [
+      "Celsius",
+      "Kelvin",
+      "Fahrenheit",
+      "Joule"
+    ],
+    "correct_answer": "Kelvin",
+    "source_pdf": "JSMU PHARM D Entry Test Held on 3 January 2025.txt"
+  },
+  {
+    "id": "q293",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "SI unit of magnetic flux is:",
+    "options": [
+      "Tesla",
+      "Weber",
+      "Henry",
+      "Coulomb"
+    ],
+    "correct_answer": "Weber",
+    "source_pdf": "JSMU PHARM D Entry Test Held on 3 January 2025.txt"
+  },
+  {
+    "id": "q295",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "Speedometer measures:",
+    "options": [
+      "Average velocity",
+      "Instantaneous speed",
+      "Displacement",
+      "Angular momentum"
+    ],
+    "correct_answer": "Instantaneous speed",
+    "source_pdf": "JSMU PHARM D Entry Test Held on 3 January 2025.txt"
+  },
+  {
+    "id": "q300",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "Speed of sound at 100°C is approximately:",
+    "options": [
+      "331 m/s",
+      "360 m/s",
+      "386 m/s",
+      "400 m/s"
+    ],
+    "correct_answer": "386 m/s",
+    "source_pdf": "JSMU PHARM D Entry Test Held on 3 January 2025.txt"
+  },
+  {
+    "id": "q302",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "Pascal is the SI unit of:",
+    "options": [
+      "Pressure",
+      "Energy",
+      "Force",
+      "Temperature"
+    ],
+    "correct_answer": "Pressure",
+    "source_pdf": "JSMU PHARM D Entry Test Held on 3 January 2025.txt"
+  },
+  {
+    "id": "q304",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "Diffraction grating is used for:",
+    "options": [
+      "Measuring wavelength",
+      "Finding temperature",
+      "Measuring speed",
+      "Detecting radiation"
+    ],
+    "correct_answer": "Measuring wavelength",
+    "source_pdf": "JSMU PHARM D Entry Test Held on 3 January 2025.txt"
+  },
+  {
+    "id": "q305",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "Thermodynamics mainly deals with:",
+    "options": [
+      "Heat and work",
+      "Motion",
+      "Magnetism",
+      "Viscosity"
+    ],
+    "correct_answer": "Heat and work",
+    "source_pdf": "JSMU PHARM D Entry Test Held on 3 January 2025.txt"
+  },
+  {
+    "id": "q306",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "Resolution of electron microscope is about:",
+    "options": [
+      "100 Å",
+      "10 Å",
+      "1 Å",
+      "0.1 Å"
+    ],
+    "correct_answer": "10 Å",
+    "source_pdf": "JSMU PHARM D Entry Test Held on 3 January 2025.txt"
+  },
+  {
+    "id": "q307",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "The mass in Newton’s second law refers to:",
+    "options": [
+      "Inertial mass",
+      "Gravitational mass",
+      "Atomic mass",
+      "Relative mass"
+    ],
+    "correct_answer": "Inertial mass",
+    "source_pdf": "JSMU PHARM D Entry Test Held on 3 January 2025.txt"
+  },
+  {
+    "id": "q308",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "Momentum is a ______ quantity.",
+    "options": [
+      "Scalar",
+      "Vector",
+      "Constant",
+      "Derived"
+    ],
+    "correct_answer": "Vector",
+    "source_pdf": "JSMU PHARM D Entry Test Held on 3 January 2025.txt"
+  },
+  {
+    "id": "q315",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "The only vector quantity in the given options is:",
+    "options": [
+      "Mass",
+      "Momentum",
+      "Speed",
+      "Energy"
+    ],
+    "correct_answer": "Momentum",
+    "source_pdf": "JSMU PHARM D Entry Test Held on 3 January 2025.txt"
+  },
+  {
+    "id": "q316",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "When a body falls with constant speed, acceleration is:",
+    "options": [
+      "Zero",
+      "Constant",
+      "Increasing",
+      "Negative"
+    ],
+    "correct_answer": "Zero",
+    "source_pdf": "JSMU PHARM D Entry Test Held on 3 January 2025.txt"
+  },
+  {
+    "id": "q317",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "Earth’s atmosphere is held by:",
+    "options": [
+      "Magnetism",
+      "Gravity",
+      "Rotation",
+      "Wind pressure"
+    ],
+    "correct_answer": "Gravity",
+    "source_pdf": "JSMU PHARM D Entry Test Held on 3 January 2025.txt"
+  },
+  {
+    "id": "q323",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "Heat of vaporization of water is:",
+    "options": [
+      "274 cal/g",
+      "374 cal/g",
+      "574 cal/g",
+      "674 cal/g"
+    ],
+    "correct_answer": "574 cal/g",
+    "source_pdf": "JSMU PHARM D Entry Test Held on 3 January 2025.txt"
+  },
+  {
+    "id": "q324",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "10^6 \\, \\text{dync/cm}^2 equals:",
+    "options": [
+      "10^3 \\, \\text{N/m}^2",
+      "10^4 \\, \\text{N/m}^2",
+      "10^5 \\, \\text{N/m}^2",
+      "10^7 \\, \\text{N/m}^2"
+    ],
+    "correct_answer": "10^7 \\, \\text{N/m}^2",
+    "source_pdf": "JSMU PHARM DPAST PAPERS.txt"
+  },
+  {
+    "id": "q325",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "Speed of sound at 100^\\circ \\text{C} is approximately:",
+    "options": [
+      "331 m/s",
+      "360 m/s",
+      "386 m/s",
+      "400 m/s"
+    ],
+    "correct_answer": "360 m/s",
+    "source_pdf": "JSMU PHARM DPAST PAPERS.txt"
+  },
+  {
+    "id": "q327",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "What is a Physical Quantity?",
+    "options": [
+      "Quantity that can be measured",
+      "Quantity that cannot be measured",
+      "Only length",
+      "Only mass"
+    ],
+    "correct_answer": "Quantity that can be measured",
+    "source_pdf": "DUHS & JSMU Preparations - 200 MCQs With Keys.txt"
+  },
+  {
+    "id": "q328",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "Which of the following is a Physical Quantity?",
+    "options": [
+      "Love",
+      "Anger",
+      "Length",
+      "Beauty"
+    ],
+    "correct_answer": "Length",
+    "source_pdf": "DUHS & JSMU Preparations - 200 MCQs With Keys.txt"
+  },
+  {
+    "id": "q329",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "How many Base Quantities are there?",
+    "options": [
+      "5",
+      "6",
+      "7",
+      "8"
+    ],
+    "correct_answer": "7",
+    "source_pdf": "DUHS & JSMU Preparations - 200 MCQs With Keys.txt"
+  },
+  {
+    "id": "q330",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "SI unit of Length is?",
+    "options": [
+      "cm",
+      "km",
+      "metre",
+      "inch"
+    ],
+    "correct_answer": "metre",
+    "source_pdf": "DUHS & JSMU Preparations - 200 MCQs With Keys.txt"
+  },
+  {
+    "id": "q331",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "SI unit of Mass is?",
+    "options": [
+      "gram",
+      "kilogram",
+      "pound",
+      "tonne"
+    ],
+    "correct_answer": "kilogram",
+    "source_pdf": "DUHS & JSMU Preparations - 200 MCQs With Keys.txt"
+  },
+  {
+    "id": "q332",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "SI unit of Time is?",
+    "options": [
+      "hour",
+      "minute",
+      "second",
+      "day"
+    ],
+    "correct_answer": "second",
+    "source_pdf": "DUHS & JSMU Preparations - 200 MCQs With Keys.txt"
+  },
+  {
+    "id": "q333",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "SI unit of Electric Current is?",
+    "options": [
+      "Volt",
+      "Ohm",
+      "Ampere",
+      "Watt"
+    ],
+    "correct_answer": "Ampere",
+    "source_pdf": "DUHS & JSMU Preparations - 200 MCQs With Keys.txt"
+  },
+  {
+    "id": "q334",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "SI unit of Amount of Substance is?",
+    "options": [
+      "Mole",
+      "Candela",
+      "Kilogram",
+      "Ampere"
+    ],
+    "correct_answer": "Mole",
+    "source_pdf": "DUHS & JSMU Preparations - 200 MCQs With Keys.txt"
+  },
+  {
+    "id": "q335",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "SI unit of Luminous Intensity is?",
+    "options": [
+      "Mole",
+      "Candela",
+      "Lux",
+      "Kelvin"
+    ],
+    "correct_answer": "Candela",
+    "source_pdf": "DUHS & JSMU Preparations - 200 MCQs With Keys.txt"
+  },
+  {
+    "id": "q336",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "Symbol of Metre is?",
+    "options": [
+      "m",
+      "M",
+      "mt",
+      "me"
+    ],
+    "correct_answer": "m",
+    "source_pdf": "DUHS & JSMU Preparations - 200 MCQs With Keys.txt"
+  },
+  {
+    "id": "q337",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "Symbol of Kilogram is?",
+    "options": [
+      "g",
+      "Kg",
+      "kg",
+      "KG"
+    ],
+    "correct_answer": "kg",
+    "source_pdf": "DUHS & JSMU Preparations - 200 MCQs With Keys.txt"
+  },
+  {
+    "id": "q338",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "Symbol of Second is?",
+    "options": [
+      "s",
+      "sec",
+      "S",
+      "sc"
+    ],
+    "correct_answer": "s",
+    "source_pdf": "DUHS & JSMU Preparations - 200 MCQs With Keys.txt"
+  },
+  {
+    "id": "q339",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "Symbol of Kelvin is?",
+    "options": [
+      "K",
+      "k",
+      "°C",
+      "°F"
+    ],
+    "correct_answer": "K",
+    "source_pdf": "DUHS & JSMU Preparations - 200 MCQs With Keys.txt"
+  },
+  {
+    "id": "q340",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "Symbol of Ampere is?",
+    "options": [
+      "a",
+      "A",
+      "Amp",
+      "am"
+    ],
+    "correct_answer": "A",
+    "source_pdf": "DUHS & JSMU Preparations - 200 MCQs With Keys.txt"
+  },
+  {
+    "id": "q341",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "Symbol of Mole is?",
+    "options": [
+      "m",
+      "mol",
+      "M",
+      "mo"
+    ],
+    "correct_answer": "mol",
+    "source_pdf": "DUHS & JSMU Preparations - 200 MCQs With Keys.txt"
+  },
+  {
+    "id": "q342",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "Symbol of Candela is?",
+    "options": [
+      "c",
+      "cd",
+      "C",
+      "ca"
+    ],
+    "correct_answer": "cd",
+    "source_pdf": "DUHS & JSMU Preparations - 200 MCQs With Keys.txt"
+  },
+  {
+    "id": "q343",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "Which is NOT a Base Quantity?",
+    "options": [
+      "Length",
+      "Mass",
+      "Force",
+      "Time"
+    ],
+    "correct_answer": "Force",
+    "source_pdf": "DUHS & JSMU Preparations - 200 MCQs With Keys.txt"
+  },
+  {
+    "id": "q344",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "Which is a Base Quantity?",
+    "options": [
+      "Velocity",
+      "Area",
+      "Temperature",
+      "Density"
+    ],
+    "correct_answer": "Temperature",
+    "source_pdf": "DUHS & JSMU Preparations - 200 MCQs With Keys.txt"
+  },
+  {
+    "id": "q345",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "SI system stands for?",
+    "options": [
+      "System International",
+      "System of India",
+      "International System of Units",
+      "Standard International"
+    ],
+    "correct_answer": "International System of Units",
+    "source_pdf": "DUHS & JSMU Preparations - 200 MCQs With Keys.txt"
+  },
+  {
+    "id": "q346",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "How many Base Units in SI?",
+    "options": [
+      "5",
+      "6",
+      "7",
+      "9"
+    ],
+    "correct_answer": "7",
+    "source_pdf": "DUHS & JSMU Preparations - 200 MCQs With Keys.txt"
+  },
+  {
+    "id": "q347",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "Thermometer is used to measure?",
+    "options": [
+      "Length",
+      "Mass",
+      "Temperature",
+      "Current"
+    ],
+    "correct_answer": "Temperature",
+    "source_pdf": "DUHS & JSMU Preparations - 200 MCQs With Keys.txt"
+  },
+  {
+    "id": "q348",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "Ammeter is used to measure?",
+    "options": [
+      "Voltage",
+      "Current",
+      "Resistance",
+      "Power"
+    ],
+    "correct_answer": "Current",
+    "source_pdf": "DUHS & JSMU Preparations - 200 MCQs With Keys.txt"
+  },
+  {
+    "id": "q349",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "Stopwatch is used to measure?",
+    "options": [
+      "Length",
+      "Mass",
+      "Time",
+      "Temperature"
+    ],
+    "correct_answer": "Time",
+    "source_pdf": "DUHS & JSMU Preparations - 200 MCQs With Keys.txt"
+  },
+  {
+    "id": "q350",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "Balance is used to measure?",
+    "options": [
+      "Length",
+      "Mass",
+      "Time",
+      "Current"
+    ],
+    "correct_answer": "Mass",
+    "source_pdf": "DUHS & JSMU Preparations - 200 MCQs With Keys.txt"
+  },
+  {
+    "id": "q351",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "Metre rule is used to measure?",
+    "options": [
+      "Length",
+      "Mass",
+      "Time",
+      "Temperature"
+    ],
+    "correct_answer": "Length",
+    "source_pdf": "DUHS & JSMU Preparations - 200 MCQs With Keys.txt"
+  },
+  {
+    "id": "q352",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "Which base quantity has unit Kelvin?",
+    "options": [
+      "Mass",
+      "Length",
+      "Temperature",
+      "Time"
+    ],
+    "correct_answer": "Temperature",
+    "source_pdf": "DUHS & JSMU Preparations - 200 MCQs With Keys.txt"
+  },
+  {
+    "id": "q353",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "Which base quantity has unit Ampere?",
+    "options": [
+      "Current",
+      "Temperature",
+      "Mass",
+      "Length"
+    ],
+    "correct_answer": "Current",
+    "source_pdf": "DUHS & JSMU Preparations - 200 MCQs With Keys.txt"
+  },
+  {
+    "id": "q354",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "Which base quantity has unit Mole?",
+    "options": [
+      "Luminous Intensity",
+      "Amount of Substance",
+      "Mass",
+      "Time"
+    ],
+    "correct_answer": "Amount of Substance",
+    "source_pdf": "DUHS & JSMU Preparations - 200 MCQs With Keys.txt"
+  },
+  {
+    "id": "q355",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "Which base quantity has unit Candela?",
+    "options": [
+      "Amount of Substance",
+      "Luminous Intensity",
+      "Temperature",
+      "Mass"
+    ],
+    "correct_answer": "Luminous Intensity",
+    "source_pdf": "DUHS & JSMU Preparations - 200 MCQs With Keys.txt"
+  },
+  {
+    "id": "q356",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "Length, Mass, Time are?",
+    "options": [
+      "Derived Quantities",
+      "Base Quantities",
+      "Supplementary Quantities",
+      "None"
+    ],
+    "correct_answer": "Base Quantities",
+    "source_pdf": "DUHS & JSMU Preparations - 200 MCQs With Keys.txt"
+  },
+  {
+    "id": "q357",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "A quantity that can be expressed in numbers is called?",
+    "options": [
+      "Physical Quantity",
+      "Non-Physical Quantity",
+      "Imaginary Quantity",
+      "Chemical Quantity"
+    ],
+    "correct_answer": "Physical Quantity",
+    "source_pdf": "DUHS & JSMU Preparations - 200 MCQs With Keys.txt"
+  },
+  {
+    "id": "q358",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "Which of the following is NOT a Physical Quantity?",
+    "options": [
+      "Happiness",
+      "Length",
+      "Mass",
+      "Time"
+    ],
+    "correct_answer": "Happiness",
+    "source_pdf": "DUHS & JSMU Preparations - 200 MCQs With Keys.txt"
+  },
+  {
+    "id": "q359",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "SI unit of Length in CGS is?",
+    "options": [
+      "metre",
+      "centimetre",
+      "kilometre",
+      "millimetre"
+    ],
+    "correct_answer": "centimetre",
+    "source_pdf": "DUHS & JSMU Preparations - 200 MCQs With Keys.txt"
+  },
+  {
+    "id": "q360",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "SI unit of Mass in CGS is?",
+    "options": [
+      "kilogram",
+      "gram",
+      "pound",
+      "tonne"
+    ],
+    "correct_answer": "gram",
+    "source_pdf": "DUHS & JSMU Preparations - 200 MCQs With Keys.txt"
+  },
+  {
+    "id": "q361",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "1 metre = ?",
+    "options": [
+      "10 cm",
+      "100 cm",
+      "1000 cm",
+      "10 mm"
+    ],
+    "correct_answer": "100 cm",
+    "source_pdf": "DUHS & JSMU Preparations - 200 MCQs With Keys.txt"
+  },
+  {
+    "id": "q362",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "1 kg = ?",
+    "options": [
+      "100 g",
+      "1000 g",
+      "10 g",
+      "10000 g"
+    ],
+    "correct_answer": "1000 g",
+    "source_pdf": "DUHS & JSMU Preparations - 200 MCQs With Keys.txt"
+  },
+  {
+    "id": "q363",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "1 minute = ?",
+    "options": [
+      "30 s",
+      "60 s",
+      "90 s",
+      "120 s"
+    ],
+    "correct_answer": "60 s",
+    "source_pdf": "DUHS & JSMU Preparations - 200 MCQs With Keys.txt"
+  },
+  {
+    "id": "q364",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "1 hour = ?",
+    "options": [
+      "60 s",
+      "360 s",
+      "3600 s",
+      "36000 s"
+    ],
+    "correct_answer": "3600 s",
+    "source_pdf": "DUHS & JSMU Preparations - 200 MCQs With Keys.txt"
+  },
+  {
+    "id": "q365",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "Which instrument measures small length most accurately?",
+    "options": [
+      "Metre rule",
+      "Vernier Calipers",
+      "Measuring tape",
+      "Scale"
+    ],
+    "correct_answer": "Vernier Calipers",
+    "source_pdf": "DUHS & JSMU Preparations - 200 MCQs With Keys.txt"
+  },
+  {
+    "id": "q366",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "Derived Units are?",
+    "options": [
+      "Units of base quantities",
+      "Units made by combining base units",
+      "Units that cannot be measured",
+      "Units of only length"
+    ],
+    "correct_answer": "Units made by combining base units",
+    "source_pdf": "DUHS & JSMU Preparations - 200 MCQs With Keys.txt"
+  },
+  {
+    "id": "q367",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "Area is a?",
+    "options": [
+      "Base Quantity",
+      "Derived Quantity",
+      "Supplementary Quantity",
+      "None"
+    ],
+    "correct_answer": "Derived Quantity",
+    "source_pdf": "DUHS & JSMU Preparations - 200 MCQs With Keys.txt"
+  },
+  {
+    "id": "q368",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "SI unit of Area is?",
+    "options": [
+      "m",
+      "m2",
+      "m3",
+      "cm"
+    ],
+    "correct_answer": "m2",
+    "source_pdf": "DUHS & JSMU Preparations - 200 MCQs With Keys.txt"
+  },
+  {
+    "id": "q369",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "Area = ?",
+    "options": [
+      "Length × Breadth",
+      "Length / Breadth",
+      "Length + Breadth",
+      "Length − Breadth"
+    ],
+    "correct_answer": "Length × Breadth",
+    "source_pdf": "DUHS & JSMU Preparations - 200 MCQs With Keys.txt"
+  },
+  {
+    "id": "q370",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "SI unit of Volume is?",
+    "options": [
+      "m",
+      "m2",
+      "m3",
+      "kg"
+    ],
+    "correct_answer": "m3",
+    "source_pdf": "DUHS & JSMU Preparations - 200 MCQs With Keys.txt"
+  },
+  {
+    "id": "q371",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "Volume = ?",
+    "options": [
+      "Length × Breadth × Height",
+      "Length × Breadth",
+      "Length / Height",
+      "Length + Breadth"
+    ],
+    "correct_answer": "Length × Breadth × Height",
+    "source_pdf": "DUHS & JSMU Preparations - 200 MCQs With Keys.txt"
+  },
+  {
+    "id": "q372",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "SI unit of Speed is?",
+    "options": [
+      "m/s2",
+      "m/s",
+      "kg m/s",
+      "N"
+    ],
+    "correct_answer": "m/s",
+    "source_pdf": "DUHS & JSMU Preparations - 200 MCQs With Keys.txt"
+  },
+  {
+    "id": "q373",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "Speed = ?",
+    "options": [
+      "Distance / Time",
+      "Distance × Time",
+      "Distance + Time",
+      "Time / Distance"
+    ],
+    "correct_answer": "Distance / Time",
+    "source_pdf": "DUHS & JSMU Preparations - 200 MCQs With Keys.txt"
+  },
+  {
+    "id": "q374",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "SI unit of Velocity is?",
+    "options": [
+      "m/s2",
+      "m/s",
+      "kg m/s",
+      "N"
+    ],
+    "correct_answer": "m/s",
+    "source_pdf": "DUHS & JSMU Preparations - 200 MCQs With Keys.txt"
+  },
+  {
+    "id": "q375",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "SI unit of Acceleration is?",
+    "options": [
+      "m/s",
+      "m/s2",
+      "kg m/s2",
+      "J"
+    ],
+    "correct_answer": "m/s2",
+    "source_pdf": "DUHS & JSMU Preparations - 200 MCQs With Keys.txt"
+  },
+  {
+    "id": "q376",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "Acceleration = ?",
+    "options": [
+      "Velocity / Time",
+      "Velocity × Time",
+      "Distance / Time",
+      "Force / Mass"
+    ],
+    "correct_answer": "Velocity / Time",
+    "source_pdf": "DUHS & JSMU Preparations - 200 MCQs With Keys.txt"
+  },
+  {
+    "id": "q377",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "SI unit of Force is?",
+    "options": [
+      "Joule",
+      "Watt",
+      "Newton",
+      "Pascal"
+    ],
+    "correct_answer": "Newton",
+    "source_pdf": "DUHS & JSMU Preparations - 200 MCQs With Keys.txt"
+  },
+  {
+    "id": "q378",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "1 Newton = ?",
+    "options": [
+      "kg m/s",
+      "kg m/s2",
+      "kg m2/s",
+      "kg / s"
+    ],
+    "correct_answer": "kg m/s2",
+    "source_pdf": "DUHS & JSMU Preparations - 200 MCQs With Keys.txt"
+  },
+  {
+    "id": "q379",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "Force = ?",
+    "options": [
+      "Mass × Acceleration",
+      "Mass / Acceleration",
+      "Mass + Acceleration",
+      "Mass − Acceleration"
+    ],
+    "correct_answer": "Mass × Acceleration",
+    "source_pdf": "DUHS & JSMU Preparations - 200 MCQs With Keys.txt"
+  },
+  {
+    "id": "q380",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "SI unit of Work is?",
+    "options": [
+      "Newton",
+      "Joule",
+      "Watt",
+      "Pascal"
+    ],
+    "correct_answer": "Joule",
+    "source_pdf": "DUHS & JSMU Preparations - 200 MCQs With Keys.txt"
+  },
+  {
+    "id": "q381",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "Work = ?",
+    "options": [
+      "Force × Distance",
+      "Force / Distance",
+      "Force + Distance",
+      "Force − Distance"
+    ],
+    "correct_answer": "Force × Distance",
+    "source_pdf": "DUHS & JSMU Preparations - 200 MCQs With Keys.txt"
+  },
+  {
+    "id": "q382",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "SI unit of Energy is?",
+    "options": [
+      "Newton",
+      "Joule",
+      "Watt",
+      "Pascal"
+    ],
+    "correct_answer": "Joule",
+    "source_pdf": "DUHS & JSMU Preparations - 200 MCQs With Keys.txt"
+  },
+  {
+    "id": "q383",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "SI unit of Power is?",
+    "options": [
+      "Joule",
+      "Newton",
+      "Watt",
+      "Pascal"
+    ],
+    "correct_answer": "Watt",
+    "source_pdf": "DUHS & JSMU Preparations - 200 MCQs With Keys.txt"
+  },
+  {
+    "id": "q384",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "Power = ?",
+    "options": [
+      "Work / Time",
+      "Work × Time",
+      "Work + Time",
+      "Force × Time"
+    ],
+    "correct_answer": "Work / Time",
+    "source_pdf": "DUHS & JSMU Preparations - 200 MCQs With Keys.txt"
+  },
+  {
+    "id": "q385",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "SI unit of Pressure is?",
+    "options": [
+      "Joule",
+      "Pascal",
+      "Watt",
+      "Newton"
+    ],
+    "correct_answer": "Pascal",
+    "source_pdf": "DUHS & JSMU Preparations - 200 MCQs With Keys.txt"
+  },
+  {
+    "id": "q386",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "Pressure = ?",
+    "options": [
+      "Force / Area",
+      "Force × Area",
+      "Force + Area",
+      "Area / Force"
+    ],
+    "correct_answer": "Force / Area",
+    "source_pdf": "DUHS & JSMU Preparations - 200 MCQs With Keys.txt"
+  },
+  {
+    "id": "q387",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "SI unit of Density is?",
+    "options": [
+      "kg/m2",
+      "kg/m3",
+      "g/cm2",
+      "N/m"
+    ],
+    "correct_answer": "kg/m3",
+    "source_pdf": "DUHS & JSMU Preparations - 200 MCQs With Keys.txt"
+  },
+  {
+    "id": "q388",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "Density = ?",
+    "options": [
+      "Mass / Volume",
+      "Mass × Volume",
+      "Mass + Volume",
+      "Volume / Mass"
+    ],
+    "correct_answer": "Mass / Volume",
+    "source_pdf": "DUHS & JSMU Preparations - 200 MCQs With Keys.txt"
+  },
+  {
+    "id": "q389",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "SI unit of Momentum is?",
+    "options": [
+      "kg m/s",
+      "kg m/s2",
+      "kg m2/s",
+      "N"
+    ],
+    "correct_answer": "kg m/s",
+    "source_pdf": "DUHS & JSMU Preparations - 200 MCQs With Keys.txt"
+  },
+  {
+    "id": "q390",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "Momentum = ?",
+    "options": [
+      "Mass × Velocity",
+      "Mass / Velocity",
+      "Mass + Velocity",
+      "Force × Time"
+    ],
+    "correct_answer": "Mass × Velocity",
+    "source_pdf": "DUHS & JSMU Preparations - 200 MCQs With Keys.txt"
+  },
+  {
+    "id": "q391",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "Frequency = ?",
+    "options": [
+      "1 / Time Period",
+      "Time Period",
+      "Time × 2",
+      "1 × Time"
+    ],
+    "correct_answer": "1 / Time Period",
+    "source_pdf": "DUHS & JSMU Preparations - 200 MCQs With Keys.txt"
+  },
+  {
+    "id": "q392",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "SI unit of Charge is?",
+    "options": [
+      "Ampere",
+      "Volt",
+      "Coulomb (C)",
+      "Ohm"
+    ],
+    "correct_answer": "Coulomb (C)",
+    "source_pdf": "DUHS & JSMU Preparations - 200 MCQs With Keys.txt"
+  },
+  {
+    "id": "q393",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "SI unit of Potential Difference is?",
+    "options": [
+      "Ampere",
+      "Volt (V)",
+      "Ohm",
+      "Watt"
+    ],
+    "correct_answer": "Volt (V)",
+    "source_pdf": "DUHS & JSMU Preparations - 200 MCQs With Keys.txt"
+  },
+  {
+    "id": "q394",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "SI unit of Resistance is?",
+    "options": [
+      "Volt",
+      "Ampere",
+      "Ohm (Ω)",
+      "Watt"
+    ],
+    "correct_answer": "Ohm (Ω)",
+    "source_pdf": "DUHS & JSMU Preparations - 200 MCQs With Keys.txt"
+  },
+  {
+    "id": "q395",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "Which is a Derived Unit?",
+    "options": [
+      "Metre",
+      "Second",
+      "Newton",
+      "Kilogram"
+    ],
+    "correct_answer": "Newton",
+    "source_pdf": "DUHS & JSMU Preparations - 200 MCQs With Keys.txt"
+  },
+  {
+    "id": "q396",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "Which is NOT a Derived Unit?",
+    "options": [
+      "Joule",
+      "Watt",
+      "Pascal",
+      "Kelvin"
+    ],
+    "correct_answer": "Kelvin",
+    "source_pdf": "DUHS & JSMU Preparations - 200 MCQs With Keys.txt"
+  },
+  {
+    "id": "q397",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "Joule is unit of?",
+    "options": [
+      "Force",
+      "Work",
+      "Power",
+      "Pressure"
+    ],
+    "correct_answer": "Work",
+    "source_pdf": "DUHS & JSMU Preparations - 200 MCQs With Keys.txt"
+  },
+  {
+    "id": "q398",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "Watt is unit of?",
+    "options": [
+      "Work",
+      "Power",
+      "Force",
+      "Energy"
+    ],
+    "correct_answer": "Power",
+    "source_pdf": "DUHS & JSMU Preparations - 200 MCQs With Keys.txt"
+  },
+  {
+    "id": "q399",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "Pascal is unit of?",
+    "options": [
+      "Force",
+      "Pressure",
+      "Energy",
+      "Power"
+    ],
+    "correct_answer": "Pressure",
+    "source_pdf": "DUHS & JSMU Preparations - 200 MCQs With Keys.txt"
+  },
+  {
+    "id": "q400",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "Newton is unit of?",
+    "options": [
+      "Pressure",
+      "Force",
+      "Work",
+      "Power"
+    ],
+    "correct_answer": "Force",
+    "source_pdf": "DUHS & JSMU Preparations - 200 MCQs With Keys.txt"
+  },
+  {
+    "id": "q401",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "1 Joule = ?",
+    "options": [
+      "1 N × 1 m",
+      "1 N / 1 m",
+      "1 N + 1 m",
+      "1 N − 1 m"
+    ],
+    "correct_answer": "1 N × 1 m",
+    "source_pdf": "DUHS & JSMU Preparations - 200 MCQs With Keys.txt"
+  },
+  {
+    "id": "q402",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "1 Watt = ?",
+    "options": [
+      "1 J / 1 s",
+      "1 J × 1 s",
+      "1 J + 1 s",
+      "1 J − 1 s"
+    ],
+    "correct_answer": "1 J / 1 s",
+    "source_pdf": "DUHS & JSMU Preparations - 200 MCQs With Keys.txt"
+  },
+  {
+    "id": "q403",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "1 Pascal = ?",
+    "options": [
+      "1 N / 1 m2",
+      "1 N × 1 m2",
+      "1 N + 1 m2",
+      "1 N − 1 m2"
+    ],
+    "correct_answer": "1 N / 1 m2",
+    "source_pdf": "DUHS & JSMU Preparations - 200 MCQs With Keys.txt"
+  },
+  {
+    "id": "q404",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "Unit of Torque is?",
+    "options": [
+      "Joule",
+      "Newton metre (N m)",
+      "Watt",
+      "Pascal"
+    ],
+    "correct_answer": "Newton metre (N m)",
+    "source_pdf": "DUHS & JSMU Preparations - 200 MCQs With Keys.txt"
+  },
+  {
+    "id": "q405",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "Unit of Impulse is?",
+    "options": [
+      "N s",
+      "N / s",
+      "N m",
+      "J"
+    ],
+    "correct_answer": "N s",
+    "source_pdf": "DUHS & JSMU Preparations - 200 MCQs With Keys.txt"
+  },
+  {
+    "id": "q406",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "Which quantity has unit kg m/s2?",
+    "options": [
+      "Work",
+      "Force",
+      "Power",
+      "Pressure"
+    ],
+    "correct_answer": "Force",
+    "source_pdf": "DUHS & JSMU Preparations - 200 MCQs With Keys.txt"
+  },
+  {
+    "id": "q407",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "Which quantity has unit kg m2/s2?",
+    "options": [
+      "Force",
+      "Energy",
+      "Power",
+      "Pressure"
+    ],
+    "correct_answer": "Energy",
+    "source_pdf": "DUHS & JSMU Preparations - 200 MCQs With Keys.txt"
+  },
+  {
+    "id": "q408",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "Which quantity has unit kg / m3?",
+    "options": [
+      "Density",
+      "Pressure",
+      "Force",
+      "Velocity"
+    ],
+    "correct_answer": "Density",
+    "source_pdf": "DUHS & JSMU Preparations - 200 MCQs With Keys.txt"
+  },
+  {
+    "id": "q409",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "Which quantity has unit m/s2?",
+    "options": [
+      "Velocity",
+      "Acceleration",
+      "Force",
+      "Speed"
+    ],
+    "correct_answer": "Acceleration",
+    "source_pdf": "DUHS & JSMU Preparations - 200 MCQs With Keys.txt"
+  },
+  {
+    "id": "q411",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "Formula of Radian is?",
+    "options": [
+      "θ = r / S",
+      "θ = S / r",
+      "θ = S × r",
+      "θ = S + r"
+    ],
+    "correct_answer": "θ = S / r",
+    "source_pdf": "DUHS & JSMU Preparations - 200 MCQs With Keys.txt"
+  },
+  {
+    "id": "q412",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "In θ = S / r, S is?",
+    "options": [
+      "Radius",
+      "Arc Length",
+      "Diameter",
+      "Circumference"
+    ],
+    "correct_answer": "Arc Length",
+    "source_pdf": "DUHS & JSMU Preparations - 200 MCQs With Keys.txt"
+  },
+  {
+    "id": "q413",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "In θ = S / r, r is?",
+    "options": [
+      "Arc",
+      "Radius",
+      "Diameter",
+      "Angle"
+    ],
+    "correct_answer": "Radius",
+    "source_pdf": "DUHS & JSMU Preparations - 200 MCQs With Keys.txt"
+  },
+  {
+    "id": "q414",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "If S = r, then θ = ?",
+    "options": [
+      "2 Radian",
+      "1 Radian",
+      "0 Radian",
+      "0.5 Radian"
+    ],
+    "correct_answer": "1 Radian",
+    "source_pdf": "DUHS & JSMU Preparations - 200 MCQs With Keys.txt"
+  },
+  {
+    "id": "q415",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "1 Radian = ?",
+    "options": [
+      "45°",
+      "57.3°",
+      "90°",
+      "180°"
+    ],
+    "correct_answer": "57.3°",
+    "source_pdf": "DUHS & JSMU Preparations - 200 MCQs With Keys.txt"
+  },
+  {
+    "id": "q416",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "Full Circle = ?",
+    "options": [
+      "π Radian",
+      "2π Radian",
+      "π/2 Radian",
+      "360 Radian"
+    ],
+    "correct_answer": "2π Radian",
+    "source_pdf": "DUHS & JSMU Preparations - 200 MCQs With Keys.txt"
+  },
+  {
+    "id": "q417",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "Full Circle in degrees = ?",
+    "options": [
+      "90°",
+      "180°",
+      "270°",
+      "360°"
+    ],
+    "correct_answer": "360°",
+    "source_pdf": "DUHS & JSMU Preparations - 200 MCQs With Keys.txt"
+  },
+  {
+    "id": "q418",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "Half Circle = ?",
+    "options": [
+      "180° = π Radian",
+      "90° = π Radian",
+      "360° = π Radian",
+      "45° = π Radian"
+    ],
+    "correct_answer": "180° = π Radian",
+    "source_pdf": "DUHS & JSMU Preparations - 200 MCQs With Keys.txt"
+  },
+  {
+    "id": "q419",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "Quarter Circle = ?",
+    "options": [
+      "π Radian",
+      "2π Radian",
+      "π/2 Radian",
+      "π/4 Radian"
+    ],
+    "correct_answer": "π/2 Radian",
+    "source_pdf": "DUHS & JSMU Preparations - 200 MCQs With Keys.txt"
+  },
+  {
+    "id": "q420",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "90° = ?",
+    "options": [
+      "π Radian",
+      "π/2 Radian",
+      "2π Radian",
+      "π/4 Radian"
+    ],
+    "correct_answer": "π/2 Radian",
+    "source_pdf": "DUHS & JSMU Preparations - 200 MCQs With Keys.txt"
+  },
+  {
+    "id": "q421",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "180° = ?",
+    "options": [
+      "π Radian",
+      "2π Radian",
+      "π/2 Radian",
+      "3π Radian"
+    ],
+    "correct_answer": "π Radian",
+    "source_pdf": "DUHS & JSMU Preparations - 200 MCQs With Keys.txt"
+  },
+  {
+    "id": "q422",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "360° = ?",
+    "options": [
+      "π Radian",
+      "2π Radian",
+      "π/2 Radian",
+      "4π Radian"
+    ],
+    "correct_answer": "2π Radian",
+    "source_pdf": "DUHS & JSMU Preparations - 200 MCQs With Keys.txt"
+  },
+  {
+    "id": "q423",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "Dimension of Radian is?",
+    "options": [
+      "[L]",
+      "[M]",
+      "[T]",
+      "Dimensionless"
+    ],
+    "correct_answer": "Dimensionless",
+    "source_pdf": "DUHS & JSMU Preparations - 200 MCQs With Keys.txt"
+  },
+  {
+    "id": "q424",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "Why Radian is dimensionless?",
+    "options": [
+      "Because m / m cancel",
+      "Because it has mass",
+      "Because it has time",
+      "Because it is big"
+    ],
+    "correct_answer": "Because m / m cancel",
+    "source_pdf": "DUHS & JSMU Preparations - 200 MCQs With Keys.txt"
+  },
+  {
+    "id": "q425",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "Radian is used for?",
+    "options": [
+      "3D",
+      "2D / Circle",
+      "Volume",
+      "Mass"
+    ],
+    "correct_answer": "2D / Circle",
+    "source_pdf": "DUHS & JSMU Preparations - 200 MCQs With Keys.txt"
+  },
+  {
+    "id": "q426",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "If r = 2 m and S = 2 m, θ = ?",
+    "options": [
+      "2 Radian",
+      "1 Radian",
+      "4 Radian",
+      "0.5 Radian"
+    ],
+    "correct_answer": "1 Radian",
+    "source_pdf": "DUHS & JSMU Preparations - 200 MCQs With Keys.txt"
+  },
+  {
+    "id": "q427",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "If r = 2 m and S = 4 m, θ = ?",
+    "options": [
+      "1 Radian",
+      "2 Radian",
+      "4 Radian",
+      "8 Radian"
+    ],
+    "correct_answer": "2 Radian",
+    "source_pdf": "DUHS & JSMU Preparations - 200 MCQs With Keys.txt"
+  },
+  {
+    "id": "q428",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "If r = 3 m and S = 6 m, θ = ?",
+    "options": [
+      "1 Radian",
+      "2 Radian",
+      "3 Radian",
+      "6 Radian"
+    ],
+    "correct_answer": "2 Radian",
+    "source_pdf": "DUHS & JSMU Preparations - 200 MCQs With Keys.txt"
+  },
+  {
+    "id": "q429",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "If r = 4 m and S = 2 m, θ = ?",
+    "options": [
+      "2 Radian",
+      "0.5 Radian",
+      "1 Radian",
+      "8 Radian"
+    ],
+    "correct_answer": "0.5 Radian",
+    "source_pdf": "DUHS & JSMU Preparations - 200 MCQs With Keys.txt"
+  },
+  {
+    "id": "q430",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "Which is larger?",
+    "options": [
+      "1 Radian",
+      "1 Degree",
+      "Both equal",
+      "Cannot say"
+    ],
+    "correct_answer": "1 Radian",
+    "source_pdf": "DUHS & JSMU Preparations - 200 MCQs With Keys.txt"
+  },
+  {
+    "id": "q431",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "π value is?",
+    "options": [
+      "2.14",
+      "3.14",
+      "3.41",
+      "1.34"
+    ],
+    "correct_answer": "3.14",
+    "source_pdf": "DUHS & JSMU Preparations - 200 MCQs With Keys.txt"
+  },
+  {
+    "id": "q432",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "2π Radian in degrees = ?",
+    "options": [
+      "180°",
+      "360°",
+      "90°",
+      "270°"
+    ],
+    "correct_answer": "360°",
+    "source_pdf": "DUHS & JSMU Preparations - 200 MCQs With Keys.txt"
+  },
+  {
+    "id": "q433",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "Steradian is unit of?",
+    "options": [
+      "Plane Angle",
+      "Solid Angle",
+      "Length",
+      "Mass"
+    ],
+    "correct_answer": "Solid Angle",
+    "source_pdf": "DUHS & JSMU Preparations - 200 MCQs With Keys.txt"
+  },
+  {
+    "id": "q434",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "θ is symbol of?",
+    "options": [
+      "Radius",
+      "Arc",
+      "Angle",
+      "Diameter"
+    ],
+    "correct_answer": "Angle",
+    "source_pdf": "DUHS & JSMU Preparations - 200 MCQs With Keys.txt"
+  },
+  {
+    "id": "q435",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "Arc length formula is?",
+    "options": [
+      "S = r θ",
+      "S = r / θ",
+      "S = r + θ",
+      "S = r − θ"
+    ],
+    "correct_answer": "S = r θ",
+    "source_pdf": "DUHS & JSMU Preparations - 200 MCQs With Keys.txt"
+  },
+  {
+    "id": "q436",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "Radius formula from θ is?",
+    "options": [
+      "r = S / θ",
+      "r = S × θ",
+      "r = S + θ",
+      "r = S − θ"
+    ],
+    "correct_answer": "r = S / θ",
+    "source_pdf": "DUHS & JSMU Preparations - 200 MCQs With Keys.txt"
+  },
+  {
+    "id": "q437",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "If θ = 2 Radian and r = 5 m, S = ?",
+    "options": [
+      "2.5 m",
+      "10 m",
+      "7 m",
+      "3 m"
+    ],
+    "correct_answer": "10 m",
+    "source_pdf": "DUHS & JSMU Preparations - 200 MCQs With Keys.txt"
+  },
+  {
+    "id": "q438",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "1 Degree = how many Radians?",
+    "options": [
+      "π / 180",
+      "180 / π",
+      "2π",
+      "π"
+    ],
+    "correct_answer": "π / 180",
+    "source_pdf": "DUHS & JSMU Preparations - 200 MCQs With Keys.txt"
+  },
+  {
+    "id": "q439",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "1 Radian = how many Degrees?",
+    "options": [
+      "180 / π",
+      "π / 180",
+      "360 / π",
+      "π / 360"
+    ],
+    "correct_answer": "180 / π",
+    "source_pdf": "DUHS & JSMU Preparations - 200 MCQs With Keys.txt"
+  },
+  {
+    "id": "q440",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "Supplementary unit for plane angle is?",
+    "options": [
+      "Steradian",
+      "Radian",
+      "Metre",
+      "Second"
+    ],
+    "correct_answer": "Radian",
+    "source_pdf": "DUHS & JSMU Preparations - 200 MCQs With Keys.txt"
+  },
+  {
+    "id": "q441",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "Supplementary unit for solid angle is?",
+    "options": [
+      "Radian",
+      "Steradian",
+      "Degree",
+      "Metre"
+    ],
+    "correct_answer": "Steradian",
+    "source_pdf": "DUHS & JSMU Preparations - 200 MCQs With Keys.txt"
+  },
+  {
+    "id": "q442",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "Angle at centre when arc = radius is called?",
+    "options": [
+      "Degree",
+      "Radian",
+      "Steradian",
+      "Revolution"
+    ],
+    "correct_answer": "Radian",
+    "source_pdf": "DUHS & JSMU Preparations - 200 MCQs With Keys.txt"
+  },
+  {
+    "id": "q443",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "270° = ?",
+    "options": [
+      "π Radian",
+      "3π/2 Radian",
+      "π/2 Radian",
+      "2π Radian"
+    ],
+    "correct_answer": "3π/2 Radian",
+    "source_pdf": "DUHS & JSMU Preparations - 200 MCQs With Keys.txt"
+  },
+  {
+    "id": "q444",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "What is a Prefix?",
+    "options": [
+      "Word added after unit",
+      "Word added before unit to make it large or small",
+      "A unit itself",
+      "Symbol of force"
+    ],
+    "correct_answer": "Word added before unit to make it large or small",
+    "source_pdf": "DUHS & JSMU Preparations - 200 MCQs With Keys.txt"
+  },
+  {
+    "id": "q445",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "Prefix is added?",
+    "options": [
+      "Before unit",
+      "After unit",
+      "In middle",
+      "Nowhere"
+    ],
+    "correct_answer": "Before unit",
+    "source_pdf": "DUHS & JSMU Preparations - 200 MCQs With Keys.txt"
+  },
+  {
+    "id": "q446",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "Kilo means?",
+    "options": [
+      "102",
+      "103",
+      "106",
+      "10−3"
+    ],
+    "correct_answer": "103",
+    "source_pdf": "DUHS & JSMU Preparations - 200 MCQs With Keys.txt"
+  },
+  {
+    "id": "q447",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "1 km = ?",
+    "options": [
+      "10 m",
+      "100 m",
+      "1000 m",
+      "10000 m"
+    ],
+    "correct_answer": "1000 m",
+    "source_pdf": "DUHS & JSMU Preparations - 200 MCQs With Keys.txt"
+  },
+  {
+    "id": "q448",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "Symbol of Kilo is?",
+    "options": [
+      "K",
+      "k",
+      "Kg",
+      "kl"
+    ],
+    "correct_answer": "k",
+    "source_pdf": "DUHS & JSMU Preparations - 200 MCQs With Keys.txt"
+  },
+  {
+    "id": "q449",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "Mega = ?",
+    "options": [
+      "103",
+      "106",
+      "109",
+      "10−6"
+    ],
+    "correct_answer": "106",
+    "source_pdf": "DUHS & JSMU Preparations - 200 MCQs With Keys.txt"
+  },
+  {
+    "id": "q450",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "Symbol of Mega is?",
+    "options": [
+      "m",
+      "M",
+      "Me",
+      "mg"
+    ],
+    "correct_answer": "M",
+    "source_pdf": "DUHS & JSMU Preparations - 200 MCQs With Keys.txt"
+  },
+  {
+    "id": "q451",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "Giga = ?",
+    "options": [
+      "103",
+      "106",
+      "109",
+      "10−9"
+    ],
+    "correct_answer": "109",
+    "source_pdf": "DUHS & JSMU Preparations - 200 MCQs With Keys.txt"
+  },
+  {
+    "id": "q452",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "Symbol of Giga is?",
+    "options": [
+      "g",
+      "G",
+      "Gi",
+      "ga"
+    ],
+    "correct_answer": "G",
+    "source_pdf": "DUHS & JSMU Preparations - 200 MCQs With Keys.txt"
+  },
+  {
+    "id": "q453",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "Tera = ?",
+    "options": [
+      "109",
+      "1012",
+      "106",
+      "103"
+    ],
+    "correct_answer": "1012",
+    "source_pdf": "DUHS & JSMU Preparations - 200 MCQs With Keys.txt"
+  },
+  {
+    "id": "q454",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "Milli = ?",
+    "options": [
+      "103",
+      "10−3",
+      "10−6",
+      "10−9"
+    ],
+    "correct_answer": "10−3",
+    "source_pdf": "DUHS & JSMU Preparations - 200 MCQs With Keys.txt"
+  },
+  {
+    "id": "q455",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "Symbol of Milli is?",
+    "options": [
+      "M",
+      "m",
+      "Mi",
+      "ml"
+    ],
+    "correct_answer": "m",
+    "source_pdf": "DUHS & JSMU Preparations - 200 MCQs With Keys.txt"
+  },
+  {
+    "id": "q456",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "Micro = ?",
+    "options": [
+      "10−3",
+      "10−6",
+      "10−9",
+      "106"
+    ],
+    "correct_answer": "10−6",
+    "source_pdf": "DUHS & JSMU Preparations - 200 MCQs With Keys.txt"
+  },
+  {
+    "id": "q457",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "Symbol of Micro is?",
+    "options": [
+      "m",
+      "n",
+      "µ",
+      "M"
+    ],
+    "correct_answer": "µ",
+    "source_pdf": "DUHS & JSMU Preparations - 200 MCQs With Keys.txt"
+  },
+  {
+    "id": "q458",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "Nano = ?",
+    "options": [
+      "10−3",
+      "10−6",
+      "10−9",
+      "109"
+    ],
+    "correct_answer": "10−9",
+    "source_pdf": "DUHS & JSMU Preparations - 200 MCQs With Keys.txt"
+  },
+  {
+    "id": "q459",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "Symbol of Nano is?",
+    "options": [
+      "N",
+      "n",
+      "Na",
+      "no"
+    ],
+    "correct_answer": "n",
+    "source_pdf": "DUHS & JSMU Preparations - 200 MCQs With Keys.txt"
+  },
+  {
+    "id": "q460",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "Pico = ?",
+    "options": [
+      "10−9",
+      "10−12",
+      "10−6",
+      "10−3"
+    ],
+    "correct_answer": "10−12",
+    "source_pdf": "DUHS & JSMU Preparations - 200 MCQs With Keys.txt"
+  },
+  {
+    "id": "q461",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "1 mm = ?",
+    "options": [
+      "0.1 m",
+      "0.01 m",
+      "0.001 m",
+      "0.000001 m"
+    ],
+    "correct_answer": "0.001 m",
+    "source_pdf": "DUHS & JSMU Preparations - 200 MCQs With Keys.txt"
+  },
+  {
+    "id": "q462",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "1 Micrometre = ?",
+    "options": [
+      "10−3 m",
+      "10−6 m",
+      "10−9 m",
+      "103 m"
+    ],
+    "correct_answer": "10−6 m",
+    "source_pdf": "DUHS & JSMU Preparations - 200 MCQs With Keys.txt"
+  },
+  {
+    "id": "q464",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "1 Megametre = ?",
+    "options": [
+      "103 m",
+      "106 m",
+      "109 m",
+      "10−6 m"
+    ],
+    "correct_answer": "106 m",
+    "source_pdf": "DUHS & JSMU Preparations - 200 MCQs With Keys.txt"
+  },
+  {
+    "id": "q465",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "1 Gigametre = ?",
+    "options": [
+      "106 m",
+      "109 m",
+      "103 m",
+      "10−9 m"
+    ],
+    "correct_answer": "109 m",
+    "source_pdf": "DUHS & JSMU Preparations - 200 MCQs With Keys.txt"
+  },
+  {
+    "id": "q466",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "1 mg = ?",
+    "options": [
+      "10−3 g",
+      "10−6 g",
+      "103 g",
+      "106 g"
+    ],
+    "correct_answer": "10−3 g",
+    "source_pdf": "DUHS & JSMU Preparations - 200 MCQs With Keys.txt"
+  },
+  {
+    "id": "q467",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "1 µg = ?",
+    "options": [
+      "10−3 g",
+      "10−6 g",
+      "10−9 g",
+      "103 g"
+    ],
+    "correct_answer": "10−6 g",
+    "source_pdf": "DUHS & JSMU Preparations - 200 MCQs With Keys.txt"
+  },
+  {
+    "id": "q468",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "Which prefix is largest?",
+    "options": [
+      "Kilo",
+      "Mega",
+      "Giga",
+      "Milli"
+    ],
+    "correct_answer": "Giga",
+    "source_pdf": "DUHS & JSMU Preparations - 200 MCQs With Keys.txt"
+  },
+  {
+    "id": "q469",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "Which prefix is smallest?",
+    "options": [
+      "Milli",
+      "Micro",
+      "Nano",
+      "Kilo"
+    ],
+    "correct_answer": "Nano",
+    "source_pdf": "DUHS & JSMU Preparations - 200 MCQs With Keys.txt"
+  },
+  {
+    "id": "q470",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "Deci = ?",
+    "options": [
+      "10−1",
+      "10−2",
+      "10−3",
+      "101"
+    ],
+    "correct_answer": "10−1",
+    "source_pdf": "DUHS & JSMU Preparations - 200 MCQs With Keys.txt"
+  },
+  {
+    "id": "q471",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "Centi = ?",
+    "options": [
+      "10−1",
+      "10−2",
+      "10−3",
+      "102"
+    ],
+    "correct_answer": "10−2",
+    "source_pdf": "DUHS & JSMU Preparations - 200 MCQs With Keys.txt"
+  },
+  {
+    "id": "q472",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "Deca = ?",
+    "options": [
+      "101",
+      "102",
+      "103",
+      "10−1"
+    ],
+    "correct_answer": "101",
+    "source_pdf": "DUHS & JSMU Preparations - 200 MCQs With Keys.txt"
+  },
+  {
+    "id": "q473",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "Hecto = ?",
+    "options": [
+      "101",
+      "102",
+      "103",
+      "106"
+    ],
+    "correct_answer": "102",
+    "source_pdf": "DUHS & JSMU Preparations - 200 MCQs With Keys.txt"
+  },
+  {
+    "id": "q474",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "1 cm = ?",
+    "options": [
+      "0.1 m",
+      "0.01 m",
+      "0.001 m",
+      "1 m"
+    ],
+    "correct_answer": "0.01 m",
+    "source_pdf": "DUHS & JSMU Preparations - 200 MCQs With Keys.txt"
+  },
+  {
+    "id": "q475",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "1 dm = ?",
+    "options": [
+      "0.1 m",
+      "0.01 m",
+      "0.001 m",
+      "10 m"
+    ],
+    "correct_answer": "0.1 m",
+    "source_pdf": "DUHS & JSMU Preparations - 200 MCQs With Keys.txt"
+  },
+  {
+    "id": "q476",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "Prefix makes unit?",
+    "options": [
+      "Only large",
+      "Only small",
+      "Large or small",
+      "No change"
+    ],
+    "correct_answer": "Large or small",
+    "source_pdf": "DUHS & JSMU Preparations - 200 MCQs With Keys.txt"
+  },
+  {
+    "id": "q477",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "Why we use Prefix?",
+    "options": [
+      "To make numbers easy",
+      "To make numbers difficult",
+      "To change quantity",
+      "To find force"
+    ],
+    "correct_answer": "To make numbers easy",
+    "source_pdf": "DUHS & JSMU Preparations - 200 MCQs With Keys.txt"
+  },
+  {
+    "id": "q478",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "2 km = ?",
+    "options": [
+      "20 m",
+      "200 m",
+      "2000 m",
+      "20000 m"
+    ],
+    "correct_answer": "2000 m",
+    "source_pdf": "DUHS & JSMU Preparations - 200 MCQs With Keys.txt"
+  },
+  {
+    "id": "q479",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "3 mm = ?",
+    "options": [
+      "0.3 m",
+      "0.03 m",
+      "0.003 m",
+      "0.0003 m"
+    ],
+    "correct_answer": "0.003 m",
+    "source_pdf": "DUHS & JSMU Preparations - 200 MCQs With Keys.txt"
+  },
+  {
+    "id": "q480",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "5 µm = ?",
+    "options": [
+      "5 × 10−3 m",
+      "5 × 10−6 m",
+      "5 × 10−9 m",
+      "5 × 103 m"
+    ],
+    "correct_answer": "5 × 10−6 m",
+    "source_pdf": "DUHS & JSMU Preparations - 200 MCQs With Keys.txt"
+  },
+  {
+    "id": "q481",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "1 Gigabyte = ?",
+    "options": [
+      "106 bytes",
+      "109 bytes",
+      "103 bytes",
+      "10−9 bytes"
+    ],
+    "correct_answer": "109 bytes",
+    "source_pdf": "DUHS & JSMU Preparations - 200 MCQs With Keys.txt"
+  },
+  {
+    "id": "q482",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "1 Megabyte = ?",
+    "options": [
+      "103 bytes",
+      "106 bytes",
+      "109 bytes",
+      "1012 bytes"
+    ],
+    "correct_answer": "106 bytes",
+    "source_pdf": "DUHS & JSMU Preparations - 200 MCQs With Keys.txt"
+  },
+  {
+    "id": "q483",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "Which is correct order from large to small?",
+    "options": [
+      "Giga > Mega > Kilo > Milli",
+      "Kilo > Mega > Giga > Milli",
+      "Milli > Kilo > Mega > Giga",
+      "Mega > Giga > Kilo > Milli"
+    ],
+    "correct_answer": "Giga > Mega > Kilo > Milli",
+    "source_pdf": "DUHS & JSMU Preparations - 200 MCQs With Keys.txt"
+  },
+  {
+    "id": "q484",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "Kilo + Metre = ?",
+    "options": [
+      "Millimetre",
+      "Kilometre",
+      "Micrometre",
+      "Nanometre"
+    ],
+    "correct_answer": "Kilometre",
+    "source_pdf": "DUHS & JSMU Preparations - 200 MCQs With Keys.txt"
+  },
+  {
+    "id": "q485",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "Milli + Metre = ?",
+    "options": [
+      "Kilometre",
+      "Millimetre",
+      "Micrometre",
+      "Megametre"
+    ],
+    "correct_answer": "Millimetre",
+    "source_pdf": "DUHS & JSMU Preparations - 200 MCQs With Keys.txt"
+  },
+  {
+    "id": "q486",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "Nano + Metre = ?",
+    "options": [
+      "Nanometre",
+      "Millimetre",
+      "Kilometre",
+      "Megametre"
+    ],
+    "correct_answer": "Nanometre",
+    "source_pdf": "DUHS & JSMU Preparations - 200 MCQs With Keys.txt"
+  },
+  {
+    "id": "q487",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "Micro + Second = ?",
+    "options": [
+      "Millisecond",
+      "Microsecond",
+      "Nanosecond",
+      "Kilosecond"
+    ],
+    "correct_answer": "Microsecond",
+    "source_pdf": "DUHS & JSMU Preparations - 200 MCQs With Keys.txt"
+  },
+  {
+    "id": "q488",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "Scientific Notation formula is?",
+    "options": [
+      "N + 10n",
+      "N × 10n",
+      "N − 10n",
+      "N / 10n"
+    ],
+    "correct_answer": "N × 10n",
+    "source_pdf": "DUHS & JSMU Preparations - 200 MCQs With Keys.txt"
+  },
+  {
+    "id": "q489",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "In Scientific Notation, N must be between?",
+    "options": [
+      "0 and 1",
+      "1 and 10",
+      "10 and 100",
+      "Any number"
+    ],
+    "correct_answer": "1 and 10",
+    "source_pdf": "DUHS & JSMU Preparations - 200 MCQs With Keys.txt"
+  },
+  {
+    "id": "q490",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "2500 in Scientific Notation is?",
+    "options": [
+      "25 × 102",
+      "2.5 × 103",
+      "250 × 101",
+      "0.25 × 104"
+    ],
+    "correct_answer": "2.5 × 103",
+    "source_pdf": "DUHS & JSMU Preparations - 200 MCQs With Keys.txt"
+  },
+  {
+    "id": "q491",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "0.001 in Scientific Notation is?",
+    "options": [
+      "1 × 103",
+      "1 × 10−3",
+      "1 × 102",
+      "1 × 10−2"
+    ],
+    "correct_answer": "1 × 10−3",
+    "source_pdf": "DUHS & JSMU Preparations - 200 MCQs With Keys.txt"
+  },
+  {
+    "id": "q492",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "1000 = ?",
+    "options": [
+      "1 × 102",
+      "1 × 103",
+      "1 × 104",
+      "1 × 101"
+    ],
+    "correct_answer": "1 × 103",
+    "source_pdf": "DUHS & JSMU Preparations - 200 MCQs With Keys.txt"
+  },
+  {
+    "id": "q493",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "50000 = ?",
+    "options": [
+      "5 × 103",
+      "5 × 104",
+      "5 × 105",
+      "0.5 × 105"
+    ],
+    "correct_answer": "5 × 104",
+    "source_pdf": "DUHS & JSMU Preparations - 200 MCQs With Keys.txt"
+  },
+  {
+    "id": "q495",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "Why do we use Scientific Notation?",
+    "options": [
+      "To make numbers difficult",
+      "To write very large or small numbers in short form",
+      "To change units",
+      "To find force"
+    ],
+    "correct_answer": "To write very large or small numbers in short form",
+    "source_pdf": "DUHS & JSMU Preparations - 200 MCQs With Keys.txt"
+  },
+  {
+    "id": "q496",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "Power of a large number is?",
+    "options": [
+      "Negative",
+      "Positive",
+      "Zero",
+      "Always 1"
+    ],
+    "correct_answer": "Positive",
+    "source_pdf": "DUHS & JSMU Preparations - 200 MCQs With Keys.txt"
+  },
+  {
+    "id": "q497",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "Power of a small number is?",
+    "options": [
+      "Positive",
+      "Negative",
+      "Zero",
+      "Always 1"
+    ],
+    "correct_answer": "Negative",
+    "source_pdf": "DUHS & JSMU Preparations - 200 MCQs With Keys.txt"
+  },
+  {
+    "id": "q498",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "100 = ?",
+    "options": [
+      "1 × 101",
+      "1 × 102",
+      "1 × 103",
+      "1 × 100"
+    ],
+    "correct_answer": "1 × 102",
+    "source_pdf": "DUHS & JSMU Preparations - 200 MCQs With Keys.txt"
+  },
+  {
+    "id": "q499",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "10 = ?",
+    "options": [
+      "1 × 100",
+      "1 × 101",
+      "1 × 102",
+      "1 × 10−1"
+    ],
+    "correct_answer": "1 × 101",
+    "source_pdf": "DUHS & JSMU Preparations - 200 MCQs With Keys.txt"
+  },
+  {
+    "id": "q500",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "1 = ?",
+    "options": [
+      "1 × 101",
+      "1 × 100",
+      "1 × 10−1",
+      "1 × 102"
+    ],
+    "correct_answer": "1 × 100",
+    "source_pdf": "DUHS & JSMU Preparations - 200 MCQs With Keys.txt"
+  },
+  {
+    "id": "q501",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "0.1 = ?",
+    "options": [
+      "1 × 101",
+      "1 × 10−1",
+      "1 × 10−2",
+      "1 × 100"
+    ],
+    "correct_answer": "1 × 10−1",
+    "source_pdf": "DUHS & JSMU Preparations - 200 MCQs With Keys.txt"
+  },
+  {
+    "id": "q502",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "0.01 = ?",
+    "options": [
+      "1 × 10−1",
+      "1 × 10−2",
+      "1 × 10−3",
+      "1 × 102"
+    ],
+    "correct_answer": "1 × 10−2",
+    "source_pdf": "DUHS & JSMU Preparations - 200 MCQs With Keys.txt"
+  },
+  {
+    "id": "q503",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "3000 = ?",
+    "options": [
+      "3 × 102",
+      "3 × 103",
+      "3 × 104",
+      "0.3 × 104"
+    ],
+    "correct_answer": "3 × 103",
+    "source_pdf": "DUHS & JSMU Preparations - 200 MCQs With Keys.txt"
+  },
+  {
+    "id": "q504",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "45000 = ?",
+    "options": [
+      "4.5 × 103",
+      "4.5 × 104",
+      "4.5 × 105",
+      "45 × 103"
+    ],
+    "correct_answer": "4.5 × 104",
+    "source_pdf": "DUHS & JSMU Preparations - 200 MCQs With Keys.txt"
+  },
+  {
+    "id": "q505",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "0.0005 = ?",
+    "options": [
+      "5 × 10−3",
+      "5 × 10−4",
+      "5 × 10−3",
+      "0.5 × 10−3"
+    ],
+    "correct_answer": "5 × 10−4",
+    "source_pdf": "DUHS & JSMU Preparations - 200 MCQs With Keys.txt"
+  },
+  {
+    "id": "q506",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "0.0000001 = ?",
+    "options": [
+      "1 × 10−6",
+      "1 × 10−7",
+      "1 × 10−8",
+      "1 × 10−5"
+    ],
+    "correct_answer": "1 × 10−7",
+    "source_pdf": "DUHS & JSMU Preparations - 200 MCQs With Keys.txt"
+  },
+  {
+    "id": "q507",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "6000000 = ?",
+    "options": [
+      "6 × 105",
+      "6 × 106",
+      "6 × 107",
+      "0.6 × 107"
+    ],
+    "correct_answer": "6 × 106",
+    "source_pdf": "DUHS & JSMU Preparations - 200 MCQs With Keys.txt"
+  },
+  {
+    "id": "q508",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "0.002 = ?",
+    "options": [
+      "2 × 10−2",
+      "2 × 10−3",
+      "2 × 10−4",
+      "2 × 103"
+    ],
+    "correct_answer": "2 × 10−3",
+    "source_pdf": "DUHS & JSMU Preparations - 200 MCQs With Keys.txt"
+  },
+  {
+    "id": "q509",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "Which is NOT in Scientific Notation?",
+    "options": [
+      "2.5 × 103",
+      "25 × 102",
+      "1 × 103",
+      "9.8 × 102"
+    ],
+    "correct_answer": "25 × 102",
+    "source_pdf": "DUHS & JSMU Preparations - 200 MCQs With Keys.txt"
+  },
+  {
+    "id": "q510",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "Which is in Scientific Notation?",
+    "options": [
+      "15 × 102",
+      "1.5 × 103",
+      "0.5 × 103",
+      "150 × 101"
+    ],
+    "correct_answer": "1.5 × 103",
+    "source_pdf": "DUHS & JSMU Preparations - 200 MCQs With Keys.txt"
+  },
+  {
+    "id": "q511",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "2.5 × 103 = ?",
+    "options": [
+      "25",
+      "250",
+      "2500",
+      "25000"
+    ],
+    "correct_answer": "2500",
+    "source_pdf": "DUHS & JSMU Preparations - 200 MCQs With Keys.txt"
+  },
+  {
+    "id": "q512",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "1.2 × 10−3 = ?",
+    "options": [
+      "0.12",
+      "0.012",
+      "0.0012",
+      "0.00012"
+    ],
+    "correct_answer": "0.0012",
+    "source_pdf": "DUHS & JSMU Preparations - 200 MCQs With Keys.txt"
+  },
+  {
+    "id": "q513",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "Avogadro number in Scientific Notation is?",
+    "options": [
+      "6.02 × 1023",
+      "6.02 × 10−23",
+      "6.02 × 1022",
+      "6.02 × 1024"
+    ],
+    "correct_answer": "6.02 × 1023",
+    "source_pdf": "DUHS & JSMU Preparations - 200 MCQs With Keys.txt"
+  },
+  {
+    "id": "q514",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "Speed of light = 300000000 m/s in Scientific Notation is?",
+    "options": [
+      "3 × 107 m/s",
+      "3 × 108 m/s",
+      "3 × 109 m/s",
+      "3 × 106 m/s"
+    ],
+    "correct_answer": "3 × 108 m/s",
+    "source_pdf": "DUHS & JSMU Preparations - 200 MCQs With Keys.txt"
+  },
+  {
+    "id": "q515",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "Mass of electron = 0.000000000000000000000000000000911 kg is?",
+    "options": [
+      "9.11 × 10−31 kg",
+      "9.11 × 10−30 kg",
+      "9.11 × 10−32 kg",
+      "9.11 × 10−28 kg"
+    ],
+    "correct_answer": "9.11 × 10−31 kg",
+    "source_pdf": "DUHS & JSMU Preparations - 200 MCQs With Keys.txt"
+  },
+  {
+    "id": "q516",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "If decimal moves to left, power becomes?",
+    "options": [
+      "Negative",
+      "Positive",
+      "Zero",
+      "No change"
+    ],
+    "correct_answer": "Positive",
+    "source_pdf": "DUHS & JSMU Preparations - 200 MCQs With Keys.txt"
+  },
+  {
+    "id": "q517",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "If decimal moves to right, power becomes?",
+    "options": [
+      "Positive",
+      "Negative",
+      "Zero",
+      "No change"
+    ],
+    "correct_answer": "Negative",
+    "source_pdf": "DUHS & JSMU Preparations - 200 MCQs With Keys.txt"
+  },
+  {
+    "id": "q518",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "7500 = ?",
+    "options": [
+      "7.5 × 102",
+      "7.5 × 103",
+      "7.5 × 104",
+      "75 × 102"
+    ],
+    "correct_answer": "7.5 × 103",
+    "source_pdf": "DUHS & JSMU Preparations - 200 MCQs With Keys.txt"
+  },
+  {
+    "id": "q519",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "0.00025 = ?",
+    "options": [
+      "2.5 × 10−3",
+      "2.5 × 10−4",
+      "2.5 × 10−5",
+      "25 × 10−5"
+    ],
+    "correct_answer": "2.5 × 10−4",
+    "source_pdf": "DUHS & JSMU Preparations - 200 MCQs With Keys.txt"
+  },
+  {
+    "id": "q520",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "120000 = ?",
+    "options": [
+      "1.2 × 104",
+      "1.2 × 105",
+      "1.2 × 106",
+      "12 × 104"
+    ],
+    "correct_answer": "1.2 × 104",
+    "source_pdf": "DUHS & JSMU Preparations - 200 MCQs With Keys.txt"
+  },
+  {
+    "id": "q521",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "According to Charles’ law, for a given mass of gas:",
+    "options": [
+      "P × V = constant",
+      "V/T = constant",
+      "P/T = constant",
+      "V × T = constant"
+    ],
+    "correct_answer": "V/T = constant",
+    "source_pdf": "JSMU BS Medical Technology Entry Test Held on 24 January 2025.txt"
+  },
+  {
+    "id": "q522",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "Energy stored in food is:",
+    "options": [
+      "Electrical",
+      "Kinetic",
+      "Chemical",
+      "Potential"
+    ],
+    "correct_answer": "Chemical",
+    "source_pdf": "JSMU BS Medical Technology Entry Test Held on 24 January 2025.txt"
+  },
+  {
+    "id": "q523",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "Gas showing least density is:",
+    "options": [
+      "Oxygen",
+      "Hydrogen",
+      "Nitrogen",
+      "Carbon dioxide"
+    ],
+    "correct_answer": "Hydrogen",
+    "source_pdf": "JSMU BS Medical Technology Entry Test Held on 24 January 2025.txt"
+  }
+]

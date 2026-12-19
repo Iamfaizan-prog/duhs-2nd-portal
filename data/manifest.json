@@ -1,6 +1,9 @@
 {
   "files": [
-    "jsmu-2025.json",
-    "jsmu_combined_bank.json"
+    "subjects/biology.json",
+    "subjects/chemistry.json",
+    "subjects/physics.json",
+    "subjects/english.json",
+    "subjects/miscellaneous.json"
   ]
 }
