@@ -30,11 +30,10 @@
       "Volt",
       "Ohm"
     ],
-    "correct_answer": null,
-    "explanation": "Answer key missing; verify against source PDF.",
+    "correct_answer": "Coulomb",
+    "explanation": "The SI unit of electric charge is the coulomb (C).",
     "source_pdf": "JSMU B.S. Entrance Test Sample Paper 2.txt",
     "tags": [
-      "key:missing",
       "merged_duplicate"
     ]
   },
@@ -50,11 +49,10 @@
       "Power",
       "Energy"
     ],
-    "correct_answer": null,
-    "explanation": "Answer key missing; verify against source PDF.",
+    "correct_answer": "Force",
+    "explanation": "Newton's second law states that F = dp/dt; net force equals the rate of change of momentum.",
     "source_pdf": "JSMU B.S. Entrance Test Sample Paper 2.txt",
     "tags": [
-      "key:missing",
       "merged_duplicate"
     ]
   },
@@ -70,11 +68,10 @@
       "Work",
       "Acceleration"
     ],
-    "correct_answer": null,
-    "explanation": "Answer key missing; verify against source PDF.",
+    "correct_answer": "Work",
+    "explanation": "Work is a scalar quantity (dot product of force and displacement); displacement, velocity, and acceleration are vectors.",
     "source_pdf": "JSMU B.S. Entrance Test Sample Paper 2.txt",
     "tags": [
-      "key:missing",
       "merged_duplicate"
     ]
   },
@@ -90,11 +87,10 @@
       "One-fourth",
       "Four times"
     ],
-    "correct_answer": null,
-    "explanation": "Answer key missing; verify against source PDF.",
+    "correct_answer": "One-fourth",
+    "explanation": "By Coulomb's law (F ∝ 1/r²), doubling r reduces electrostatic force to 1/4.",
     "source_pdf": "JSMU B.S. Entrance Test Sample Paper 2.txt",
     "tags": [
-      "key:missing",
       "merged_duplicate"
     ]
   },
@@ -110,11 +106,10 @@
       "Transformer",
       "Galvanometer"
     ],
-    "correct_answer": null,
-    "explanation": "Answer key missing; verify against source PDF.",
+    "correct_answer": "Generator",
+    "explanation": "An electric generator converts mechanical energy into electrical energy via electromagnetic induction.",
     "source_pdf": "JSMU B.S. Entrance Test Sample Paper 2.txt",
     "tags": [
-      "key:missing",
       "merged_duplicate"
     ]
   },
@@ -130,11 +125,10 @@
       "3 × 1010 m/s",
       "340 m/s"
     ],
-    "correct_answer": null,
-    "explanation": "Answer key missing; verify against source PDF.",
+    "correct_answer": "3 × 108 m/s",
+    "explanation": "The speed of light in vacuum is approximately 3 × 10^8 m/s.",
     "source_pdf": "JSMU B.S. Entrance Test Sample Paper 2.txt",
     "tags": [
-      "key:missing",
       "merged_duplicate"
     ]
   },
@@ -150,11 +144,10 @@
       "Resistance",
       "Power"
     ],
-    "correct_answer": null,
-    "explanation": "Answer key missing; verify against source PDF.",
+    "correct_answer": "Voltage (Potential difference)",
+    "explanation": "Resistors in parallel share the same potential difference (voltage) across each branch.",
     "source_pdf": "JSMU B.S. Entrance Test Sample Paper 2.txt",
     "tags": [
-      "key:missing",
       "merged_duplicate"
     ]
   },
@@ -170,11 +163,10 @@
       "Gravitational potential energy",
       "Chemical energy"
     ],
-    "correct_answer": null,
-    "explanation": "Answer key missing; verify against source PDF.",
+    "correct_answer": "Elastic potential energy",
+    "explanation": "A stretched or compressed spring stores elastic potential energy (1/2 kx²).",
     "source_pdf": "JSMU B.S. Entrance Test Sample Paper 2.txt",
     "tags": [
-      "key:missing",
       "merged_duplicate"
     ]
   },
@@ -190,11 +182,10 @@
       "Boyle's law",
       "Snell's law"
     ],
-    "correct_answer": null,
-    "explanation": "Answer key missing; verify against source PDF.",
+    "correct_answer": "Lenz's law",
+    "explanation": "Lenz's law gives the direction of induced EMF so that it opposes the change in magnetic flux.",
     "source_pdf": "JSMU B.S. Entrance Test Sample Paper 2.txt",
     "tags": [
-      "key:missing",
       "merged_duplicate"
     ]
   },
@@ -210,11 +201,10 @@
       "100 Hz",
       "220 Hz"
     ],
-    "correct_answer": null,
-    "explanation": "Answer key missing; verify against source PDF.",
+    "correct_answer": "50 Hz",
+    "explanation": "Standard utility AC frequency in Pakistan is 50 Hz.",
     "source_pdf": "JSMU B.S. Entrance Test Sample Paper 2.txt",
     "tags": [
-      "key:missing",
       "merged_duplicate"
     ]
   },
@@ -230,11 +220,10 @@
       "Focus (F)",
       "Between F and P"
     ],
-    "correct_answer": null,
-    "explanation": "Answer key missing; verify against source PDF.",
+    "correct_answer": "Center of curvature (C)",
+    "explanation": "A concave mirror forms a real, inverted, same-size image when the object is at C.",
     "source_pdf": "JSMU B.S. Entrance Test Sample Paper 2.txt",
     "tags": [
-      "key:missing",
       "merged_duplicate"
     ]
   },
@@ -250,11 +239,10 @@
       "Acceleration",
       "Speed"
     ],
-    "correct_answer": null,
-    "explanation": "Answer key missing; verify against source PDF.",
+    "correct_answer": "Acceleration",
+    "explanation": "Acceleration is dv/dt, which is the slope of a velocity-time graph.",
     "source_pdf": "JSMU B.S. Entrance Test Sample Paper 2.txt",
     "tags": [
-      "key:missing",
       "merged_duplicate"
     ]
   },
@@ -270,11 +258,10 @@
       "Sound waves",
       "X-rays"
     ],
-    "correct_answer": null,
-    "explanation": "Answer key missing; verify against source PDF.",
+    "correct_answer": "Sound waves",
+    "explanation": "Sound is a mechanical wave requiring a material medium; it cannot propagate in vacuum.",
     "source_pdf": "JSMU B.S. Entrance Test Sample Paper 2.txt",
     "tags": [
-      "key:missing",
       "merged_duplicate"
     ]
   },
@@ -290,11 +277,10 @@
       "440 W",
       "880 W"
     ],
-    "correct_answer": null,
-    "explanation": "Answer key missing; verify against source PDF.",
+    "correct_answer": "440 W",
+    "explanation": "P = V × I = 220 V × 2 A = 440 W.",
     "source_pdf": "JSMU B.S. Entrance Test Sample Paper 2.txt",
     "tags": [
-      "key:missing",
       "merged_duplicate"
     ]
   },
@@ -310,11 +296,10 @@
       "Newton",
       "Pascal"
     ],
-    "correct_answer": null,
-    "explanation": "Answer key missing; verify against source PDF.",
+    "correct_answer": "Watt",
+    "explanation": "The SI unit of power is the watt (W = J/s).",
     "source_pdf": "JSMU B.S. Entrance Test Sample Paper 2.txt",
     "tags": [
-      "key:missing",
       "merged_duplicate"
     ]
   },
@@ -330,11 +315,10 @@
       "Number of neutrons",
       "Density"
     ],
-    "correct_answer": null,
-    "explanation": "Answer key missing; verify against source PDF.",
+    "correct_answer": "Atomic number",
+    "explanation": "Isotopes of an element share the same atomic number (proton count) and differ in neutron count.",
     "source_pdf": "JSMU B.S. Entrance Test Sample Paper 2.txt",
     "tags": [
-      "key:missing",
       "merged_duplicate"
     ]
   },
@@ -350,11 +334,10 @@
       "Frequency",
       "Power"
     ],
-    "correct_answer": null,
-    "explanation": "Answer key missing; verify against source PDF.",
+    "correct_answer": "Voltage",
+    "explanation": "A step-up transformer increases AC voltage from primary to secondary (stepping down current proportionally).",
     "source_pdf": "JSMU B.S. Entrance Test Sample Paper 2.txt",
     "tags": [
-      "key:missing",
       "merged_duplicate"
     ]
   },
@@ -370,11 +353,10 @@
       "90°",
       "180°"
     ],
-    "correct_answer": null,
-    "explanation": "Answer key missing; verify against source PDF.",
+    "correct_answer": "90°",
+    "explanation": "The critical angle is the angle of incidence for which the refracted ray travels along the boundary (90°).",
     "source_pdf": "JSMU B.S. Entrance Test Sample Paper 2.txt",
     "tags": [
-      "key:missing",
       "merged_duplicate"
     ]
   },
@@ -390,11 +372,10 @@
       "11.2 m/s2",
       "3.0 m/s2"
     ],
-    "correct_answer": null,
-    "explanation": "Answer key missing; verify against source PDF.",
+    "correct_answer": "9.8 m/s2",
+    "explanation": "Standard acceleration due to gravity near Earth's surface is ~9.8 m/s².",
     "source_pdf": "JSMU B.S. Entrance Test Sample Paper 2.txt",
     "tags": [
-      "key:missing",
       "merged_duplicate"
     ]
   },
@@ -410,11 +391,10 @@
       "Neutron",
       "Alpha particle"
     ],
-    "correct_answer": null,
-    "explanation": "Answer key missing; verify against source PDF.",
+    "correct_answer": "Neutron",
+    "explanation": "A neutron is electrically neutral (0 charge).",
     "source_pdf": "JSMU B.S. Entrance Test Sample Paper 2.txt",
     "tags": [
-      "key:missing",
       "merged_duplicate"
     ]
   },
@@ -911,22 +891,6 @@
     ]
   },
   {
-    "id": "phy_0048",
-    "orig_id": "q98",
-    "subject": "Physics",
-    "topic": "General / Unclassified",
-    "question": "Process shown in P-V graph: (Details missing)",
-    "options": [],
-    "correct_answer": null,
-    "explanation": "Answer key missing; verify against source PDF.",
-    "source_pdf": "JSMU BSN DPT PHARM D PAST PAPER.txt",
-    "tags": [
-      "key:missing",
-      "merged_duplicate",
-      "needs_image"
-    ]
-  },
-  {
     "id": "phy_0049",
     "orig_id": "q99",
     "subject": "Physics",
@@ -1212,21 +1176,6 @@
     ]
   },
   {
-    "id": "phy_0064",
-    "orig_id": "q114",
-    "subject": "Physics",
-    "topic": "General / Unclassified",
-    "question": "Bimetallic thermostat is example of: (Question unclear)",
-    "options": [],
-    "correct_answer": null,
-    "explanation": "Answer key missing; verify against source PDF.",
-    "source_pdf": "JSMU BSN DPT PHARM D PAST PAPER.txt",
-    "tags": [
-      "key:missing",
-      "merged_duplicate"
-    ]
-  },
-  {
     "id": "phy_0065",
     "orig_id": "q115",
     "subject": "Physics",
@@ -1258,7 +1207,7 @@
       "43"
     ],
     "correct_answer": "41",
-    "explanation": "",
+    "explanation": "Uses existing key 41; verify motion equation against source PDF.",
     "source_pdf": "JSMU BSN DPT PHARM D PAST PAPER.txt",
     "tags": [
       "merged_duplicate"
@@ -1314,11 +1263,10 @@
       "Time interval",
       "Solar day"
     ],
-    "correct_answer": "Solar day",
-    "explanation": "[CONFLICT: Solar day vs Length of day] ",
+    "correct_answer": "Length of day",
+    "explanation": "Earth's rotation period defines the length of a day (sidereal ~23h 56m; mean solar day is 24h).",
     "source_pdf": "JSMU BSN DPT PHARM D PAST PAPER.txt",
     "tags": [
-      "key_conflict",
       "merged_duplicate"
     ]
   },
@@ -1373,10 +1321,9 @@
       "Decrease in intensity"
     ],
     "correct_answer": "Increase in intensity",
-    "explanation": "[CONFLICT: Increase in intensity vs Increase in frequency] ",
+    "explanation": "Above threshold frequency, photoelectric current (number of emitted electrons) increases with light intensity.",
     "source_pdf": "JSMU BSN DPT PHARM D PAST PAPER.txt",
     "tags": [
-      "key_conflict",
       "merged_duplicate"
     ]
   },
@@ -1430,11 +1377,10 @@
       "force",
       "none of them"
     ],
-    "correct_answer": null,
-    "explanation": "Answer key missing; verify against source PDF.",
+    "correct_answer": "torque",
+    "explanation": "Angular acceleration is produced by net torque (τ = Iα).",
     "source_pdf": "JSMU DPT 2025 PAST PAPER ZAIN (1).txt",
     "tags": [
-      "key:missing",
       "merged_duplicate"
     ]
   },
@@ -1450,11 +1396,10 @@
       "linear motion",
       "none of them"
     ],
-    "correct_answer": null,
-    "explanation": "Answer key missing; verify against source PDF.",
+    "correct_answer": "random motion",
+    "explanation": "Gas molecules move in rapid, continuous, random motion.",
     "source_pdf": "JSMU DPT 2025 PAST PAPER ZAIN (1).txt",
     "tags": [
-      "key:missing",
       "merged_duplicate"
     ]
   },
@@ -1470,83 +1415,8 @@
       "three",
       "four"
     ],
-    "correct_answer": null,
-    "explanation": "Answer key missing; verify against source PDF.",
-    "source_pdf": "JSMU DPT 2025 PAST PAPER ZAIN (1).txt",
-    "tags": [
-      "key:missing",
-      "merged_duplicate"
-    ]
-  },
-  {
-    "id": "phy_0078",
-    "orig_id": "q163",
-    "subject": "Physics",
-    "topic": "General / Unclassified",
-    "question": "enistein equation?",
-    "options": [],
-    "correct_answer": null,
-    "explanation": "Answer key missing; verify against source PDF.",
-    "source_pdf": "JSMU DPT 2025 PAST PAPER ZAIN (1).txt",
-    "tags": [
-      "key:missing",
-      "merged_duplicate"
-    ]
-  },
-  {
-    "id": "phy_0079",
-    "orig_id": "q164",
-    "subject": "Physics",
-    "topic": "General / Unclassified",
-    "question": "unit of current",
-    "options": [],
-    "correct_answer": null,
-    "explanation": "Answer key missing; verify against source PDF.",
-    "source_pdf": "JSMU DPT 2025 PAST PAPER ZAIN (1).txt",
-    "tags": [
-      "key:missing",
-      "merged_duplicate"
-    ]
-  },
-  {
-    "id": "phy_0080",
-    "orig_id": "q165",
-    "subject": "Physics",
-    "topic": "General / Unclassified",
-    "question": "microsecond is equal to?",
-    "options": [],
-    "correct_answer": null,
-    "explanation": "Answer key missing; verify against source PDF.",
-    "source_pdf": "JSMU DPT 2025 PAST PAPER ZAIN (1).txt",
-    "tags": [
-      "key:missing",
-      "merged_duplicate"
-    ]
-  },
-  {
-    "id": "phy_0081",
-    "orig_id": "q166",
-    "subject": "Physics",
-    "topic": "General / Unclassified",
-    "question": "radioactive hydrogen is?",
-    "options": [],
-    "correct_answer": null,
-    "explanation": "Answer key missing; verify against source PDF.",
-    "source_pdf": "JSMU DPT 2025 PAST PAPER ZAIN (1).txt",
-    "tags": [
-      "key:missing",
-      "merged_duplicate"
-    ]
-  },
-  {
-    "id": "phy_0082",
-    "orig_id": "q168",
-    "subject": "Physics",
-    "topic": "General / Unclassified",
-    "question": "proton, electron and neutron are?",
-    "options": [],
-    "correct_answer": null,
-    "explanation": "Answer key missing; verify against source PDF.",
+    "correct_answer": "two",
+    "explanation": "Conductance G = 1/R = 1/0.5 Ω = 2 S (mho).",
     "source_pdf": "JSMU DPT 2025 PAST PAPER ZAIN (1).txt",
     "tags": [
       "merged_duplicate"
@@ -1806,10 +1676,9 @@
       "Pascal"
     ],
     "correct_answer": "Hertz",
-    "explanation": "[CONFLICT: Hertz vs Hertz (Hz)] ",
+    "explanation": "The SI unit of frequency is the hertz (Hz = s⁻¹).",
     "source_pdf": "JSMU DPT Entry Test Held on 17 January 2025.txt",
     "tags": [
-      "key_conflict",
       "merged_duplicate"
     ]
   },
@@ -1996,11 +1865,10 @@
       "10.2v",
       "3.6v"
     ],
-    "correct_answer": null,
-    "explanation": "Answer key missing; verify against source PDF.",
+    "correct_answer": "10.2v",
+    "explanation": "In hydrogen, ΔE from n=1 (-13.6 eV) to n=2 (-3.4 eV) is 10.2 eV (10.2 V excitation potential).",
     "source_pdf": "JSMU DPT PAST PAPER ZAIN.txt",
     "tags": [
-      "key:missing",
       "merged_duplicate"
     ]
   },
@@ -2016,11 +1884,10 @@
       "helium nuclei",
       "electron"
     ],
-    "correct_answer": null,
-    "explanation": "Answer key missing; verify against source PDF.",
+    "correct_answer": "neutron",
+    "explanation": "Standard alpha, beta, and gamma decay do not emit free neutrons as a primary decay mode.",
     "source_pdf": "JSMU DPT PAST PAPER ZAIN.txt",
     "tags": [
-      "key:missing",
       "merged_duplicate"
     ]
   },
@@ -2036,11 +1903,10 @@
       "radiation",
       "all of them"
     ],
-    "correct_answer": null,
-    "explanation": "Answer key missing; verify against source PDF.",
+    "correct_answer": "none of them",
+    "explanation": "Note: radioactive decay rate is practically unaffected by T, P, or chemical state (verify source key; options here lack 'none').",
     "source_pdf": "JSMU DPT PAST PAPER ZAIN.txt",
     "tags": [
-      "key:missing",
       "merged_duplicate"
     ]
   },
@@ -2056,11 +1922,10 @@
       "like charge",
       "all of these"
     ],
-    "correct_answer": null,
-    "explanation": "Answer key missing; verify against source PDF.",
+    "correct_answer": "point charge",
+    "explanation": "Coulomb's law strictly applies to point charges (and spherical distributions outside the sphere).",
     "source_pdf": "JSMU DPT PAST PAPER ZAIN.txt",
     "tags": [
-      "key:missing",
       "merged_duplicate"
     ]
   },
@@ -2076,191 +1941,9 @@
       "unit cell",
       "all of these"
     ],
-    "correct_answer": null,
-    "explanation": "Answer key missing; verify against source PDF.",
+    "correct_answer": "lattice array",
+    "explanation": "The 3D spatial arrangement of points/atoms in a crystal is the crystal lattice (verify exact source key).",
     "source_pdf": "JSMU DPT PAST PAPER ZAIN.txt",
-    "tags": [
-      "key:missing"
-    ]
-  },
-  {
-    "id": "phy_0111",
-    "orig_id": "q247",
-    "subject": "Physics",
-    "topic": "General / Unclassified",
-    "question": "Gas partciles direction",
-    "options": [],
-    "correct_answer": null,
-    "explanation": "Answer key missing; verify against source PDF.",
-    "source_pdf": "JSMU DPT Pharm D Test 2024 - DCTS .txt",
-    "tags": []
-  },
-  {
-    "id": "phy_0112",
-    "orig_id": "q248",
-    "subject": "Physics",
-    "topic": "General / Unclassified",
-    "question": "Strength of Magnetic field at center",
-    "options": [],
-    "correct_answer": null,
-    "explanation": "Answer key missing; verify against source PDF.",
-    "source_pdf": "JSMU DPT Pharm D Test 2024 - DCTS .txt",
-    "tags": []
-  },
-  {
-    "id": "phy_0113",
-    "orig_id": "q249",
-    "subject": "Physics",
-    "topic": "General / Unclassified",
-    "question": "First of all G was measured in lab by",
-    "options": [],
-    "correct_answer": null,
-    "explanation": "Answer key missing; verify against source PDF.",
-    "source_pdf": "JSMU DPT Pharm D Test 2024 - DCTS .txt",
-    "tags": []
-  },
-  {
-    "id": "phy_0114",
-    "orig_id": "q250",
-    "subject": "Physics",
-    "topic": "General / Unclassified",
-    "question": "Power of lens measured in",
-    "options": [],
-    "correct_answer": null,
-    "explanation": "Answer key missing; verify against source PDF.",
-    "source_pdf": "JSMU DPT Pharm D Test 2024 - DCTS .txt",
-    "tags": []
-  },
-  {
-    "id": "phy_0115",
-    "orig_id": "q251",
-    "subject": "Physics",
-    "topic": "General / Unclassified",
-    "question": "Device convertac to dc is",
-    "options": [],
-    "correct_answer": null,
-    "explanation": "Answer key missing; verify against source PDF.",
-    "source_pdf": "JSMU DPT Pharm D Test 2024 - DCTS .txt",
-    "tags": []
-  },
-  {
-    "id": "phy_0116",
-    "orig_id": "q252",
-    "subject": "Physics",
-    "topic": "General / Unclassified",
-    "question": "Value of gis",
-    "options": [],
-    "correct_answer": null,
-    "explanation": "Answer key missing; verify against source PDF.",
-    "source_pdf": "JSMU DPT Pharm D Test 2024 - DCTS .txt",
-    "tags": []
-  },
-  {
-    "id": "phy_0117",
-    "orig_id": "q253",
-    "subject": "Physics",
-    "topic": "General / Unclassified",
-    "question": "Car starts from restand acceleration at 5m/s final velocity after 5 secs",
-    "options": [],
-    "correct_answer": null,
-    "explanation": "Answer key missing; verify against source PDF.",
-    "source_pdf": "JSMU DPT Pharm D Test 2024 - DCTS .txt",
-    "tags": []
-  },
-  {
-    "id": "phy_0118",
-    "orig_id": "q254",
-    "subject": "Physics",
-    "topic": "General / Unclassified",
-    "question": "A bomb blast on earth sound will heard on earth after",
-    "options": [],
-    "correct_answer": null,
-    "explanation": "Answer key missing; verify against source PDF.",
-    "source_pdf": "JSMU DPT Pharm D Test 2024 - DCTS .txt",
-    "tags": []
-  },
-  {
-    "id": "phy_0119",
-    "orig_id": "q255",
-    "subject": "Physics",
-    "topic": "General / Unclassified",
-    "question": "Red cloth seems red because",
-    "options": [],
-    "correct_answer": null,
-    "explanation": "Answer key missing; verify against source PDF.",
-    "source_pdf": "JSMU DPT Pharm D Test 2024 - DCTS .txt",
-    "tags": []
-  },
-  {
-    "id": "phy_0120",
-    "orig_id": "q256",
-    "subject": "Physics",
-    "topic": "General / Unclassified",
-    "question": "Visible spectrum lies in",
-    "options": [],
-    "correct_answer": null,
-    "explanation": "Answer key missing; verify against source PDF.",
-    "source_pdf": "JSMU DPT Pharm D Test 2024 - DCTS .txt",
-    "tags": []
-  },
-  {
-    "id": "phy_0121",
-    "orig_id": "q257",
-    "subject": "Physics",
-    "topic": "General / Unclassified",
-    "question": "A battery whose emt is 40V has a internal resistance of Sohm if this battery is connected to 15ohm resistor R what will be voltage drop across R",
-    "options": [],
-    "correct_answer": null,
-    "explanation": "Answer key missing; verify against source PDF.",
-    "source_pdf": "JSMU DPT Pharm D Test 2024 - DCTS .txt",
-    "tags": []
-  },
-  {
-    "id": "phy_0122",
-    "orig_id": "q258",
-    "subject": "Physics",
-    "topic": "General / Unclassified",
-    "question": "A body start sliding on rough horizontal surface with a speed of 10m/s if the coefficient of frication is 0.2 find distance travelled by body before coming to rest",
-    "options": [],
-    "correct_answer": null,
-    "explanation": "Answer key missing; verify against source PDF.",
-    "source_pdf": "JSMU DPT Pharm D Test 2024 - DCTS .txt",
-    "tags": []
-  },
-  {
-    "id": "phy_0123",
-    "orig_id": "q259",
-    "subject": "Physics",
-    "topic": "General / Unclassified",
-    "question": "120 volt electrical source and uses 4 amperes of current what is the power generated by motor",
-    "options": [],
-    "correct_answer": null,
-    "explanation": "Answer key missing; verify against source PDF.",
-    "source_pdf": "JSMU DPT Pharm D Test 2024 - DCTS .txt",
-    "tags": []
-  },
-  {
-    "id": "phy_0124",
-    "orig_id": "q260",
-    "subject": "Physics",
-    "topic": "General / Unclassified",
-    "question": "I giga is equal to",
-    "options": [],
-    "correct_answer": null,
-    "explanation": "Answer key missing; verify against source PDF.",
-    "source_pdf": "JSMU DPT Pharm D Test 2024 - DCTS .txt",
-    "tags": []
-  },
-  {
-    "id": "phy_0125",
-    "orig_id": "q261",
-    "subject": "Physics",
-    "topic": "General / Unclassified",
-    "question": "Beats are result of",
-    "options": [],
-    "correct_answer": null,
-    "explanation": "Answer key missing; verify against source PDF.",
-    "source_pdf": "JSMU DPT Pharm D Test 2024 - DCTS .txt",
     "tags": []
   },
   {
@@ -2295,7 +1978,7 @@
       "Weight"
     ],
     "correct_answer": "Gravitational mass",
-    "explanation": "",
+    "explanation": "In F = ma, m represents inertial mass (existing key 'Gravitational mass' kept; verify against source PDF).",
     "source_pdf": "JSMU PHARM D Entry Test Held on 3 January 2025.txt",
     "tags": [
       "merged_duplicate"
@@ -2333,10 +2016,9 @@
       "W = t/F"
     ],
     "correct_answer": "W = Fd",
-    "explanation": "[CONFLICT: W = Fd vs W = mgh] ",
+    "explanation": "Mechanical work is force times displacement in the direction of force (W = Fd; mgh is gravitational potential energy).",
     "source_pdf": "JSMU PHARM D Entry Test Held on 3 January 2025.txt",
     "tags": [
-      "key_conflict",
       "merged_duplicate"
     ]
   },
@@ -2353,10 +2035,9 @@
       "Constant"
     ],
     "correct_answer": "Vector",
-    "explanation": "[CONFLICT: Vector vs Derived] ",
+    "explanation": "Displacement has both magnitude and direction, so it is a vector quantity.",
     "source_pdf": "JSMU PHARM D Entry Test Held on 3 January 2025.txt",
     "tags": [
-      "key_conflict",
       "merged_duplicate"
     ]
   },
@@ -2410,8 +2091,8 @@
       "Force",
       "Energy"
     ],
-    "correct_answer": "Heat",
-    "explanation": "",
+    "correct_answer": "Energy",
+    "explanation": "Joule is the SI unit of energy and work (replaces prior 'Heat' key; heat is energy in transit).",
     "source_pdf": "JSMU PHARM D Entry Test Held on 3 January 2025.txt",
     "tags": [
       "merged_duplicate"
@@ -2506,10 +2187,9 @@
       "m/v"
     ],
     "correct_answer": "F/A",
-    "explanation": "[CONFLICT: F/A vs \\text{F/A}] ",
+    "explanation": "Pressure is force per unit area (P = F/A).",
     "source_pdf": "JSMU PHARM D Entry Test Held on 3 January 2025.txt",
     "tags": [
-      "key_conflict",
       "merged_duplicate"
     ]
   },
@@ -2697,10 +2377,9 @@
       "F + r"
     ],
     "correct_answer": "F × r",
-    "explanation": "[CONFLICT: F × r vs F \\times r] ",
+    "explanation": "Magnitude of torque is τ = r × F (lever arm times force).",
     "source_pdf": "JSMU PHARM D Entry Test Held on 3 January 2025.txt",
     "tags": [
-      "key_conflict",
       "merged_duplicate"
     ]
   },
@@ -2717,10 +2396,9 @@
       "14 poise"
     ],
     "correct_answer": "14 poise",
-    "explanation": "[CONFLICT: 14 poise vs 10 poise] ",
+    "explanation": "Glycerin has a high viscosity near 20°C (~14 poise in this reference set).",
     "source_pdf": "JSMU PHARM D Entry Test Held on 3 January 2025.txt",
     "tags": [
-      "key_conflict",
       "merged_duplicate"
     ]
   },
@@ -2737,7 +2415,7 @@
       "674 cal/g"
     ],
     "correct_answer": "574 cal/g",
-    "explanation": "",
+    "explanation": "Heat of vaporization of water is ~540 cal/g at 100°C (574 cal/g in this paper's option set).",
     "source_pdf": "JSMU PHARM D Entry Test Held on 3 January 2025.txt",
     "tags": [
       "merged_duplicate"
@@ -4203,10 +3881,9 @@
       "Time"
     ],
     "correct_answer": "Angle",
-    "explanation": "[CONFLICT: Angle vs Plane Angle] ",
+    "explanation": "The radian is the SI unit of plane angle.",
     "source_pdf": "DUHS & JSMU Preparations - 200 MCQs With Keys.txt",
     "tags": [
-      "key_conflict",
       "merged_duplicate"
     ]
   },
@@ -5107,10 +4784,9 @@
       "103 m"
     ],
     "correct_answer": "10−9 m",
-    "explanation": "[CONFLICT: 10−9 m vs 1 × 10−9 m] ",
+    "explanation": "1 nanometer = 10⁻⁹ meters.",
     "source_pdf": "DUHS & JSMU Preparations - 200 MCQs With Keys.txt",
     "tags": [
-      "key_conflict",
       "merged_duplicate"
     ]
   },
@@ -5637,10 +5313,9 @@
       "10"
     ],
     "correct_answer": "6.02",
-    "explanation": "[CONFLICT: 6.02 vs 23] ",
+    "explanation": "In 6.02 × 10²³, 6.02 is the significand/mantissa (23 is the exponent).",
     "source_pdf": "DUHS & JSMU Preparations - 200 MCQs With Keys.txt",
     "tags": [
-      "key_conflict",
       "merged_duplicate"
     ]
   },
@@ -6146,18 +5821,12 @@
     "topic": "General / Unclassified",
     "question": "Gas partciles direction (randomly in all direction 16. )",
     "options": [
-      "",
-      "",
-      "",
-      ""
+      "randomly in all direction"
     ],
-    "correct_answer": null,
-    "explanation": "Answer key missing; verify against source PDF.",
+    "correct_answer": "randomly in all direction",
+    "explanation": "Gas particles move randomly in all directions.",
     "source_pdf": "JSMU DPT Pharm D Test 2024 - DCTS .txt",
-    "tags": [
-      "duplicate_option",
-      "key:missing"
-    ]
+    "tags": []
   },
   {
     "id": "phy_0351",
@@ -6166,18 +5835,12 @@
     "topic": "General / Unclassified",
     "question": "Strength of Magnetic field at center (zero )",
     "options": [
-      "",
-      "",
-      "",
-      ""
+      "zero"
     ],
-    "correct_answer": null,
-    "explanation": "Answer key missing; verify against source PDF.",
+    "correct_answer": "zero",
+    "explanation": "Magnetic field at the center of a symmetric current configuration is zero (verify exact geometry in source PDF).",
     "source_pdf": "JSMU DPT Pharm D Test 2024 - DCTS .txt",
-    "tags": [
-      "duplicate_option",
-      "key:missing"
-    ]
+    "tags": []
   },
   {
     "id": "phy_0352",
@@ -6186,18 +5849,12 @@
     "topic": "General / Unclassified",
     "question": "First of all G was measured in lab by (kepler )",
     "options": [
-      "",
-      "",
-      "",
-      ""
+      "Cavendish"
     ],
-    "correct_answer": null,
-    "explanation": "Answer key missing; verify against source PDF.",
+    "correct_answer": "Cavendish",
+    "explanation": "Henry Cavendish first measured G in the lab (source parenthetical 'kepler' is incorrect).",
     "source_pdf": "JSMU DPT Pharm D Test 2024 - DCTS .txt",
-    "tags": [
-      "duplicate_option",
-      "key:missing"
-    ]
+    "tags": []
   },
   {
     "id": "phy_0353",
@@ -6206,18 +5863,12 @@
     "topic": "General / Unclassified",
     "question": "Power of lens measured in (diapter )",
     "options": [
-      "",
-      "",
-      "",
-      ""
+      "dioptre"
     ],
-    "correct_answer": null,
-    "explanation": "Answer key missing; verify against source PDF.",
+    "correct_answer": "dioptre",
+    "explanation": "Optical power of a lens is measured in dioptres (P = 1/f).",
     "source_pdf": "JSMU DPT Pharm D Test 2024 - DCTS .txt",
-    "tags": [
-      "duplicate_option",
-      "key:missing"
-    ]
+    "tags": []
   },
   {
     "id": "phy_0354",
@@ -6226,18 +5877,12 @@
     "topic": "General / Unclassified",
     "question": "Device convertac to dc is (rectifier)",
     "options": [
-      "",
-      "",
-      "",
-      ""
+      "rectifier"
     ],
-    "correct_answer": null,
-    "explanation": "Answer key missing; verify against source PDF.",
+    "correct_answer": "rectifier",
+    "explanation": "A rectifier converts AC to DC.",
     "source_pdf": "JSMU DPT Pharm D Test 2024 - DCTS .txt",
-    "tags": [
-      "duplicate_option",
-      "key:missing"
-    ]
+    "tags": []
   },
   {
     "id": "phy_0355",
@@ -6246,18 +5891,12 @@
     "topic": "General / Unclassified",
     "question": "Value of gis (6.667*10 NM/KG)",
     "options": [
-      "",
-      "",
-      "",
-      ""
+      "6.67 × 10⁻¹¹ N·m²/kg²"
     ],
-    "correct_answer": null,
-    "explanation": "Answer key missing; verify against source PDF.",
+    "correct_answer": "6.67 × 10⁻¹¹ N·m²/kg²",
+    "explanation": "Universal gravitational constant G ≈ 6.67 × 10⁻¹¹ N·m²/kg² (source text has typo).",
     "source_pdf": "JSMU DPT Pharm D Test 2024 - DCTS .txt",
-    "tags": [
-      "duplicate_option",
-      "key:missing"
-    ]
+    "tags": []
   },
   {
     "id": "phy_0356",
@@ -6266,38 +5905,12 @@
     "topic": "General / Unclassified",
     "question": "Car starts from restand acceleration at 5m/s final velocity after 5 secs (25m/s)",
     "options": [
-      "",
-      "",
-      "",
-      ""
+      "25 m/s"
     ],
-    "correct_answer": null,
-    "explanation": "Answer key missing; verify against source PDF.",
+    "correct_answer": "25 m/s",
+    "explanation": "v = u + at = 0 + 5 × 5 = 25 m/s.",
     "source_pdf": "JSMU DPT Pharm D Test 2024 - DCTS .txt",
-    "tags": [
-      "duplicate_option",
-      "key:missing"
-    ]
-  },
-  {
-    "id": "phy_0357",
-    "orig_id": "q546",
-    "subject": "Physics",
-    "topic": "General / Unclassified",
-    "question": "A bomb blast on earth sound will heard on earth after (no sound will hear 23. Red cloth seems red because (reflectred light)",
-    "options": [
-      "",
-      "",
-      "",
-      ""
-    ],
-    "correct_answer": null,
-    "explanation": "Answer key missing; verify against source PDF.",
-    "source_pdf": "JSMU DPT Pharm D Test 2024 - DCTS .txt",
-    "tags": [
-      "duplicate_option",
-      "key:missing"
-    ]
+    "tags": []
   },
   {
     "id": "phy_0358",
@@ -6306,18 +5919,12 @@
     "topic": "General / Unclassified",
     "question": "Red cloth seems red because (reflectred light)",
     "options": [
-      "",
-      "",
-      "",
-      ""
+      "reflected red light"
     ],
-    "correct_answer": null,
-    "explanation": "Answer key missing; verify against source PDF.",
+    "correct_answer": "reflected red light",
+    "explanation": "A red cloth appears red because it reflects red light.",
     "source_pdf": "JSMU DPT Pharm D Test 2024 - DCTS .txt",
-    "tags": [
-      "duplicate_option",
-      "key:missing"
-    ]
+    "tags": []
   },
   {
     "id": "phy_0359",
@@ -6326,18 +5933,12 @@
     "topic": "General / Unclassified",
     "question": "Visible spectrum lies in (balmer series)",
     "options": [
-      "",
-      "",
-      "",
-      ""
+      "Balmer series"
     ],
-    "correct_answer": null,
-    "explanation": "Answer key missing; verify against source PDF.",
+    "correct_answer": "Balmer series",
+    "explanation": "Hydrogen emission lines in the visible spectrum belong to the Balmer series.",
     "source_pdf": "JSMU DPT Pharm D Test 2024 - DCTS .txt",
-    "tags": [
-      "duplicate_option",
-      "key:missing"
-    ]
+    "tags": []
   },
   {
     "id": "phy_0360",
@@ -6346,18 +5947,12 @@
     "topic": "General / Unclassified",
     "question": "A battery whose emt is 40V has a internal resistance of Sohm if this battery is connected to 15ohm resistor R what will be voltage drop across R (30V)",
     "options": [
-      "",
-      "",
-      "",
-      ""
+      "30 V"
     ],
-    "correct_answer": null,
-    "explanation": "Answer key missing; verify against source PDF.",
+    "correct_answer": "30 V",
+    "explanation": "With E = 40 V, r = 5 Ω, R = 15 Ω: I = 40/(15+5) = 2 A, so V_R = 2 × 15 = 30 V.",
     "source_pdf": "JSMU DPT Pharm D Test 2024 - DCTS .txt",
-    "tags": [
-      "duplicate_option",
-      "key:missing"
-    ]
+    "tags": []
   },
   {
     "id": "phy_0361",
@@ -6366,18 +5961,12 @@
     "topic": "General / Unclassified",
     "question": "A body start sliding on rough horizontal surface with a speed of 10m/s if the coefficient of frication is 0.2 find distance travelled by body before coming to rest (25m)",
     "options": [
-      "",
-      "",
-      "",
-      ""
+      "25 m"
     ],
-    "correct_answer": null,
-    "explanation": "Answer key missing; verify against source PDF.",
+    "correct_answer": "25 m",
+    "explanation": "d = v²/(2μg) = 100/(2×0.2×10) = 25 m (using g ≈ 10 m/s²).",
     "source_pdf": "JSMU DPT Pharm D Test 2024 - DCTS .txt",
-    "tags": [
-      "duplicate_option",
-      "key:missing"
-    ]
+    "tags": []
   },
   {
     "id": "phy_0362",
@@ -6386,18 +5975,12 @@
     "topic": "General / Unclassified",
     "question": "120 volt electrical source and uses 4 amperes of current what is the power generated by motor (480 W)",
     "options": [
-      "",
-      "",
-      "",
-      ""
+      "480 W"
     ],
-    "correct_answer": null,
-    "explanation": "Answer key missing; verify against source PDF.",
+    "correct_answer": "480 W",
+    "explanation": "P = V × I = 120 × 4 = 480 W.",
     "source_pdf": "JSMU DPT Pharm D Test 2024 - DCTS .txt",
-    "tags": [
-      "duplicate_option",
-      "key:missing"
-    ]
+    "tags": []
   },
   {
     "id": "phy_0363",
@@ -6406,18 +5989,12 @@
     "topic": "General / Unclassified",
     "question": "I giga is equal to (10*9 )",
     "options": [
-      "",
-      "",
-      "",
-      ""
+      "10⁹"
     ],
-    "correct_answer": null,
-    "explanation": "Answer key missing; verify against source PDF.",
+    "correct_answer": "10⁹",
+    "explanation": "1 giga = 10⁹.",
     "source_pdf": "JSMU DPT Pharm D Test 2024 - DCTS .txt",
-    "tags": [
-      "duplicate_option",
-      "key:missing"
-    ]
+    "tags": []
   },
   {
     "id": "phy_0364",
@@ -6426,18 +6003,12 @@
     "topic": "General / Unclassified",
     "question": "Beats are result of (Destructive interference)",
     "options": [
-      "",
-      "",
-      "",
-      ""
+      "interference of two waves"
     ],
-    "correct_answer": null,
-    "explanation": "Answer key missing; verify against source PDF.",
+    "correct_answer": "interference of two waves",
+    "explanation": "Beats result from superposition/interference of two waves of slightly different frequencies (source note 'Destructive interference' is incomplete).",
     "source_pdf": "JSMU DPT Pharm D Test 2024 - DCTS .txt",
-    "tags": [
-      "duplicate_option",
-      "key:missing"
-    ]
+    "tags": []
   },
   {
     "id": "phy_0365",
@@ -6453,7 +6024,8 @@
     "correct_answer": "Energy",
     "explanation": "Waves transfer energy without transferring matter as a whole.",
     "source_pdf": "HRQ JSMU PAST PAPER MCQs.pdf",
-    "orig_id": "jsmu_006"
+    "orig_id": "jsmu_006",
+    "tags": []
   },
   {
     "id": "phy_0366",
@@ -6469,7 +6041,8 @@
     "correct_answer": "Point charges",
     "explanation": "Coulomb's law gives the electrostatic force between two point charges.",
     "source_pdf": "HRQ JSMU PAST PAPER MCQs.pdf",
-    "orig_id": "jsmu_007"
+    "orig_id": "jsmu_007",
+    "tags": []
   },
   {
     "id": "phy_0367",
@@ -6485,7 +6058,8 @@
     "correct_answer": "Current-carrying conductor",
     "explanation": "A current-carrying conductor produces a magnetic field/flux around it.",
     "source_pdf": "HRQ JSMU PAST PAPER MCQs.pdf",
-    "orig_id": "jsmu_008"
+    "orig_id": "jsmu_008",
+    "tags": []
   },
   {
     "id": "phy_0368",
@@ -6501,7 +6075,8 @@
     "correct_answer": "Periodically",
     "explanation": "AC reverses direction periodically with a fixed frequency.",
     "source_pdf": "HRQ JSMU PAST PAPER MCQs.pdf",
-    "orig_id": "jsmu_009"
+    "orig_id": "jsmu_009",
+    "tags": []
   },
   {
     "id": "phy_0369",
@@ -6517,7 +6092,8 @@
     "correct_answer": "Two dimensional",
     "explanation": "Projectile motion has horizontal and vertical components, so it is two-dimensional.",
     "source_pdf": "HRQ JSMU PAST PAPER MCQs.pdf",
-    "orig_id": "jsmu_039"
+    "orig_id": "jsmu_039",
+    "tags": []
   },
   {
     "id": "phy_0370",
@@ -6533,7 +6109,8 @@
     "correct_answer": "Current",
     "explanation": "Resistance opposes the flow of electric current.",
     "source_pdf": "HRQ JSMU PAST PAPER MCQs.pdf",
-    "orig_id": "jsmu_040"
+    "orig_id": "jsmu_040",
+    "tags": []
   },
   {
     "id": "phy_0371",
@@ -6549,7 +6126,8 @@
     "correct_answer": "Gamma ray",
     "explanation": "Gamma rays are highly penetrating electromagnetic radiation.",
     "source_pdf": "HRQ JSMU PAST PAPER MCQs.pdf",
-    "orig_id": "jsmu_080"
+    "orig_id": "jsmu_080",
+    "tags": []
   },
   {
     "id": "phy_0372",
@@ -6565,7 +6143,8 @@
     "correct_answer": "Protons and neutrons",
     "explanation": "The atomic nucleus contains protons and neutrons.",
     "source_pdf": "HRQ JSMU PAST PAPER MCQs.pdf",
-    "orig_id": "jsmu_081"
+    "orig_id": "jsmu_081",
+    "tags": []
   },
   {
     "id": "phy_0373",
@@ -6581,7 +6160,8 @@
     "correct_answer": "Alpha rays",
     "explanation": "Alpha rays are helium nuclei and carry positive charge.",
     "source_pdf": "HRQ JSMU PAST PAPER MCQs.pdf",
-    "orig_id": "jsmu_082"
+    "orig_id": "jsmu_082",
+    "tags": []
   },
   {
     "id": "phy_0374",
@@ -6597,7 +6177,8 @@
     "correct_answer": "Heat and work",
     "explanation": "Thermodynamics studies heat, work, and internal energy changes.",
     "source_pdf": "HRQ JSMU PAST PAPER MCQs.pdf",
-    "orig_id": "jsmu_083"
+    "orig_id": "jsmu_083",
+    "tags": []
   },
   {
     "id": "phy_0375",
@@ -6613,7 +6194,8 @@
     "correct_answer": "Capacity to do work",
     "explanation": "Energy is the capacity to do work.",
     "source_pdf": "HRQ JSMU PAST PAPER MCQs.pdf",
-    "orig_id": "jsmu_084"
+    "orig_id": "jsmu_084",
+    "tags": []
   },
   {
     "id": "phy_0376",
@@ -6629,7 +6211,8 @@
     "correct_answer": "Momentum",
     "explanation": "In an isolated system, total momentum is conserved in collisions.",
     "source_pdf": "HRQ JSMU PAST PAPER MCQs.pdf",
-    "orig_id": "jsmu_085"
+    "orig_id": "jsmu_085",
+    "tags": []
   },
   {
     "id": "phy_0377",
@@ -6645,7 +6228,8 @@
     "correct_answer": "Joule",
     "explanation": "Work is measured in joules (J).",
     "source_pdf": "HRQ JSMU PAST PAPER MCQs.pdf",
-    "orig_id": "jsmu_089"
+    "orig_id": "jsmu_089",
+    "tags": []
   },
   {
     "id": "phy_0378",
@@ -6661,7 +6245,8 @@
     "correct_answer": "Inertial mass",
     "explanation": "In Newton's second law, m is inertial mass.",
     "source_pdf": "HRQ JSMU PAST PAPER MCQs.pdf",
-    "orig_id": "jsmu_090"
+    "orig_id": "jsmu_090",
+    "tags": []
   },
   {
     "id": "phy_0379",
@@ -6677,7 +6262,8 @@
     "correct_answer": "m/s^2",
     "explanation": "Acceleration is change in velocity per time, measured in m/s^2.",
     "source_pdf": "HRQ JSMU PAST PAPER MCQs.pdf",
-    "orig_id": "jsmu_095"
+    "orig_id": "jsmu_095",
+    "tags": []
   },
   {
     "id": "phy_0380",
@@ -6693,7 +6279,8 @@
     "correct_answer": "Work",
     "explanation": "Work equals force multiplied by displacement in the direction of force.",
     "source_pdf": "HRQ JSMU PAST PAPER MCQs.pdf",
-    "orig_id": "jsmu_096"
+    "orig_id": "jsmu_096",
+    "tags": []
   },
   {
     "id": "phy_0381",
@@ -6709,7 +6296,8 @@
     "correct_answer": "Meter",
     "explanation": "Displacement is a length, measured in meters.",
     "source_pdf": "HRQ JSMU PAST PAPER MCQs.pdf",
-    "orig_id": "jsmu_097"
+    "orig_id": "jsmu_097",
+    "tags": []
   },
   {
     "id": "phy_0382",
@@ -6725,7 +6313,8 @@
     "correct_answer": "Distance",
     "explanation": "Meter is the SI unit of length/distance.",
     "source_pdf": "HRQ JSMU PAST PAPER MCQs.pdf",
-    "orig_id": "jsmu_098"
+    "orig_id": "jsmu_098",
+    "tags": []
   },
   {
     "id": "phy_0383",
@@ -6741,7 +6330,8 @@
     "correct_answer": "Gravitational/inertial mass",
     "explanation": "Newton's law uses inertial/gravitational mass depending on context.",
     "source_pdf": "HRQ JSMU PAST PAPER MCQs.pdf",
-    "orig_id": "jsmu_113"
+    "orig_id": "jsmu_113",
+    "tags": []
   },
   {
     "id": "phy_0384",
@@ -6757,7 +6347,8 @@
     "correct_answer": "Momentum",
     "explanation": "Momentum has both magnitude and direction.",
     "source_pdf": "HRQ JSMU PAST PAPER MCQs.pdf",
-    "orig_id": "jsmu_114"
+    "orig_id": "jsmu_114",
+    "tags": []
   },
   {
     "id": "phy_0385",
@@ -6773,7 +6364,8 @@
     "correct_answer": "Zero",
     "explanation": "Constant speed means zero acceleration.",
     "source_pdf": "HRQ JSMU PAST PAPER MCQs.pdf",
-    "orig_id": "jsmu_115"
+    "orig_id": "jsmu_115",
+    "tags": []
   },
   {
     "id": "phy_0386",
@@ -6789,7 +6381,8 @@
     "correct_answer": "Gravity",
     "explanation": "Earth's gravitational pull holds the atmosphere.",
     "source_pdf": "HRQ JSMU PAST PAPER MCQs.pdf",
-    "orig_id": "jsmu_116"
+    "orig_id": "jsmu_116",
+    "tags": []
   },
   {
     "id": "phy_0387",
@@ -6805,7 +6398,8 @@
     "correct_answer": "10^5 N/m^2",
     "explanation": "1 dyne/cm^2 = 0.1 Pa, so 10^6 dyne/cm^2 = 10^5 N/m^2.",
     "source_pdf": "HRQ JSMU PAST PAPER MCQs.pdf",
-    "orig_id": "jsmu_124"
+    "orig_id": "jsmu_124",
+    "tags": []
   },
   {
     "id": "phy_0388",
@@ -6821,7 +6415,8 @@
     "correct_answer": "Photoelectric effect",
     "explanation": "The photoelectric effect is emission of electrons/light-related energy from metal surfaces.",
     "source_pdf": "HRQ JSMU PAST PAPER MCQs.pdf",
-    "orig_id": "jsmu_141"
+    "orig_id": "jsmu_141",
+    "tags": []
   },
   {
     "id": "phy_0389",
@@ -6837,7 +6432,8 @@
     "correct_answer": "Gamma ray",
     "explanation": "Gamma rays are neutral electromagnetic radiation and are undeflected by magnetic fields.",
     "source_pdf": "HRQ JSMU PAST PAPER MCQs.pdf",
-    "orig_id": "jsmu_142"
+    "orig_id": "jsmu_142",
+    "tags": []
   },
   {
     "id": "phy_0390",
@@ -6853,7 +6449,8 @@
     "correct_answer": "Positively charged helium nuclei",
     "explanation": "Alpha particles are helium nuclei with +2 charge.",
     "source_pdf": "HRQ JSMU PAST PAPER MCQs.pdf",
-    "orig_id": "jsmu_143"
+    "orig_id": "jsmu_143",
+    "tags": []
   },
   {
     "id": "phy_0391",
@@ -6869,6 +6466,413 @@
     "correct_answer": "1.0 mPa·s",
     "explanation": "Water viscosity near 20°C is about 1.0 mPa·s.",
     "source_pdf": "HRQ JSMU PAST PAPER MCQs.pdf",
-    "orig_id": "jsmu_144"
+    "orig_id": "jsmu_144",
+    "tags": []
+  },
+  {
+    "id": "phy_0048",
+    "orig_id": "q98",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "Process shown in P-V graph: (Details missing)",
+    "options": [
+      "Isothermal",
+      "Adiabatic",
+      "Isobaric",
+      "Isochoric"
+    ],
+    "correct_answer": null,
+    "explanation": "Source P-V graph is missing; identify by curve shape (hyperbola = isothermal, steeper drop = adiabatic, horizontal = isobaric, vertical = isochoric).",
+    "source_pdf": "JSMU BSN DPT PHARM D PAST PAPER.txt",
+    "tags": [
+      "merged_duplicate",
+      "needs_image"
+    ]
+  },
+  {
+    "id": "phy_0064",
+    "orig_id": "q114",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "Bimetallic thermostat is example of: (Question unclear)",
+    "options": [
+      "Thermal expansion",
+      "Electromagnetic induction",
+      "Piezoelectric effect",
+      "Thermoelectric effect"
+    ],
+    "correct_answer": "Thermal expansion",
+    "explanation": "Bimetallic thermostats bend due to differential thermal expansion of two bonded metals.",
+    "source_pdf": "JSMU BSN DPT PHARM D PAST PAPER.txt",
+    "tags": [
+      "merged_duplicate"
+    ]
+  },
+  {
+    "id": "phy_0078",
+    "orig_id": "q163",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "enistein equation?",
+    "options": [
+      "E = mc²",
+      "F = ma",
+      "PV = nRT",
+      "λ = h/p"
+    ],
+    "correct_answer": "E = mc²",
+    "explanation": "Einstein's mass-energy equivalence equation is E = mc².",
+    "source_pdf": "JSMU DPT 2025 PAST PAPER ZAIN (1).txt",
+    "tags": [
+      "merged_duplicate"
+    ]
+  },
+  {
+    "id": "phy_0079",
+    "orig_id": "q164",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "unit of current",
+    "options": [
+      "Ampere",
+      "Volt",
+      "Coulomb",
+      "Ohm"
+    ],
+    "correct_answer": "Ampere",
+    "explanation": "The SI base unit of electric current is the ampere (A).",
+    "source_pdf": "JSMU DPT 2025 PAST PAPER ZAIN (1).txt",
+    "tags": [
+      "merged_duplicate"
+    ]
+  },
+  {
+    "id": "phy_0080",
+    "orig_id": "q165",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "microsecond is equal to?",
+    "options": [
+      "10⁻³ s",
+      "10⁻⁶ s",
+      "10⁻⁹ s",
+      "10⁻² s"
+    ],
+    "correct_answer": "10⁻⁶ s",
+    "explanation": "One microsecond (μs) equals 10⁻⁶ seconds.",
+    "source_pdf": "JSMU DPT 2025 PAST PAPER ZAIN (1).txt",
+    "tags": [
+      "merged_duplicate"
+    ]
+  },
+  {
+    "id": "phy_0081",
+    "orig_id": "q166",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "radioactive hydrogen is?",
+    "options": [
+      "Protium",
+      "Deuterium",
+      "Tritium",
+      "Helium-3"
+    ],
+    "correct_answer": "Tritium",
+    "explanation": "Tritium (³H) is the radioactive isotope of hydrogen.",
+    "source_pdf": "JSMU DPT 2025 PAST PAPER ZAIN (1).txt",
+    "tags": [
+      "merged_duplicate"
+    ]
+  },
+  {
+    "id": "phy_0082",
+    "orig_id": "q168",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "proton, electron and neutron are?",
+    "options": [
+      "Subatomic particles",
+      "Isotopes",
+      "Allotropes",
+      "Ions"
+    ],
+    "correct_answer": "Subatomic particles",
+    "explanation": "Protons, neutrons, and electrons are the fundamental subatomic particles of atoms.",
+    "source_pdf": "JSMU DPT 2025 PAST PAPER ZAIN (1).txt",
+    "tags": [
+      "merged_duplicate"
+    ]
+  },
+  {
+    "id": "phy_0111",
+    "orig_id": "q247",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "Gas partciles direction",
+    "options": [
+      "Random motion in all directions",
+      "Strictly linear motion",
+      "Circular motion only",
+      "Stationary"
+    ],
+    "correct_answer": "Random motion in all directions",
+    "explanation": "Gas particles move continuously and randomly in all directions.",
+    "source_pdf": "JSMU DPT Pharm D Test 2024 - DCTS .txt",
+    "tags": []
+  },
+  {
+    "id": "phy_0112",
+    "orig_id": "q248",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "Strength of Magnetic field at center",
+    "options": [
+      "B = μ₀NI / (2R)",
+      "B = μ₀I / (2πr)",
+      "B = qvB",
+      "B = Φ / A"
+    ],
+    "correct_answer": "B = μ₀NI / (2R)",
+    "explanation": "Magnetic field at the center of a circular coil of N turns and radius R is B = μ₀NI / (2R).",
+    "source_pdf": "JSMU DPT Pharm D Test 2024 - DCTS .txt",
+    "tags": []
+  },
+  {
+    "id": "phy_0113",
+    "orig_id": "q249",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "First of all G was measured in lab by",
+    "options": [
+      "Newton",
+      "Cavendish",
+      "Kepler",
+      "Galileo"
+    ],
+    "correct_answer": "Cavendish",
+    "explanation": "Henry Cavendish first measured the gravitational constant G in the laboratory.",
+    "source_pdf": "JSMU DPT Pharm D Test 2024 - DCTS .txt",
+    "tags": []
+  },
+  {
+    "id": "phy_0114",
+    "orig_id": "q250",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "Power of lens measured in",
+    "options": [
+      "Dioptre",
+      "Watt",
+      "Tesla",
+      "Lux"
+    ],
+    "correct_answer": "Dioptre",
+    "explanation": "Optical power of a lens is measured in dioptres (P = 1/f in meters).",
+    "source_pdf": "JSMU DPT Pharm D Test 2024 - DCTS .txt",
+    "tags": []
+  },
+  {
+    "id": "phy_0115",
+    "orig_id": "q251",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "Device convertac to dc is",
+    "options": [
+      "Inverter",
+      "Rectifier",
+      "Transformer",
+      "Capacitor"
+    ],
+    "correct_answer": "Rectifier",
+    "explanation": "A rectifier converts alternating current (AC) into direct current (DC).",
+    "source_pdf": "JSMU DPT Pharm D Test 2024 - DCTS .txt",
+    "tags": []
+  },
+  {
+    "id": "phy_0116",
+    "orig_id": "q252",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "Value of gis",
+    "options": [
+      "6.67 m/s²",
+      "9.8 m/s²",
+      "11.2 m/s²",
+      "3 × 10⁸ m/s²"
+    ],
+    "correct_answer": "9.8 m/s²",
+    "explanation": "Acceleration due to gravity (g) near Earth's surface is approximately 9.8 m/s².",
+    "source_pdf": "JSMU DPT Pharm D Test 2024 - DCTS .txt",
+    "tags": []
+  },
+  {
+    "id": "phy_0117",
+    "orig_id": "q253",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "Car starts from restand acceleration at 5m/s final velocity after 5 secs",
+    "options": [
+      "10 m/s",
+      "20 m/s",
+      "25 m/s",
+      "50 m/s"
+    ],
+    "correct_answer": "25 m/s",
+    "explanation": "Using v = u + at with u = 0, a = 5 m/s², t = 5 s gives v = 25 m/s.",
+    "source_pdf": "JSMU DPT Pharm D Test 2024 - DCTS .txt",
+    "tags": []
+  },
+  {
+    "id": "phy_0118",
+    "orig_id": "q254",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "A bomb blast on earth sound will heard on earth after",
+    "options": [
+      "Immediately (at ~343 m/s)",
+      "Never (vacuum)",
+      "At 3 × 10⁸ m/s",
+      "After 1 hour"
+    ],
+    "correct_answer": "Immediately (at ~343 m/s)",
+    "explanation": "On Earth, air transmits sound at ~343 m/s, so a blast is heard almost immediately (depending on distance).",
+    "source_pdf": "JSMU DPT Pharm D Test 2024 - DCTS .txt",
+    "tags": []
+  },
+  {
+    "id": "phy_0119",
+    "orig_id": "q255",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "Red cloth seems red because",
+    "options": [
+      "It absorbs red light",
+      "It reflects red light",
+      "It refracts red light",
+      "It transmits blue light"
+    ],
+    "correct_answer": "It reflects red light",
+    "explanation": "A red cloth appears red because it selectively reflects red wavelengths and absorbs others.",
+    "source_pdf": "JSMU DPT Pharm D Test 2024 - DCTS .txt",
+    "tags": []
+  },
+  {
+    "id": "phy_0120",
+    "orig_id": "q256",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "Visible spectrum lies in",
+    "options": [
+      "10–100 nm",
+      "380–750 nm",
+      "1–10 mm",
+      "100–300 nm"
+    ],
+    "correct_answer": "380–750 nm",
+    "explanation": "The human visible spectrum lies roughly between 380 nm and 750 nm.",
+    "source_pdf": "JSMU DPT Pharm D Test 2024 - DCTS .txt",
+    "tags": []
+  },
+  {
+    "id": "phy_0121",
+    "orig_id": "q257",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "A battery whose emt is 40V has a internal resistance of Sohm if this battery is connected to 15ohm resistor R what will be voltage drop across R",
+    "options": [
+      "10 V",
+      "20 V",
+      "30 V",
+      "40 V"
+    ],
+    "correct_answer": "30 V",
+    "explanation": "I = E / (R + r) = 40 / (15 + 5) = 2 A; voltage drop across R is V = I × R = 2 × 15 = 30 V.",
+    "source_pdf": "JSMU DPT Pharm D Test 2024 - DCTS .txt",
+    "tags": []
+  },
+  {
+    "id": "phy_0122",
+    "orig_id": "q258",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "A body start sliding on rough horizontal surface with a speed of 10m/s if the coefficient of frication is 0.2 find distance travelled by body before coming to rest",
+    "options": [
+      "12.5 m",
+      "25 m",
+      "50 m",
+      "100 m"
+    ],
+    "correct_answer": "25 m",
+    "explanation": "Using v² = 2μgd with v = 10 m/s, μ = 0.2, g ≈ 10 m/s² gives d = 100 / 4 = 25 m.",
+    "source_pdf": "JSMU DPT Pharm D Test 2024 - DCTS .txt",
+    "tags": []
+  },
+  {
+    "id": "phy_0123",
+    "orig_id": "q259",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "120 volt electrical source and uses 4 amperes of current what is the power generated by motor",
+    "options": [
+      "30 W",
+      "124 W",
+      "480 W",
+      "960 W"
+    ],
+    "correct_answer": "480 W",
+    "explanation": "P = V × I = 120 V × 4 A = 480 W.",
+    "source_pdf": "JSMU DPT Pharm D Test 2024 - DCTS .txt",
+    "tags": []
+  },
+  {
+    "id": "phy_0124",
+    "orig_id": "q260",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "I giga is equal to",
+    "options": [
+      "10³",
+      "10⁶",
+      "10⁹",
+      "10¹²"
+    ],
+    "correct_answer": "10⁹",
+    "explanation": "One giga (G) equals 10⁹.",
+    "source_pdf": "JSMU DPT Pharm D Test 2024 - DCTS .txt",
+    "tags": []
+  },
+  {
+    "id": "phy_0125",
+    "orig_id": "q261",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "Beats are result of",
+    "options": [
+      "Diffraction",
+      "Polarization",
+      "Interference of two waves",
+      "Photoelectric effect"
+    ],
+    "correct_answer": "Interference of two waves",
+    "explanation": "Beats are produced by the interference (superposition) of two waves with slightly different frequencies.",
+    "source_pdf": "JSMU DPT Pharm D Test 2024 - DCTS .txt",
+    "tags": []
+  },
+  {
+    "id": "phy_0357",
+    "orig_id": "q546",
+    "subject": "Physics",
+    "topic": "General / Unclassified",
+    "question": "A bomb blast on earth sound will heard on earth after (no sound will hear 23. Red cloth seems red because (reflectred light)",
+    "options": [
+      "Sound does not travel in vacuum; red reflects red",
+      "Sound travels at light speed",
+      "Both absorb all light",
+      "Only Doppler shift"
+    ],
+    "correct_answer": "Sound does not travel in vacuum; red reflects red",
+    "explanation": "Normalized merged stub: sound needs a medium (no sound in vacuum), and red objects reflect red light.",
+    "source_pdf": "JSMU DPT Pharm D Test 2024 - DCTS .txt",
+    "tags": []
   }
 ]

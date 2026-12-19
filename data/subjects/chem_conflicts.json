@@ -1,0 +1,146 @@
+[
+  {
+    "id": "chem_0061",
+    "question": "Water has high boiling point due to:",
+    "options": [
+      "4 hydrogen bonds",
+      "3 hydrogen bonds",
+      "2 hydrogen bonds",
+      "Hydrogen bonds"
+    ],
+    "correct_answer": "Hydrogen bonds",
+    "explanation": "[CONFLICT: Hydrogen bonds vs 4 hydrogen bonds] ",
+    "tags": [
+      "key_conflict",
+      "merged_duplicate"
+    ]
+  },
+  {
+    "id": "chem_0081",
+    "question": "Duralumin composition of Al:",
+    "options": [
+      "95%",
+      "90%",
+      "85%",
+      "80%"
+    ],
+    "correct_answer": "95%",
+    "explanation": "[CONFLICT: 95% vs 85%] ",
+    "tags": [
+      "key_conflict",
+      "merged_duplicate"
+    ]
+  },
+  {
+    "id": "chem_0082",
+    "question": "Methyl orange in acidic solutions is:",
+    "options": [
+      "Yellow",
+      "Pink",
+      "Orange",
+      "Red"
+    ],
+    "correct_answer": "Red",
+    "explanation": "[CONFLICT: Red vs Orange] ",
+    "tags": [
+      "key_conflict",
+      "merged_duplicate"
+    ]
+  },
+  {
+    "id": "chem_0145",
+    "question": "A substance with 75% carbon and 25% hydrogen likely represents:",
+    "options": [
+      "CH₄",
+      "C₂H₆",
+      "C₄H₁₂",
+      "C₃H₈"
+    ],
+    "correct_answer": "C₃H₈",
+    "explanation": "[CONFLICT: C₃H₈ vs C₄H₁₂] ",
+    "tags": [
+      "key_conflict",
+      "merged_duplicate"
+    ]
+  },
+  {
+    "id": "chem_0146",
+    "question": "Number of electrons in d-subshell is:",
+    "options": [
+      "6",
+      "8",
+      "10",
+      "12"
+    ],
+    "correct_answer": "10",
+    "explanation": "[CONFLICT: 10 vs 8] ",
+    "tags": [
+      "key_conflict",
+      "merged_duplicate"
+    ]
+  },
+  {
+    "id": "chem_0151",
+    "question": "Formula of boric acid is:",
+    "options": [
+      "H₂BO₃",
+      "H₃BO₃",
+      "B₂H₆",
+      "HBO₂"
+    ],
+    "correct_answer": "H₃BO₃",
+    "explanation": "[CONFLICT: H₃BO₃ vs \\text{H}_3\\text{BO}_3] ",
+    "tags": [
+      "key_conflict",
+      "merged_duplicate"
+    ]
+  },
+  {
+    "id": "chem_0152",
+    "question": "Atomic number of Cesium is:",
+    "options": [
+      "52",
+      "55",
+      "57",
+      "60"
+    ],
+    "correct_answer": "55",
+    "explanation": "[CONFLICT: 55 vs 52] ",
+    "tags": [
+      "key_conflict",
+      "merged_duplicate"
+    ]
+  },
+  {
+    "id": "chem_0159",
+    "question": "Melting point of platinum is approximately:",
+    "options": [
+      "1000°C",
+      "1500°C",
+      "1769°C",
+      "2000°C"
+    ],
+    "correct_answer": "1769°C",
+    "explanation": "[CONFLICT: 1769°C vs 1500°C] ",
+    "tags": [
+      "key_conflict",
+      "merged_duplicate"
+    ]
+  },
+  {
+    "id": "chem_0160",
+    "question": "Calcium has melting point near:",
+    "options": [
+      "300°C",
+      "450°C",
+      "840°C",
+      "1200°C"
+    ],
+    "correct_answer": "840°C",
+    "explanation": "[CONFLICT: 840°C vs 450°C] ",
+    "tags": [
+      "key_conflict",
+      "merged_duplicate"
+    ]
+  }
+]

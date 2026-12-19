@@ -1,0 +1,431 @@
+[
+  {
+    "id": "chem_0176",
+    "question": "Unit of electric current is:",
+    "options": [
+      "Volt",
+      "Coulomb",
+      "Ampere",
+      "Ohm"
+    ],
+    "correct_answer": "Ampere",
+    "explanation": "",
+    "tags": []
+  },
+  {
+    "id": "chem_0177",
+    "question": "One microsecond is equal to:",
+    "options": [
+      "10⁻⁶ second",
+      "10⁻³ second",
+      "10⁻⁹ second",
+      "10⁶ second"
+    ],
+    "correct_answer": "10⁻⁶ second",
+    "explanation": "",
+    "tags": []
+  },
+  {
+    "id": "chem_0178",
+    "question": "the angular arrangement of space position of the atom in a crystal is called?",
+    "options": [
+      "lattice array",
+      "lattice constant",
+      "unit cell",
+      "all of these"
+    ],
+    "correct_answer": null,
+    "explanation": "Answer key missing; verify against source PDF.",
+    "tags": [
+      "key:missing"
+    ]
+  },
+  {
+    "id": "chem_0179",
+    "question": "Cyclo hexane formula (C6H12)",
+    "options": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "correct_answer": null,
+    "explanation": "Answer key missing; verify against source PDF.",
+    "tags": [
+      "duplicate_option",
+      "key:missing"
+    ]
+  },
+  {
+    "id": "chem_0180",
+    "question": "Crude oil can be separated by fractional distillation because it (have different boiling points)",
+    "options": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "correct_answer": null,
+    "explanation": "Answer key missing; verify against source PDF.",
+    "tags": [
+      "duplicate_option",
+      "key:missing"
+    ]
+  },
+  {
+    "id": "chem_0181",
+    "question": "A sample of air bubbled in pure water gh changes from 7 to 6 due to (carbon monoxide)",
+    "options": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "correct_answer": null,
+    "explanation": "Answer key missing; verify against source PDF.",
+    "tags": [
+      "duplicate_option",
+      "key:missing"
+    ]
+  },
+  {
+    "id": "chem_0182",
+    "question": "Least common gas in air (argon)",
+    "options": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "correct_answer": null,
+    "explanation": "Answer key missing; verify against source PDF.",
+    "tags": [
+      "duplicate_option",
+      "key:missing"
+    ]
+  },
+  {
+    "id": "chem_0183",
+    "question": "Ionization energy from top to bottom (decrease)",
+    "options": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "correct_answer": null,
+    "explanation": "Answer key missing; verify against source PDF.",
+    "tags": [
+      "duplicate_option",
+      "key:missing"
+    ]
+  },
+  {
+    "id": "chem_0184",
+    "question": "Fat soluble vitamin (A )",
+    "options": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "correct_answer": null,
+    "explanation": "Answer key missing; verify against source PDF.",
+    "tags": [
+      "duplicate_option",
+      "key:missing"
+    ]
+  },
+  {
+    "id": "chem_0185",
+    "question": "Solution tend to resist ph change (buffer)",
+    "options": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "correct_answer": null,
+    "explanation": "Answer key missing; verify against source PDF.",
+    "tags": [
+      "duplicate_option",
+      "key:missing"
+    ]
+  },
+  {
+    "id": "chem_0186",
+    "question": "Corrosion of metal produce (oxide)",
+    "options": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "correct_answer": null,
+    "explanation": "Answer key missing; verify against source PDF.",
+    "tags": [
+      "duplicate_option",
+      "key:missing"
+    ]
+  },
+  {
+    "id": "chem_0187",
+    "question": "18gm of glucose in 1000gm of solution of glucose the molar concentration of glucose (0.01M)",
+    "options": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "correct_answer": null,
+    "explanation": "Answer key missing; verify against source PDF.",
+    "tags": [
+      "duplicate_option",
+      "key:missing"
+    ]
+  },
+  {
+    "id": "chem_0188",
+    "question": "Isotope differ in (no of neutron 11.)",
+    "options": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "correct_answer": null,
+    "explanation": "Answer key missing; verify against source PDF.",
+    "tags": [
+      "duplicate_option",
+      "key:missing"
+    ]
+  },
+  {
+    "id": "chem_0189",
+    "question": "Modern periodic law is based on (no of electrons )",
+    "options": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "correct_answer": null,
+    "explanation": "Answer key missing; verify against source PDF.",
+    "tags": [
+      "duplicate_option",
+      "key:missing"
+    ]
+  },
+  {
+    "id": "chem_0190",
+    "question": "Water said to be permentilly hard when it contain (chlorides of calcium and magnisum",
+    "options": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "correct_answer": null,
+    "explanation": "Answer key missing; verify against source PDF.",
+    "tags": [
+      "duplicate_option",
+      "key:missing"
+    ]
+  },
+  {
+    "id": "chem_0191",
+    "question": "Formula of laughing gas (N2O )",
+    "options": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "correct_answer": null,
+    "explanation": "Answer key missing; verify against source PDF.",
+    "tags": [
+      "duplicate_option",
+      "key:missing"
+    ]
+  },
+  {
+    "id": "chem_0192",
+    "question": "Which of the following have more yield of energy (fat 9kcl )",
+    "options": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "correct_answer": null,
+    "explanation": "Answer key missing; verify against source PDF.",
+    "tags": [
+      "duplicate_option",
+      "key:missing"
+    ]
+  },
+  {
+    "id": "chem_0193",
+    "question": "Glucose glucose (maltose)",
+    "options": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "correct_answer": null,
+    "explanation": "Answer key missing; verify against source PDF.",
+    "tags": [
+      "duplicate_option",
+      "key:missing"
+    ]
+  },
+  {
+    "id": "chem_0194",
+    "question": "Ph of blood (7.35)",
+    "options": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "correct_answer": null,
+    "explanation": "Answer key missing; verify against source PDF.",
+    "tags": [
+      "duplicate_option",
+      "key:missing"
+    ]
+  },
+  {
+    "id": "chem_0195",
+    "question": "Typical nitrogenous base attach to (1 carbon)",
+    "options": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "correct_answer": null,
+    "explanation": "Answer key missing; verify against source PDF.",
+    "tags": [
+      "duplicate_option",
+      "key:missing"
+    ]
+  },
+  {
+    "id": "chem_0196",
+    "question": "Enzymes are ______ in nature.",
+    "options": [
+      "Carbohydrate",
+      "Fatty acid",
+      "Proteinous",
+      "Nucleic acid"
+    ],
+    "correct_answer": "Proteinous",
+    "explanation": "",
+    "tags": []
+  },
+  {
+    "id": "chem_0197",
+    "question": "Enzymes work best at temperature:",
+    "options": [
+      "27°C",
+      "37°C",
+      "47°C",
+      "57°C"
+    ],
+    "correct_answer": "37°C",
+    "explanation": "",
+    "tags": []
+  },
+  {
+    "id": "chem_0198",
+    "question": "The main source of energy in living organisms is:",
+    "options": [
+      "C-H bond",
+      "C-O bond",
+      "C-C bond",
+      "N-H bond"
+    ],
+    "correct_answer": null,
+    "explanation": "Answer key missing; verify against source PDF.",
+    "tags": [
+      "key:missing"
+    ]
+  },
+  {
+    "id": "chem_0199",
+    "question": "On the basis of monomer units, carbohydrates are divided into:",
+    "options": [
+      "Two classes",
+      "Three classes",
+      "Four classes",
+      "Five classes"
+    ],
+    "correct_answer": null,
+    "explanation": "Answer key missing; verify against source PDF.",
+    "tags": [
+      "key:missing"
+    ]
+  },
+  {
+    "id": "chem_0200",
+    "question": "Proteins are made of:",
+    "options": [
+      "Fatty acids",
+      "Amino acids",
+      "Nucleotides",
+      "Glucose"
+    ],
+    "correct_answer": null,
+    "explanation": "Answer key missing; verify against source PDF.",
+    "tags": [
+      "key:missing"
+    ]
+  },
+  {
+    "id": "chem_0201",
+    "question": "There are hundreds of ______ in an enzyme.",
+    "options": [
+      "Proteins",
+      "Amino acids",
+      "Nucleotides",
+      "Peptides"
+    ],
+    "correct_answer": null,
+    "explanation": "Answer key missing; verify against source PDF.",
+    "tags": [
+      "key:missing"
+    ]
+  },
+  {
+    "id": "chem_0202",
+    "question": "The basic unit of nucleic acid is:",
+    "options": [
+      "Nucleoside",
+      "Nucleotide",
+      "Ribose",
+      "Peptide"
+    ],
+    "correct_answer": null,
+    "explanation": "Answer key missing; verify against source PDF.",
+    "tags": [
+      "key:missing"
+    ]
+  },
+  {
+    "id": "chem_0203",
+    "question": "Waxes are highly resistant to:",
+    "options": [
+      "Oxidation",
+      "Decay",
+      "Melting",
+      "Evaporation"
+    ],
+    "correct_answer": null,
+    "explanation": "Answer key missing; verify against source PDF.",
+    "tags": [
+      "key:missing"
+    ]
+  }
+]

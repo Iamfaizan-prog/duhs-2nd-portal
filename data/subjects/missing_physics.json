@@ -1,0 +1,1122 @@
+[
+  {
+    "id": "phy_0002",
+    "question": "The SI unit of electric charge is:",
+    "options": [
+      "Ampere",
+      "Coulomb",
+      "Volt",
+      "Ohm"
+    ],
+    "correct_answer": null,
+    "explanation": "Answer key missing; verify against source PDF.",
+    "tags": [
+      "key:missing",
+      "merged_duplicate"
+    ]
+  },
+  {
+    "id": "phy_0003",
+    "question": "The rate of change of momentum of a body is directly proportional to the applied:",
+    "options": [
+      "Velocity",
+      "Force",
+      "Power",
+      "Energy"
+    ],
+    "correct_answer": null,
+    "explanation": "Answer key missing; verify against source PDF.",
+    "tags": [
+      "key:missing",
+      "merged_duplicate"
+    ]
+  },
+  {
+    "id": "phy_0004",
+    "question": "Which of the following is a scalar quantity?",
+    "options": [
+      "Displacement",
+      "Velocity",
+      "Work",
+      "Acceleration"
+    ],
+    "correct_answer": null,
+    "explanation": "Answer key missing; verify against source PDF.",
+    "tags": [
+      "key:missing",
+      "merged_duplicate"
+    ]
+  },
+  {
+    "id": "phy_0005",
+    "question": "If the distance between two point charges is doubled, the electrostatic force between them becomes:",
+    "options": [
+      "Double",
+      "Half",
+      "One-fourth",
+      "Four times"
+    ],
+    "correct_answer": null,
+    "explanation": "Answer key missing; verify against source PDF.",
+    "tags": [
+      "key:missing",
+      "merged_duplicate"
+    ]
+  },
+  {
+    "id": "phy_0006",
+    "question": "A device that converts mechanical energy into electrical energy is a/an:",
+    "options": [
+      "Electric motor",
+      "Generator",
+      "Transformer",
+      "Galvanometer"
+    ],
+    "correct_answer": null,
+    "explanation": "Answer key missing; verify against source PDF.",
+    "tags": [
+      "key:missing",
+      "merged_duplicate"
+    ]
+  },
+  {
+    "id": "phy_0007",
+    "question": "The speed of light in vacuum is approximately:",
+    "options": [
+      "3 × 106 m/s",
+      "3 × 108 m/s",
+      "3 × 1010 m/s",
+      "340 m/s"
+    ],
+    "correct_answer": null,
+    "explanation": "Answer key missing; verify against source PDF.",
+    "tags": [
+      "key:missing",
+      "merged_duplicate"
+    ]
+  },
+  {
+    "id": "phy_0008",
+    "question": "In a parallel combination of resistors, the quantity that remains the same across each resistor is:",
+    "options": [
+      "Current",
+      "Voltage (Potential difference)",
+      "Resistance",
+      "Power"
+    ],
+    "correct_answer": null,
+    "explanation": "Answer key missing; verify against source PDF.",
+    "tags": [
+      "key:missing",
+      "merged_duplicate"
+    ]
+  },
+  {
+    "id": "phy_0009",
+    "question": "The energy stored in a stretched spring is called:",
+    "options": [
+      "Kinetic energy",
+      "Elastic potential energy",
+      "Gravitational potential energy",
+      "Chemical energy"
+    ],
+    "correct_answer": null,
+    "explanation": "Answer key missing; verify against source PDF.",
+    "tags": [
+      "key:missing",
+      "merged_duplicate"
+    ]
+  },
+  {
+    "id": "phy_0010",
+    "question": "Which law states that the induced EMF opposes the change in magnetic flux that produces it?",
+    "options": [
+      "Coulomb's law",
+      "Lenz's law",
+      "Boyle's law",
+      "Snell's law"
+    ],
+    "correct_answer": null,
+    "explanation": "Answer key missing; verify against source PDF.",
+    "tags": [
+      "key:missing",
+      "merged_duplicate"
+    ]
+  },
+  {
+    "id": "phy_0011",
+    "question": "The frequency of alternating current (AC) commonly supplied in Pakistan is:",
+    "options": [
+      "50 Hz",
+      "60 Hz",
+      "100 Hz",
+      "220 Hz"
+    ],
+    "correct_answer": null,
+    "explanation": "Answer key missing; verify against source PDF.",
+    "tags": [
+      "key:missing",
+      "merged_duplicate"
+    ]
+  },
+  {
+    "id": "phy_0012",
+    "question": "A concave mirror forms a real, inverted, and same-size image when the object is placed at:",
+    "options": [
+      "Infinity",
+      "Center of curvature (C)",
+      "Focus (F)",
+      "Between F and P"
+    ],
+    "correct_answer": null,
+    "explanation": "Answer key missing; verify against source PDF.",
+    "tags": [
+      "key:missing",
+      "merged_duplicate"
+    ]
+  },
+  {
+    "id": "phy_0013",
+    "question": "The slope of a velocity-time graph gives:",
+    "options": [
+      "Displacement",
+      "Distance",
+      "Acceleration",
+      "Speed"
+    ],
+    "correct_answer": null,
+    "explanation": "Answer key missing; verify against source PDF.",
+    "tags": [
+      "key:missing",
+      "merged_duplicate"
+    ]
+  },
+  {
+    "id": "phy_0014",
+    "question": "Which of the following waves cannot travel through a vacuum?",
+    "options": [
+      "Light waves",
+      "Radio waves",
+      "Sound waves",
+      "X-rays"
+    ],
+    "correct_answer": null,
+    "explanation": "Answer key missing; verify against source PDF.",
+    "tags": [
+      "key:missing",
+      "merged_duplicate"
+    ]
+  },
+  {
+    "id": "phy_0015",
+    "question": "Power of an electric appliance operating at 220 V and drawing 2 A of current is:",
+    "options": [
+      "110 W",
+      "220 W",
+      "440 W",
+      "880 W"
+    ],
+    "correct_answer": null,
+    "explanation": "Answer key missing; verify against source PDF.",
+    "tags": [
+      "key:missing",
+      "merged_duplicate"
+    ]
+  },
+  {
+    "id": "phy_0016",
+    "question": "The SI unit of power is:",
+    "options": [
+      "Joule",
+      "Watt",
+      "Newton",
+      "Pascal"
+    ],
+    "correct_answer": null,
+    "explanation": "Answer key missing; verify against source PDF.",
+    "tags": [
+      "key:missing",
+      "merged_duplicate"
+    ]
+  },
+  {
+    "id": "phy_0017",
+    "question": "Isotopes of an element have the same:",
+    "options": [
+      "Mass number",
+      "Atomic number",
+      "Number of neutrons",
+      "Density"
+    ],
+    "correct_answer": null,
+    "explanation": "Answer key missing; verify against source PDF.",
+    "tags": [
+      "key:missing",
+      "merged_duplicate"
+    ]
+  },
+  {
+    "id": "phy_0018",
+    "question": "A step-up transformer increases:",
+    "options": [
+      "Current",
+      "Voltage",
+      "Frequency",
+      "Power"
+    ],
+    "correct_answer": null,
+    "explanation": "Answer key missing; verify against source PDF.",
+    "tags": [
+      "key:missing",
+      "merged_duplicate"
+    ]
+  },
+  {
+    "id": "phy_0019",
+    "question": "The critical angle is the angle of incidence for which the angle of refraction is:",
+    "options": [
+      "0°",
+      "45°",
+      "90°",
+      "180°"
+    ],
+    "correct_answer": null,
+    "explanation": "Answer key missing; verify against source PDF.",
+    "tags": [
+      "key:missing",
+      "merged_duplicate"
+    ]
+  },
+  {
+    "id": "phy_0020",
+    "question": "The value of acceleration due to gravity (g) at the surface of the Earth is approximately:",
+    "options": [
+      "6.67 m/s2",
+      "9.8 m/s2",
+      "11.2 m/s2",
+      "3.0 m/s2"
+    ],
+    "correct_answer": null,
+    "explanation": "Answer key missing; verify against source PDF.",
+    "tags": [
+      "key:missing",
+      "merged_duplicate"
+    ]
+  },
+  {
+    "id": "phy_0021",
+    "question": "Which particle has no electric charge?",
+    "options": [
+      "Proton",
+      "Electron",
+      "Neutron",
+      "Alpha particle"
+    ],
+    "correct_answer": null,
+    "explanation": "Answer key missing; verify against source PDF.",
+    "tags": [
+      "key:missing",
+      "merged_duplicate"
+    ]
+  },
+  {
+    "id": "phy_0048",
+    "question": "Process shown in P-V graph: (Details missing)",
+    "options": [],
+    "correct_answer": null,
+    "explanation": "Answer key missing; verify against source PDF.",
+    "tags": [
+      "key:missing",
+      "merged_duplicate",
+      "needs_image"
+    ]
+  },
+  {
+    "id": "phy_0064",
+    "question": "Bimetallic thermostat is example of: (Question unclear)",
+    "options": [],
+    "correct_answer": null,
+    "explanation": "Answer key missing; verify against source PDF.",
+    "tags": [
+      "key:missing",
+      "merged_duplicate"
+    ]
+  },
+  {
+    "id": "phy_0066",
+    "question": "Cyclist position at t=2s (given motion eq):",
+    "options": [
+      "36",
+      "38",
+      "41",
+      "43"
+    ],
+    "correct_answer": "41",
+    "explanation": "",
+    "tags": [
+      "merged_duplicate"
+    ]
+  },
+  {
+    "id": "phy_0069",
+    "question": "Time for Earth’s rotation about axis:",
+    "options": [
+      "Universal Time",
+      "Length of day",
+      "Time interval",
+      "Solar day"
+    ],
+    "correct_answer": "Solar day",
+    "explanation": "[CONFLICT: Solar day vs Length of day] ",
+    "tags": [
+      "key_conflict",
+      "merged_duplicate"
+    ]
+  },
+  {
+    "id": "phy_0072",
+    "question": "Photocell electron emission increases with:",
+    "options": [
+      "Increase in frequency",
+      "Increase in intensity",
+      "Decrease in frequency",
+      "Decrease in intensity"
+    ],
+    "correct_answer": "Increase in intensity",
+    "explanation": "[CONFLICT: Increase in intensity vs Increase in frequency] ",
+    "tags": [
+      "key_conflict",
+      "merged_duplicate"
+    ]
+  },
+  {
+    "id": "phy_0075",
+    "question": "angular acceleration is produced by?",
+    "options": [
+      "torque",
+      "momentum",
+      "force",
+      "none of them"
+    ],
+    "correct_answer": null,
+    "explanation": "Answer key missing; verify against source PDF.",
+    "tags": [
+      "key:missing",
+      "merged_duplicate"
+    ]
+  },
+  {
+    "id": "phy_0076",
+    "question": "Motion of molecules in gaseous state is called?",
+    "options": [
+      "random motion",
+      "circular motion",
+      "linear motion",
+      "none of them"
+    ],
+    "correct_answer": null,
+    "explanation": "Answer key missing; verify against source PDF.",
+    "tags": [
+      "key:missing",
+      "merged_duplicate"
+    ]
+  },
+  {
+    "id": "phy_0077",
+    "question": "if reistance is 0.5 ohm then conductance will be?",
+    "options": [
+      "one",
+      "two",
+      "three",
+      "four"
+    ],
+    "correct_answer": null,
+    "explanation": "Answer key missing; verify against source PDF.",
+    "tags": [
+      "key:missing",
+      "merged_duplicate"
+    ]
+  },
+  {
+    "id": "phy_0078",
+    "question": "enistein equation?",
+    "options": [],
+    "correct_answer": null,
+    "explanation": "Answer key missing; verify against source PDF.",
+    "tags": [
+      "key:missing",
+      "merged_duplicate"
+    ]
+  },
+  {
+    "id": "phy_0079",
+    "question": "unit of current",
+    "options": [],
+    "correct_answer": null,
+    "explanation": "Answer key missing; verify against source PDF.",
+    "tags": [
+      "key:missing",
+      "merged_duplicate"
+    ]
+  },
+  {
+    "id": "phy_0080",
+    "question": "microsecond is equal to?",
+    "options": [],
+    "correct_answer": null,
+    "explanation": "Answer key missing; verify against source PDF.",
+    "tags": [
+      "key:missing",
+      "merged_duplicate"
+    ]
+  },
+  {
+    "id": "phy_0081",
+    "question": "radioactive hydrogen is?",
+    "options": [],
+    "correct_answer": null,
+    "explanation": "Answer key missing; verify against source PDF.",
+    "tags": [
+      "key:missing",
+      "merged_duplicate"
+    ]
+  },
+  {
+    "id": "phy_0082",
+    "question": "proton, electron and neutron are?",
+    "options": [],
+    "correct_answer": null,
+    "explanation": "Answer key missing; verify against source PDF.",
+    "tags": [
+      "merged_duplicate"
+    ]
+  },
+  {
+    "id": "phy_0096",
+    "question": "SI unit of frequency is:",
+    "options": [
+      "Joule",
+      "Hertz",
+      "Watt",
+      "Pascal"
+    ],
+    "correct_answer": "Hertz",
+    "explanation": "[CONFLICT: Hertz vs Hertz (Hz)] ",
+    "tags": [
+      "key_conflict",
+      "merged_duplicate"
+    ]
+  },
+  {
+    "id": "phy_0106",
+    "question": "minimum exctitation potential of bohr’s first orbit in hydrogen atom is?",
+    "options": [
+      "13.6v",
+      "3. 4v",
+      "10.2v",
+      "3.6v"
+    ],
+    "correct_answer": null,
+    "explanation": "Answer key missing; verify against source PDF.",
+    "tags": [
+      "key:missing",
+      "merged_duplicate"
+    ]
+  },
+  {
+    "id": "phy_0107",
+    "question": "which of the following cannot be emitted by radioactive substances during their decay?",
+    "options": [
+      "proton",
+      "neutron",
+      "helium nuclei",
+      "electron"
+    ],
+    "correct_answer": null,
+    "explanation": "Answer key missing; verify against source PDF.",
+    "tags": [
+      "key:missing",
+      "merged_duplicate"
+    ]
+  },
+  {
+    "id": "phy_0108",
+    "question": "radioactivity can be affected by /",
+    "options": [
+      "temperature",
+      "pressure",
+      "radiation",
+      "all of them"
+    ],
+    "correct_answer": null,
+    "explanation": "Answer key missing; verify against source PDF.",
+    "tags": [
+      "key:missing",
+      "merged_duplicate"
+    ]
+  },
+  {
+    "id": "phy_0109",
+    "question": "coulemb’s law is applicapable to?",
+    "options": [
+      "point charge",
+      "spherical charge",
+      "like charge",
+      "all of these"
+    ],
+    "correct_answer": null,
+    "explanation": "Answer key missing; verify against source PDF.",
+    "tags": [
+      "key:missing",
+      "merged_duplicate"
+    ]
+  },
+  {
+    "id": "phy_0110",
+    "question": "the angular arrangement of space position of the atom in a crystal is called?",
+    "options": [
+      "lattice array",
+      "lattice constant",
+      "unit cell",
+      "all of these"
+    ],
+    "correct_answer": null,
+    "explanation": "Answer key missing; verify against source PDF.",
+    "tags": [
+      "key:missing"
+    ]
+  },
+  {
+    "id": "phy_0111",
+    "question": "Gas partciles direction",
+    "options": [],
+    "correct_answer": null,
+    "explanation": "Answer key missing; verify against source PDF.",
+    "tags": []
+  },
+  {
+    "id": "phy_0112",
+    "question": "Strength of Magnetic field at center",
+    "options": [],
+    "correct_answer": null,
+    "explanation": "Answer key missing; verify against source PDF.",
+    "tags": []
+  },
+  {
+    "id": "phy_0113",
+    "question": "First of all G was measured in lab by",
+    "options": [],
+    "correct_answer": null,
+    "explanation": "Answer key missing; verify against source PDF.",
+    "tags": []
+  },
+  {
+    "id": "phy_0114",
+    "question": "Power of lens measured in",
+    "options": [],
+    "correct_answer": null,
+    "explanation": "Answer key missing; verify against source PDF.",
+    "tags": []
+  },
+  {
+    "id": "phy_0115",
+    "question": "Device convertac to dc is",
+    "options": [],
+    "correct_answer": null,
+    "explanation": "Answer key missing; verify against source PDF.",
+    "tags": []
+  },
+  {
+    "id": "phy_0116",
+    "question": "Value of gis",
+    "options": [],
+    "correct_answer": null,
+    "explanation": "Answer key missing; verify against source PDF.",
+    "tags": []
+  },
+  {
+    "id": "phy_0117",
+    "question": "Car starts from restand acceleration at 5m/s final velocity after 5 secs",
+    "options": [],
+    "correct_answer": null,
+    "explanation": "Answer key missing; verify against source PDF.",
+    "tags": []
+  },
+  {
+    "id": "phy_0118",
+    "question": "A bomb blast on earth sound will heard on earth after",
+    "options": [],
+    "correct_answer": null,
+    "explanation": "Answer key missing; verify against source PDF.",
+    "tags": []
+  },
+  {
+    "id": "phy_0119",
+    "question": "Red cloth seems red because",
+    "options": [],
+    "correct_answer": null,
+    "explanation": "Answer key missing; verify against source PDF.",
+    "tags": []
+  },
+  {
+    "id": "phy_0120",
+    "question": "Visible spectrum lies in",
+    "options": [],
+    "correct_answer": null,
+    "explanation": "Answer key missing; verify against source PDF.",
+    "tags": []
+  },
+  {
+    "id": "phy_0121",
+    "question": "A battery whose emt is 40V has a internal resistance of Sohm if this battery is connected to 15ohm resistor R what will be voltage drop across R",
+    "options": [],
+    "correct_answer": null,
+    "explanation": "Answer key missing; verify against source PDF.",
+    "tags": []
+  },
+  {
+    "id": "phy_0122",
+    "question": "A body start sliding on rough horizontal surface with a speed of 10m/s if the coefficient of frication is 0.2 find distance travelled by body before coming to rest",
+    "options": [],
+    "correct_answer": null,
+    "explanation": "Answer key missing; verify against source PDF.",
+    "tags": []
+  },
+  {
+    "id": "phy_0123",
+    "question": "120 volt electrical source and uses 4 amperes of current what is the power generated by motor",
+    "options": [],
+    "correct_answer": null,
+    "explanation": "Answer key missing; verify against source PDF.",
+    "tags": []
+  },
+  {
+    "id": "phy_0124",
+    "question": "I giga is equal to",
+    "options": [],
+    "correct_answer": null,
+    "explanation": "Answer key missing; verify against source PDF.",
+    "tags": []
+  },
+  {
+    "id": "phy_0125",
+    "question": "Beats are result of",
+    "options": [],
+    "correct_answer": null,
+    "explanation": "Answer key missing; verify against source PDF.",
+    "tags": []
+  },
+  {
+    "id": "phy_0127",
+    "question": "In F = ma, ‘m’ represents:",
+    "options": [
+      "Molecular mass",
+      "Gravitational mass",
+      "Atomic mass",
+      "Weight"
+    ],
+    "correct_answer": "Gravitational mass",
+    "explanation": "",
+    "tags": [
+      "merged_duplicate"
+    ]
+  },
+  {
+    "id": "phy_0129",
+    "question": "Formula for work done is:",
+    "options": [
+      "W = P/V",
+      "W = mgh",
+      "W = Fd",
+      "W = t/F"
+    ],
+    "correct_answer": "W = Fd",
+    "explanation": "[CONFLICT: W = Fd vs W = mgh] ",
+    "tags": [
+      "key_conflict",
+      "merged_duplicate"
+    ]
+  },
+  {
+    "id": "phy_0130",
+    "question": "Displacement is a ______ quantity.",
+    "options": [
+      "Scalar",
+      "Derived",
+      "Vector",
+      "Constant"
+    ],
+    "correct_answer": "Vector",
+    "explanation": "[CONFLICT: Vector vs Derived] ",
+    "tags": [
+      "key_conflict",
+      "merged_duplicate"
+    ]
+  },
+  {
+    "id": "phy_0133",
+    "question": "Joule is the SI unit of:",
+    "options": [
+      "Heat",
+      "Power",
+      "Force",
+      "Energy"
+    ],
+    "correct_answer": "Heat",
+    "explanation": "",
+    "tags": [
+      "merged_duplicate"
+    ]
+  },
+  {
+    "id": "phy_0138",
+    "question": "Pressure is given by the formula:",
+    "options": [
+      "F × A",
+      "F/A",
+      "A/F",
+      "m/v"
+    ],
+    "correct_answer": "F/A",
+    "explanation": "[CONFLICT: F/A vs \\text{F/A}] ",
+    "tags": [
+      "key_conflict",
+      "merged_duplicate"
+    ]
+  },
+  {
+    "id": "phy_0148",
+    "question": "Torque formula is:",
+    "options": [
+      "F × r",
+      "F/r",
+      "r/F",
+      "F + r"
+    ],
+    "correct_answer": "F × r",
+    "explanation": "[CONFLICT: F × r vs F \\times r] ",
+    "tags": [
+      "key_conflict",
+      "merged_duplicate"
+    ]
+  },
+  {
+    "id": "phy_0149",
+    "question": "Viscosity of glycerin at 20°C is approximately:",
+    "options": [
+      "0.1 poise",
+      "1 poise",
+      "10 poise",
+      "14 poise"
+    ],
+    "correct_answer": "14 poise",
+    "explanation": "[CONFLICT: 14 poise vs 10 poise] ",
+    "tags": [
+      "key_conflict",
+      "merged_duplicate"
+    ]
+  },
+  {
+    "id": "phy_0150",
+    "question": "Heat of vaporization of water is:",
+    "options": [
+      "274 cal/g",
+      "374 cal/g",
+      "574 cal/g",
+      "674 cal/g"
+    ],
+    "correct_answer": "574 cal/g",
+    "explanation": "",
+    "tags": [
+      "merged_duplicate"
+    ]
+  },
+  {
+    "id": "phy_0236",
+    "question": "Radian is unit of?",
+    "options": [
+      "Length",
+      "Mass",
+      "Angle",
+      "Time"
+    ],
+    "correct_answer": "Angle",
+    "explanation": "[CONFLICT: Angle vs Plane Angle] ",
+    "tags": [
+      "key_conflict",
+      "merged_duplicate"
+    ]
+  },
+  {
+    "id": "phy_0289",
+    "question": "1 Nanometre = ?",
+    "options": [
+      "10−6 m",
+      "10−3 m",
+      "10−9 m",
+      "103 m"
+    ],
+    "correct_answer": "10−9 m",
+    "explanation": "[CONFLICT: 10−9 m vs 1 × 10−9 m] ",
+    "tags": [
+      "key_conflict",
+      "merged_duplicate"
+    ]
+  },
+  {
+    "id": "phy_0320",
+    "question": "In 6.02 × 1023, N is?",
+    "options": [
+      "1023",
+      "6.02",
+      "23",
+      "10"
+    ],
+    "correct_answer": "6.02",
+    "explanation": "[CONFLICT: 6.02 vs 23] ",
+    "tags": [
+      "key_conflict",
+      "merged_duplicate"
+    ]
+  },
+  {
+    "id": "phy_0350",
+    "question": "Gas partciles direction (randomly in all direction 16. )",
+    "options": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "correct_answer": null,
+    "explanation": "Answer key missing; verify against source PDF.",
+    "tags": [
+      "duplicate_option",
+      "key:missing"
+    ]
+  },
+  {
+    "id": "phy_0351",
+    "question": "Strength of Magnetic field at center (zero )",
+    "options": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "correct_answer": null,
+    "explanation": "Answer key missing; verify against source PDF.",
+    "tags": [
+      "duplicate_option",
+      "key:missing"
+    ]
+  },
+  {
+    "id": "phy_0352",
+    "question": "First of all G was measured in lab by (kepler )",
+    "options": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "correct_answer": null,
+    "explanation": "Answer key missing; verify against source PDF.",
+    "tags": [
+      "duplicate_option",
+      "key:missing"
+    ]
+  },
+  {
+    "id": "phy_0353",
+    "question": "Power of lens measured in (diapter )",
+    "options": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "correct_answer": null,
+    "explanation": "Answer key missing; verify against source PDF.",
+    "tags": [
+      "duplicate_option",
+      "key:missing"
+    ]
+  },
+  {
+    "id": "phy_0354",
+    "question": "Device convertac to dc is (rectifier)",
+    "options": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "correct_answer": null,
+    "explanation": "Answer key missing; verify against source PDF.",
+    "tags": [
+      "duplicate_option",
+      "key:missing"
+    ]
+  },
+  {
+    "id": "phy_0355",
+    "question": "Value of gis (6.667*10 NM/KG)",
+    "options": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "correct_answer": null,
+    "explanation": "Answer key missing; verify against source PDF.",
+    "tags": [
+      "duplicate_option",
+      "key:missing"
+    ]
+  },
+  {
+    "id": "phy_0356",
+    "question": "Car starts from restand acceleration at 5m/s final velocity after 5 secs (25m/s)",
+    "options": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "correct_answer": null,
+    "explanation": "Answer key missing; verify against source PDF.",
+    "tags": [
+      "duplicate_option",
+      "key:missing"
+    ]
+  },
+  {
+    "id": "phy_0357",
+    "question": "A bomb blast on earth sound will heard on earth after (no sound will hear 23. Red cloth seems red because (reflectred light)",
+    "options": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "correct_answer": null,
+    "explanation": "Answer key missing; verify against source PDF.",
+    "tags": [
+      "duplicate_option",
+      "key:missing"
+    ]
+  },
+  {
+    "id": "phy_0358",
+    "question": "Red cloth seems red because (reflectred light)",
+    "options": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "correct_answer": null,
+    "explanation": "Answer key missing; verify against source PDF.",
+    "tags": [
+      "duplicate_option",
+      "key:missing"
+    ]
+  },
+  {
+    "id": "phy_0359",
+    "question": "Visible spectrum lies in (balmer series)",
+    "options": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "correct_answer": null,
+    "explanation": "Answer key missing; verify against source PDF.",
+    "tags": [
+      "duplicate_option",
+      "key:missing"
+    ]
+  },
+  {
+    "id": "phy_0360",
+    "question": "A battery whose emt is 40V has a internal resistance of Sohm if this battery is connected to 15ohm resistor R what will be voltage drop across R (30V)",
+    "options": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "correct_answer": null,
+    "explanation": "Answer key missing; verify against source PDF.",
+    "tags": [
+      "duplicate_option",
+      "key:missing"
+    ]
+  },
+  {
+    "id": "phy_0361",
+    "question": "A body start sliding on rough horizontal surface with a speed of 10m/s if the coefficient of frication is 0.2 find distance travelled by body before coming to rest (25m)",
+    "options": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "correct_answer": null,
+    "explanation": "Answer key missing; verify against source PDF.",
+    "tags": [
+      "duplicate_option",
+      "key:missing"
+    ]
+  },
+  {
+    "id": "phy_0362",
+    "question": "120 volt electrical source and uses 4 amperes of current what is the power generated by motor (480 W)",
+    "options": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "correct_answer": null,
+    "explanation": "Answer key missing; verify against source PDF.",
+    "tags": [
+      "duplicate_option",
+      "key:missing"
+    ]
+  },
+  {
+    "id": "phy_0363",
+    "question": "I giga is equal to (10*9 )",
+    "options": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "correct_answer": null,
+    "explanation": "Answer key missing; verify against source PDF.",
+    "tags": [
+      "duplicate_option",
+      "key:missing"
+    ]
+  },
+  {
+    "id": "phy_0364",
+    "question": "Beats are result of (Destructive interference)",
+    "options": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "correct_answer": null,
+    "explanation": "Answer key missing; verify against source PDF.",
+    "tags": [
+      "duplicate_option",
+      "key:missing"
+    ]
+  }
+]

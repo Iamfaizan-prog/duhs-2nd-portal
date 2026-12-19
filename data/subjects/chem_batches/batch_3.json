@@ -1,0 +1,463 @@
+[
+  {
+    "id": "chem_0135",
+    "question": "Solution tend to resist ph change",
+    "options": [],
+    "correct_answer": null,
+    "explanation": "Answer key missing; verify against source PDF.",
+    "tags": []
+  },
+  {
+    "id": "chem_0136",
+    "question": "Corrosion of metal produce",
+    "options": [],
+    "correct_answer": null,
+    "explanation": "Answer key missing; verify against source PDF.",
+    "tags": []
+  },
+  {
+    "id": "chem_0137",
+    "question": "18gm of glucose in 1000gm of solution of glucose the molar concentration of glucose",
+    "options": [],
+    "correct_answer": null,
+    "explanation": "Answer key missing; verify against source PDF.",
+    "tags": []
+  },
+  {
+    "id": "chem_0138",
+    "question": "Isotope differ in",
+    "options": [],
+    "correct_answer": null,
+    "explanation": "Answer key missing; verify against source PDF.",
+    "tags": []
+  },
+  {
+    "id": "chem_0139",
+    "question": "Modern periodic law is based on",
+    "options": [],
+    "correct_answer": null,
+    "explanation": "Answer key missing; verify against source PDF.",
+    "tags": []
+  },
+  {
+    "id": "chem_0140",
+    "question": "Water said to be permentilly hard when it contain",
+    "options": [],
+    "correct_answer": null,
+    "explanation": "Answer key missing; verify against source PDF.",
+    "tags": []
+  },
+  {
+    "id": "chem_0141",
+    "question": "Formula of laughing gas",
+    "options": [],
+    "correct_answer": null,
+    "explanation": "Answer key missing; verify against source PDF.",
+    "tags": []
+  },
+  {
+    "id": "chem_0142",
+    "question": "The high boiling point of water is due to its:",
+    "options": [
+      "Molar specific heat",
+      "Molecular weight",
+      "Ionic nature",
+      "Polar bonds"
+    ],
+    "correct_answer": "Molar specific heat",
+    "explanation": "",
+    "tags": [
+      "merged_duplicate"
+    ]
+  },
+  {
+    "id": "chem_0143",
+    "question": "The process where a solid changes directly into gas is called:",
+    "options": [
+      "Condensation",
+      "Vaporization",
+      "Sublimation",
+      "Fusion"
+    ],
+    "correct_answer": "Sublimation",
+    "explanation": "",
+    "tags": [
+      "merged_duplicate"
+    ]
+  },
+  {
+    "id": "chem_0144",
+    "question": "Chromatography is used for:",
+    "options": [
+      "Sterilization",
+      "Staining",
+      "Separation",
+      "Purification of DNA"
+    ],
+    "correct_answer": "Separation",
+    "explanation": "",
+    "tags": [
+      "merged_duplicate"
+    ]
+  },
+  {
+    "id": "chem_0147",
+    "question": "Elements of the same group have similar:",
+    "options": [
+      "Atomic mass",
+      "Physical properties",
+      "Chemical properties",
+      "Atomic number"
+    ],
+    "correct_answer": "Chemical properties",
+    "explanation": "",
+    "tags": [
+      "merged_duplicate"
+    ]
+  },
+  {
+    "id": "chem_0148",
+    "question": "The basic unit of an element is:",
+    "options": [
+      "Atom",
+      "Molecule",
+      "Ion",
+      "Proton"
+    ],
+    "correct_answer": "Atom",
+    "explanation": "",
+    "tags": [
+      "merged_duplicate"
+    ]
+  },
+  {
+    "id": "chem_0149",
+    "question": "Definition of isotopes:",
+    "options": [
+      "Same protons, different neutrons",
+      "Same neutrons, different protons",
+      "Same electrons, different charge",
+      "Same atomic number, different element"
+    ],
+    "correct_answer": "Same protons, different neutrons",
+    "explanation": "",
+    "tags": [
+      "merged_duplicate"
+    ]
+  },
+  {
+    "id": "chem_0150",
+    "question": "The symbol of Mercury is:",
+    "options": [
+      "Hg",
+      "Hm",
+      "Me",
+      "Hy"
+    ],
+    "correct_answer": "Hg",
+    "explanation": "",
+    "tags": [
+      "merged_duplicate"
+    ]
+  },
+  {
+    "id": "chem_0153",
+    "question": "Horizontal rows in the periodic table are called:",
+    "options": [
+      "Groups",
+      "Periods",
+      "Columns",
+      "Shells"
+    ],
+    "correct_answer": "Periods",
+    "explanation": "",
+    "tags": [
+      "merged_duplicate"
+    ]
+  },
+  {
+    "id": "chem_0154",
+    "question": "Volume and mole relationship is given by:",
+    "options": [
+      "Boyle’s law",
+      "Avogadro’s law",
+      "Charles’ law",
+      "Dalton’s law"
+    ],
+    "correct_answer": "Avogadro’s law",
+    "explanation": "",
+    "tags": [
+      "merged_duplicate"
+    ]
+  },
+  {
+    "id": "chem_0155",
+    "question": "Combustion reaction involves:",
+    "options": [
+      "Hydrogen and water",
+      "Carbon and oxygen",
+      "Sodium and chlorine",
+      "Heat and acid"
+    ],
+    "correct_answer": "Carbon and oxygen",
+    "explanation": "",
+    "tags": [
+      "merged_duplicate"
+    ]
+  },
+  {
+    "id": "chem_0156",
+    "question": "Chemical formula of methane is:",
+    "options": [
+      "CH₃",
+      "CH₄",
+      "C₂H₆",
+      "C₂H₄"
+    ],
+    "correct_answer": "CH₄",
+    "explanation": "",
+    "tags": [
+      "merged_duplicate"
+    ]
+  },
+  {
+    "id": "chem_0157",
+    "question": "Formula of baking soda is:",
+    "options": [
+      "Na₂CO₃",
+      "NaHCO₃",
+      "NaOH",
+      "NaCl"
+    ],
+    "correct_answer": "NaHCO₃",
+    "explanation": "",
+    "tags": [
+      "merged_duplicate"
+    ]
+  },
+  {
+    "id": "chem_0158",
+    "question": "Symbol of iron is:",
+    "options": [
+      "I",
+      "Ir",
+      "Fe",
+      "In"
+    ],
+    "correct_answer": "Fe",
+    "explanation": "",
+    "tags": [
+      "merged_duplicate"
+    ]
+  },
+  {
+    "id": "chem_0161",
+    "question": "Find pH if H⁺ = 1 × 10⁻⁴ M:",
+    "options": [
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "correct_answer": "4",
+    "explanation": "",
+    "tags": [
+      "merged_duplicate"
+    ]
+  },
+  {
+    "id": "chem_0162",
+    "question": "Definition of chemistry:",
+    "options": [
+      "Study of living things",
+      "Study of non-living",
+      "Study of matter and its changes",
+      "Study of animals"
+    ],
+    "correct_answer": "Study of matter and its changes",
+    "explanation": "",
+    "tags": [
+      "merged_duplicate"
+    ]
+  },
+  {
+    "id": "chem_0163",
+    "question": "A solution is a ______ mixture.",
+    "options": [
+      "Homogeneous",
+      "Heterogeneous",
+      "Colloidal",
+      "Complex"
+    ],
+    "correct_answer": "Homogeneous",
+    "explanation": "",
+    "tags": [
+      "merged_duplicate"
+    ]
+  },
+  {
+    "id": "chem_0164",
+    "question": "Find pH if H^+ = 1 \\times 10^{-4} \\, \\text{M} :",
+    "options": [
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "correct_answer": "4",
+    "explanation": "",
+    "tags": []
+  },
+  {
+    "id": "chem_0165",
+    "question": "Which one is not a lipid?",
+    "options": [
+      "Steroid",
+      "Peptides",
+      "Fat",
+      "Wax"
+    ],
+    "correct_answer": "Peptides",
+    "explanation": "",
+    "tags": []
+  },
+  {
+    "id": "chem_0166",
+    "question": "Carbohydrates are composed of:",
+    "options": [
+      "C, H, O",
+      "C, H, N",
+      "C, N, O",
+      "H, O, N"
+    ],
+    "correct_answer": "C, H, O",
+    "explanation": "",
+    "tags": []
+  },
+  {
+    "id": "chem_0167",
+    "question": "The center of an atom is called:",
+    "options": [
+      "Proton",
+      "Nucleus",
+      "Neutron",
+      "Orbit"
+    ],
+    "correct_answer": "Nucleus",
+    "explanation": "",
+    "tags": []
+  },
+  {
+    "id": "chem_0168",
+    "question": "Enzymes are chemically:",
+    "options": [
+      "Lipids",
+      "Proteins",
+      "Nucleic acids",
+      "Vitamins"
+    ],
+    "correct_answer": "Proteins",
+    "explanation": "",
+    "tags": []
+  },
+  {
+    "id": "chem_0169",
+    "question": "The backbone of DNA molecule is made of:",
+    "options": [
+      "Sugar and phosphate",
+      "Protein and lipid",
+      "Nucleic acid",
+      "RNA chain"
+    ],
+    "correct_answer": "Sugar and phosphate",
+    "explanation": "",
+    "tags": []
+  },
+  {
+    "id": "chem_0170",
+    "question": "Vitamin for growth, vision, skin health:",
+    "options": [
+      "Vitamin D",
+      "Vitamin E",
+      "Vitamin A",
+      "Vitamin K"
+    ],
+    "correct_answer": "Vitamin A",
+    "explanation": "",
+    "tags": []
+  },
+  {
+    "id": "chem_0171",
+    "question": "which is reducing sugar",
+    "options": [
+      "sucrose",
+      "starch",
+      "glycogen",
+      "fructose"
+    ],
+    "correct_answer": null,
+    "explanation": "Answer key missing; verify against source PDF.",
+    "tags": [
+      "key:missing"
+    ]
+  },
+  {
+    "id": "chem_0172",
+    "question": "radioactive hydrogen is?",
+    "options": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "correct_answer": null,
+    "explanation": "Answer key missing; verify against source PDF.",
+    "tags": [
+      "duplicate_option",
+      "key:missing",
+      "merged_duplicate"
+    ]
+  },
+  {
+    "id": "chem_0173",
+    "question": "hemoglobin is a?",
+    "options": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "correct_answer": null,
+    "explanation": "Answer key missing; verify against source PDF.",
+    "tags": [
+      "duplicate_option",
+      "key:missing"
+    ]
+  },
+  {
+    "id": "chem_0174",
+    "question": "DNA is composed of:",
+    "options": [
+      "Sugar, phosphate, base",
+      "Lipid, base, acid",
+      "Protein, acid, water",
+      "Fat, base, sugar"
+    ],
+    "correct_answer": "Sugar, phosphate, base",
+    "explanation": "",
+    "tags": []
+  },
+  {
+    "id": "chem_0175",
+    "question": "Unit of energy/work is:",
+    "options": [
+      "Joule",
+      "Watt",
+      "Pascal",
+      "Newton"
+    ],
+    "correct_answer": "Joule",
+    "explanation": "",
+    "tags": []
+  }
+]

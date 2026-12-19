@@ -1,0 +1,513 @@
+[
+  {
+    "id": "chem_0100",
+    "question": "The atomic number of Sodium is:",
+    "options": [
+      "10",
+      "11",
+      "12",
+      "13"
+    ],
+    "correct_answer": "11",
+    "explanation": "",
+    "tags": [
+      "merged_duplicate"
+    ]
+  },
+  {
+    "id": "chem_0101",
+    "question": "Tritium is an isotope of:",
+    "options": [
+      "Hydrogen",
+      "Helium",
+      "Oxygen",
+      "Carbon"
+    ],
+    "correct_answer": "Hydrogen",
+    "explanation": "",
+    "tags": [
+      "merged_duplicate"
+    ]
+  },
+  {
+    "id": "chem_0102",
+    "question": "The basic unit of chemical elements is:",
+    "options": [
+      "Atom",
+      "Molecule",
+      "Compound",
+      "Ion"
+    ],
+    "correct_answer": "Atom",
+    "explanation": "",
+    "tags": [
+      "merged_duplicate"
+    ]
+  },
+  {
+    "id": "chem_0103",
+    "question": "Chemical formula of oxygen gas is:",
+    "options": [
+      "O",
+      "O₂",
+      "O₃",
+      "O₄"
+    ],
+    "correct_answer": "O₂",
+    "explanation": "",
+    "tags": [
+      "merged_duplicate"
+    ]
+  },
+  {
+    "id": "chem_0104",
+    "question": "Atomic number represents number of:",
+    "options": [
+      "Protons",
+      "Neutrons",
+      "Electrons",
+      "Nuclei"
+    ],
+    "correct_answer": "Protons",
+    "explanation": "",
+    "tags": [
+      "merged_duplicate"
+    ]
+  },
+  {
+    "id": "chem_0105",
+    "question": "Common element in all organic compounds is:",
+    "options": [
+      "Hydrogen",
+      "Carbon",
+      "Nitrogen",
+      "Oxygen"
+    ],
+    "correct_answer": "Carbon",
+    "explanation": "",
+    "tags": [
+      "merged_duplicate"
+    ]
+  },
+  {
+    "id": "chem_0106",
+    "question": "H₂O₂ is used as:",
+    "options": [
+      "Disinfectant",
+      "Fuel",
+      "Lubricant",
+      "Solvent"
+    ],
+    "correct_answer": "Disinfectant",
+    "explanation": "",
+    "tags": [
+      "merged_duplicate"
+    ]
+  },
+  {
+    "id": "chem_0107",
+    "question": "The element symbol ‘C’ represents:",
+    "options": [
+      "Calcium",
+      "Carbon",
+      "Cobalt",
+      "Copper"
+    ],
+    "correct_answer": "Carbon",
+    "explanation": "",
+    "tags": [
+      "merged_duplicate"
+    ]
+  },
+  {
+    "id": "chem_0108",
+    "question": "CNOP represents:",
+    "options": [
+      "Carbon, Nitrogen, Oxygen, Phosphorus",
+      "Calcium, Nickel, Oxygen, Potassium",
+      "Carbon, Neon, Osmium, Potassium",
+      "Chromium, Nickel, Oxygen, Phosphorus"
+    ],
+    "correct_answer": "Carbon, Nitrogen, Oxygen, Phosphorus",
+    "explanation": "",
+    "tags": [
+      "merged_duplicate"
+    ]
+  },
+  {
+    "id": "chem_0109",
+    "question": "the gas atom responsible for depletion of ozone layer is?",
+    "options": [
+      "oxygen",
+      "nitrogen",
+      "carbondioxide",
+      "chlorine"
+    ],
+    "correct_answer": null,
+    "explanation": "Answer key missing; verify against source PDF.",
+    "tags": [
+      "key:missing",
+      "merged_duplicate"
+    ]
+  },
+  {
+    "id": "chem_0110",
+    "question": "which of the following is responsible for acid rain.",
+    "options": [
+      "carbon dioxide",
+      "sulpher dioxide",
+      "nitrogen dioxide",
+      "all of these"
+    ],
+    "correct_answer": null,
+    "explanation": "Answer key missing; verify against source PDF.",
+    "tags": [
+      "key:missing",
+      "merged_duplicate"
+    ]
+  },
+  {
+    "id": "chem_0111",
+    "question": "isomers of compound must have same?",
+    "options": [
+      "molecular formula",
+      "structural formula",
+      "physical properties",
+      "chemical properties"
+    ],
+    "correct_answer": null,
+    "explanation": "Answer key missing; verify against source PDF.",
+    "tags": [
+      "key:missing",
+      "merged_duplicate"
+    ]
+  },
+  {
+    "id": "chem_0112",
+    "question": "indicators are complex molecules that themselves are?",
+    "options": [
+      "strong acids",
+      "strong bases",
+      "weak acids",
+      "weak bases"
+    ],
+    "correct_answer": null,
+    "explanation": "Answer key missing; verify against source PDF.",
+    "tags": [
+      "key:missing",
+      "merged_duplicate"
+    ]
+  },
+  {
+    "id": "chem_0113",
+    "question": "when the product of the ionic concentration is equal to the solubility product , the solution Is said to exist in?",
+    "options": [
+      "unsaturated",
+      "saturated",
+      "super saturated",
+      "none of these"
+    ],
+    "correct_answer": null,
+    "explanation": "Answer key missing; verify against source PDF.",
+    "tags": [
+      "key:missing",
+      "merged_duplicate"
+    ]
+  },
+  {
+    "id": "chem_0114",
+    "question": "total number of possible isomers of hexane is?",
+    "options": [
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "correct_answer": null,
+    "explanation": "Answer key missing; verify against source PDF.",
+    "tags": [
+      "key:missing",
+      "merged_duplicate"
+    ]
+  },
+  {
+    "id": "chem_0115",
+    "question": "position isomerism is not possible in?",
+    "options": [
+      "alkyl halides",
+      "primary amines",
+      "alcohols",
+      "ether"
+    ],
+    "correct_answer": null,
+    "explanation": "Answer key missing; verify against source PDF.",
+    "tags": [
+      "key:missing",
+      "merged_duplicate"
+    ]
+  },
+  {
+    "id": "chem_0116",
+    "question": "methane is commonly known as?",
+    "options": [
+      "methylene",
+      "acetylene",
+      "marsh gas",
+      "ethylene"
+    ],
+    "correct_answer": null,
+    "explanation": "Answer key missing; verify against source PDF.",
+    "tags": [
+      "key:missing",
+      "merged_duplicate"
+    ]
+  },
+  {
+    "id": "chem_0117",
+    "question": "reaction of alkyl halide with sodium metal in anhydrous ether solvent to produce alkane is known as?",
+    "options": [
+      "willimamson synthesis",
+      "wurtz reaction",
+      "wurtz fititing reaction"
+    ],
+    "correct_answer": null,
+    "explanation": "Answer key missing; verify against source PDF.",
+    "tags": [
+      "key:missing",
+      "merged_duplicate"
+    ]
+  },
+  {
+    "id": "chem_0118",
+    "question": "the rate at which a substance reacts is proportional to its active massand rate of chemical reaction is proportional to the product of active mass of reaction is:",
+    "options": [
+      "boyl’s law",
+      "law of mass action",
+      "chalr’s law",
+      "dalton’s law"
+    ],
+    "correct_answer": null,
+    "explanation": "Answer key missing; verify against source PDF.",
+    "tags": [
+      "key:missing",
+      "merged_duplicate"
+    ]
+  },
+  {
+    "id": "chem_0119",
+    "question": "percentage of ethene in coal is?",
+    "options": [
+      "2%",
+      "9%",
+      "10%",
+      "12%"
+    ],
+    "correct_answer": null,
+    "explanation": "Answer key missing; verify against source PDF.",
+    "tags": [
+      "key:missing",
+      "merged_duplicate"
+    ]
+  },
+  {
+    "id": "chem_0120",
+    "question": "which of the following can be used as test of unsaturation?",
+    "options": [
+      "beyer’s reagent",
+      "fehling’s solution",
+      "liquid bromine",
+      "both a and c"
+    ],
+    "correct_answer": null,
+    "explanation": "Answer key missing; verify against source PDF.",
+    "tags": [
+      "key:missing",
+      "merged_duplicate"
+    ]
+  },
+  {
+    "id": "chem_0121",
+    "question": "which of the following compound can decolorize potassium per magnate?",
+    "options": [
+      "ethane",
+      "benzne",
+      "cyclohexane",
+      "ethane"
+    ],
+    "correct_answer": null,
+    "explanation": "Answer key missing; verify against source PDF.",
+    "tags": [
+      "duplicate_option",
+      "key:missing",
+      "merged_duplicate"
+    ]
+  },
+  {
+    "id": "chem_0122",
+    "question": "raney nickel is an active form of nickel used as catalyst in:",
+    "options": [
+      "Halogenation",
+      "hydration",
+      "hydrogenation",
+      "hydro-halogenation"
+    ],
+    "correct_answer": null,
+    "explanation": "Answer key missing; verify against source PDF.",
+    "tags": [
+      "key:missing",
+      "merged_duplicate"
+    ]
+  },
+  {
+    "id": "chem_0123",
+    "question": "structure of benzene was given by?",
+    "options": [
+      "Hoffman",
+      "faraday",
+      "kekule",
+      "Armstrong"
+    ],
+    "correct_answer": null,
+    "explanation": "Answer key missing; verify against source PDF.",
+    "tags": [
+      "key:missing",
+      "merged_duplicate"
+    ]
+  },
+  {
+    "id": "chem_0124",
+    "question": "which compound is used in antipolio vaccine?",
+    "options": [
+      "acetone",
+      "formaldehyde",
+      "formalin",
+      "methyl alcohol"
+    ],
+    "correct_answer": null,
+    "explanation": "Answer key missing; verify against source PDF.",
+    "tags": [
+      "key:missing",
+      "merged_duplicate"
+    ]
+  },
+  {
+    "id": "chem_0125",
+    "question": "canizaro reaction is?",
+    "options": [
+      "addition reaction",
+      "redox reaction",
+      "elimination reaction",
+      "none of them"
+    ],
+    "correct_answer": null,
+    "explanation": "Answer key missing; verify against source PDF.",
+    "tags": [
+      "key:missing",
+      "merged_duplicate"
+    ]
+  },
+  {
+    "id": "chem_0126",
+    "question": "tollen’s test is also known as?",
+    "options": [
+      "fehling’s test",
+      "benedict’s test",
+      "silver mirror",
+      "iodoform test"
+    ],
+    "correct_answer": null,
+    "explanation": "Answer key missing; verify against source PDF.",
+    "tags": [
+      "key:missing",
+      "merged_duplicate"
+    ]
+  },
+  {
+    "id": "chem_0127",
+    "question": "glacial acidic acid is?",
+    "options": [
+      "vinegar",
+      "acidic anhydride",
+      "aqueous acidic",
+      "anhydrous acetic acid"
+    ],
+    "correct_answer": null,
+    "explanation": "Answer key missing; verify against source PDF.",
+    "tags": [
+      "key:missing",
+      "merged_duplicate"
+    ]
+  },
+  {
+    "id": "chem_0128",
+    "question": "decarbo-oxylation of sodium acetate produce?",
+    "options": [
+      "methane",
+      "acetic acid",
+      "formic acid",
+      "ethane"
+    ],
+    "correct_answer": null,
+    "explanation": "Answer key missing; verify against source PDF.",
+    "tags": [
+      "key:missing",
+      "merged_duplicate"
+    ]
+  },
+  {
+    "id": "chem_0129",
+    "question": "ethyl acetate can be used to produce flavor of?",
+    "options": [
+      "straw berry",
+      "pine apple",
+      "raspberry",
+      "banana"
+    ],
+    "correct_answer": null,
+    "explanation": "Answer key missing; verify against source PDF.",
+    "tags": [
+      "key:missing",
+      "merged_duplicate"
+    ]
+  },
+  {
+    "id": "chem_0130",
+    "question": "Cyclo hexane formula",
+    "options": [],
+    "correct_answer": null,
+    "explanation": "Answer key missing; verify against source PDF.",
+    "tags": []
+  },
+  {
+    "id": "chem_0131",
+    "question": "Crude oil can be separated by fractional distillation because it",
+    "options": [],
+    "correct_answer": null,
+    "explanation": "Answer key missing; verify against source PDF.",
+    "tags": []
+  },
+  {
+    "id": "chem_0132",
+    "question": "A sample of air bubbled in pure water gh changes from 7 to 6 due to",
+    "options": [],
+    "correct_answer": null,
+    "explanation": "Answer key missing; verify against source PDF.",
+    "tags": []
+  },
+  {
+    "id": "chem_0133",
+    "question": "Least common gas in air",
+    "options": [],
+    "correct_answer": null,
+    "explanation": "Answer key missing; verify against source PDF.",
+    "tags": []
+  },
+  {
+    "id": "chem_0134",
+    "question": "Ionization energy from top to bottom",
+    "options": [],
+    "correct_answer": null,
+    "explanation": "Answer key missing; verify against source PDF.",
+    "tags": []
+  }
+]
