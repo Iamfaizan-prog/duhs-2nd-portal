@@ -1,0 +1,328 @@
+[
+  {
+    "id": "chem_0056",
+    "orig_id": "q125",
+    "subject": "Chemistry",
+    "topic": "General / Unclassified",
+    "question": "Chain isomers of C5H12: (Not answered in text)",
+    "options": [],
+    "correct_answer": null,
+    "explanation": "No options stored; C5H12 has 3 chain isomers: n-pentane, isopentane (2-methylbutane), and neopentane (2,2-dimethylpropane).",
+    "source_pdf": "JSMU BSN DPT PHARM D PAST PAPER.txt",
+    "tags": [
+      "merged_duplicate"
+    ]
+  },
+  {
+    "id": "chem_0068",
+    "orig_id": "q137",
+    "subject": "Chemistry",
+    "topic": "General / Unclassified",
+    "question": "Figure mentioned is: (Not specified)",
+    "options": [],
+    "correct_answer": null,
+    "explanation": "Incomplete prompt with no figure or options in source data; verify against source PDF.",
+    "source_pdf": "JSMU BSN DPT PHARM D PAST PAPER.txt",
+    "tags": [
+      "merged_duplicate",
+      "needs_image"
+    ]
+  },
+  {
+    "id": "chem_0074",
+    "orig_id": "q143",
+    "subject": "Chemistry",
+    "topic": "General / Unclassified",
+    "question": "Transparent plastic for combs/brushes: (Not answered)",
+    "options": [],
+    "correct_answer": null,
+    "explanation": "Incomplete prompt with no options in source data; verify against source PDF.",
+    "source_pdf": "JSMU BSN DPT PHARM D PAST PAPER.txt",
+    "tags": [
+      "merged_duplicate"
+    ]
+  },
+  {
+    "id": "chem_0084",
+    "orig_id": "q154",
+    "subject": "Chemistry",
+    "topic": "General / Unclassified",
+    "question": "which of the following has the highest boiling point?",
+    "options": [],
+    "correct_answer": null,
+    "explanation": "Missing options in source data; generally highest boiling point depends on strongest intermolecular forces/molar mass.",
+    "source_pdf": "JSMU DPT 2025 PAST PAPER ZAIN (1).txt",
+    "tags": [
+      "merged_duplicate"
+    ]
+  },
+  {
+    "id": "chem_0085",
+    "orig_id": "q155",
+    "subject": "Chemistry",
+    "topic": "General / Unclassified",
+    "question": "which is more acidic.",
+    "options": [],
+    "correct_answer": null,
+    "explanation": "Missing options in source data; acidity depends on Ka / proton-donating ability.",
+    "source_pdf": "JSMU DPT 2025 PAST PAPER ZAIN (1).txt",
+    "tags": [
+      "merged_duplicate"
+    ]
+  },
+  {
+    "id": "chem_0086",
+    "orig_id": "q157",
+    "subject": "Chemistry",
+    "topic": "General / Unclassified",
+    "question": "which of the following elements are most abundant in the human body?",
+    "options": [],
+    "correct_answer": null,
+    "explanation": "Missing options in source data; O, C, H, and N are the most abundant elements in the human body.",
+    "source_pdf": "JSMU DPT 2025 PAST PAPER ZAIN (1).txt",
+    "tags": []
+  },
+  {
+    "id": "chem_0087",
+    "orig_id": "q158",
+    "subject": "Chemistry",
+    "topic": "General / Unclassified",
+    "question": "filtration of water and ink phenomena is called?",
+    "options": [],
+    "correct_answer": null,
+    "explanation": "Missing options in source data; ink/dye separation is typically chromatography or adsorption rather than simple filtration.",
+    "source_pdf": "JSMU DPT 2025 PAST PAPER ZAIN (1).txt",
+    "tags": [
+      "merged_duplicate"
+    ]
+  },
+  {
+    "id": "chem_0089",
+    "orig_id": "q161",
+    "subject": "Chemistry",
+    "topic": "General / Unclassified",
+    "question": "if neutron is add in hydrogen than it is called as?",
+    "options": [],
+    "correct_answer": null,
+    "explanation": "Missing options in source data; adding a neutron to protium (1H) yields deuterium (2H).",
+    "source_pdf": "JSMU DPT 2025 PAST PAPER ZAIN (1).txt",
+    "tags": [
+      "merged_duplicate"
+    ]
+  },
+  {
+    "id": "chem_0090",
+    "orig_id": "q162",
+    "subject": "Chemistry",
+    "topic": "General / Unclassified",
+    "question": "what is the moleof CO2 in 8.0 grams of oxygen?",
+    "options": [],
+    "correct_answer": null,
+    "explanation": "Missing options in source data; 8.0 g O is 0.5 mol O atoms (0.25 mol O2), corresponding to 0.25 mol CO2 if all O forms CO2.",
+    "source_pdf": "JSMU DPT 2025 PAST PAPER ZAIN (1).txt",
+    "tags": [
+      "merged_duplicate"
+    ]
+  },
+  {
+    "id": "chem_0091",
+    "orig_id": "q167",
+    "subject": "Chemistry",
+    "topic": "General / Unclassified",
+    "question": "water is best solvent due to?",
+    "options": [],
+    "correct_answer": null,
+    "explanation": "Missing options in source data; water is a universal/effective polar solvent due to polarity and hydrogen bonding.",
+    "source_pdf": "JSMU DPT 2025 PAST PAPER ZAIN (1).txt",
+    "tags": [
+      "merged_duplicate"
+    ]
+  },
+  {
+    "id": "chem_0130",
+    "orig_id": "q235",
+    "subject": "Chemistry",
+    "topic": "General / Unclassified",
+    "question": "Cyclo hexane formula",
+    "options": [],
+    "correct_answer": null,
+    "explanation": "Cyclohexane has molecular formula C6H12 (no options stored in record).",
+    "source_pdf": "JSMU DPT Pharm D Test 2024 - DCTS .txt",
+    "tags": []
+  },
+  {
+    "id": "chem_0131",
+    "orig_id": "q236",
+    "subject": "Chemistry",
+    "topic": "General / Unclassified",
+    "question": "Crude oil can be separated by fractional distillation because it",
+    "options": [],
+    "correct_answer": null,
+    "explanation": "Fractional distillation separates crude oil because its components have different boiling points.",
+    "source_pdf": "JSMU DPT Pharm D Test 2024 - DCTS .txt",
+    "tags": []
+  },
+  {
+    "id": "chem_0132",
+    "orig_id": "q237",
+    "subject": "Chemistry",
+    "topic": "General / Unclassified",
+    "question": "A sample of air bubbled in pure water gh changes from 7 to 6 due to",
+    "options": [],
+    "correct_answer": null,
+    "explanation": "Dissolved CO2 forms carbonic acid, lowering pH (note: source text says 'carbon monoxide', which is chemically inaccurate).",
+    "source_pdf": "JSMU DPT Pharm D Test 2024 - DCTS .txt",
+    "tags": []
+  },
+  {
+    "id": "chem_0133",
+    "orig_id": "q238",
+    "subject": "Chemistry",
+    "topic": "General / Unclassified",
+    "question": "Least common gas in air",
+    "options": [],
+    "correct_answer": null,
+    "explanation": "No options stored; trace/rare noble gases have the lowest fractions in dry air.",
+    "source_pdf": "JSMU DPT Pharm D Test 2024 - DCTS .txt",
+    "tags": []
+  },
+  {
+    "id": "chem_0134",
+    "orig_id": "q239",
+    "subject": "Chemistry",
+    "topic": "General / Unclassified",
+    "question": "Ionization energy from top to bottom",
+    "options": [],
+    "correct_answer": null,
+    "explanation": "Ionization energy generally decreases down a group as atomic radius increases.",
+    "source_pdf": "JSMU DPT Pharm D Test 2024 - DCTS .txt",
+    "tags": []
+  },
+  {
+    "id": "chem_0135",
+    "orig_id": "q240",
+    "subject": "Chemistry",
+    "topic": "General / Unclassified",
+    "question": "Solution tend to resist ph change",
+    "options": [],
+    "correct_answer": null,
+    "explanation": "A buffer solution resists changes in pH upon adding small amounts of acid or base.",
+    "source_pdf": "JSMU DPT Pharm D Test 2024 - DCTS .txt",
+    "tags": []
+  },
+  {
+    "id": "chem_0136",
+    "orig_id": "q241",
+    "subject": "Chemistry",
+    "topic": "General / Unclassified",
+    "question": "Corrosion of metal produce",
+    "options": [],
+    "correct_answer": null,
+    "explanation": "Metal corrosion commonly produces metal oxides/hydroxides/salts (e.g., rust on iron).",
+    "source_pdf": "JSMU DPT Pharm D Test 2024 - DCTS .txt",
+    "tags": []
+  },
+  {
+    "id": "chem_0137",
+    "orig_id": "q242",
+    "subject": "Chemistry",
+    "topic": "General / Unclassified",
+    "question": "18gm of glucose in 1000gm of solution of glucose the molar concentration of glucose",
+    "options": [],
+    "correct_answer": null,
+    "explanation": "18 g glucose (0.1 mol) in 1 kg/L differs from 0.01 M; verify units/source note.",
+    "source_pdf": "JSMU DPT Pharm D Test 2024 - DCTS .txt",
+    "tags": []
+  },
+  {
+    "id": "chem_0138",
+    "orig_id": "q243",
+    "subject": "Chemistry",
+    "topic": "General / Unclassified",
+    "question": "Isotope differ in",
+    "options": [],
+    "correct_answer": null,
+    "explanation": "Isotopes have the same proton count (atomic number) and differ in neutron count.",
+    "source_pdf": "JSMU DPT Pharm D Test 2024 - DCTS .txt",
+    "tags": []
+  },
+  {
+    "id": "chem_0139",
+    "orig_id": "q244",
+    "subject": "Chemistry",
+    "topic": "General / Unclassified",
+    "question": "Modern periodic law is based on",
+    "options": [],
+    "correct_answer": null,
+    "explanation": "The modern periodic law orders elements by atomic number (proton count).",
+    "source_pdf": "JSMU DPT Pharm D Test 2024 - DCTS .txt",
+    "tags": []
+  },
+  {
+    "id": "chem_0140",
+    "orig_id": "q245",
+    "subject": "Chemistry",
+    "topic": "General / Unclassified",
+    "question": "Water said to be permentilly hard when it contain",
+    "options": [],
+    "correct_answer": null,
+    "explanation": "Permanent hardness is caused by soluble sulfates and chlorides of calcium and magnesium.",
+    "source_pdf": "JSMU DPT Pharm D Test 2024 - DCTS .txt",
+    "tags": []
+  },
+  {
+    "id": "chem_0141",
+    "orig_id": "q246",
+    "subject": "Chemistry",
+    "topic": "General / Unclassified",
+    "question": "Formula of laughing gas",
+    "options": [],
+    "correct_answer": null,
+    "explanation": "Laughing gas is nitrous oxide, N2O.",
+    "source_pdf": "JSMU DPT Pharm D Test 2024 - DCTS .txt",
+    "tags": []
+  },
+  {
+    "id": "chem_0172",
+    "orig_id": "q518",
+    "subject": "Chemistry",
+    "topic": "General / Unclassified",
+    "question": "radioactive hydrogen is?",
+    "options": [],
+    "correct_answer": null,
+    "explanation": "Blank options in source data; tritium (3H) is the radioactive isotope of hydrogen.",
+    "source_pdf": "JSMU DPT 2025 PAST PAPER ZAIN (1).txt",
+    "tags": [
+      "duplicate_option",
+      "merged_duplicate"
+    ]
+  },
+  {
+    "id": "chem_0173",
+    "orig_id": "q519",
+    "subject": "Chemistry",
+    "topic": "General / Unclassified",
+    "question": "hemoglobin is a?",
+    "options": [],
+    "correct_answer": null,
+    "explanation": "Blank options in source data; hemoglobin is an iron-containing conjugated protein (chromoprotein).",
+    "source_pdf": "JSMU DPT 2025 PAST PAPER ZAIN (1).txt",
+    "tags": [
+      "duplicate_option"
+    ]
+  },
+  {
+    "id": "chem_0181",
+    "orig_id": "q527",
+    "subject": "Chemistry",
+    "topic": "General / Unclassified",
+    "question": "A sample of air bubbled in pure water gh changes from 7 to 6 due to (carbon monoxide)",
+    "options": [],
+    "correct_answer": null,
+    "explanation": "Blank options in source data; CO2 lowers pH by forming carbonic acid (source parenthetical 'carbon monoxide' is inaccurate).",
+    "source_pdf": "JSMU DPT Pharm D Test 2024 - DCTS .txt",
+    "tags": [
+      "duplicate_option"
+    ]
+  }
+]

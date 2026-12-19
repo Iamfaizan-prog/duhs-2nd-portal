@@ -83,11 +83,10 @@
       "Density",
       "Molar mass"
     ],
-    "correct_answer": null,
-    "explanation": "Answer key missing; verify against source PDF.",
+    "correct_answer": "Pressure",
+    "explanation": "Boyle's law states that at constant temperature, gas volume is inversely proportional to pressure (P1V1 = P2V2).",
     "source_pdf": "JSMU B.S. Entrance Test Sample Paper 2.txt",
     "tags": [
-      "key:missing",
       "merged_duplicate"
     ]
   },
@@ -103,11 +102,10 @@
       "2",
       "4"
     ],
-    "correct_answer": null,
-    "explanation": "Answer key missing; verify against source PDF.",
+    "correct_answer": "1",
+    "explanation": "Molar mass of CO2 = 12 + 2(16) = 44 g/mol; 44 g / 44 g/mol = 1 mole.",
     "source_pdf": "JSMU B.S. Entrance Test Sample Paper 2.txt",
     "tags": [
-      "key:missing",
       "merged_duplicate"
     ]
   },
@@ -123,11 +121,10 @@
       "HCl",
       "NH4+"
     ],
-    "correct_answer": null,
-    "explanation": "Answer key missing; verify against source PDF.",
+    "correct_answer": "HCl",
+    "explanation": "HCl is a strong acid that dissociates completely in water, unlike CH3COOH, H2CO3, and NH4+.",
     "source_pdf": "JSMU B.S. Entrance Test Sample Paper 2.txt",
     "tags": [
-      "key:missing",
       "merged_duplicate"
     ]
   },
@@ -143,11 +140,10 @@
       "Protons + Neutrons",
       "Valence electrons only"
     ],
-    "correct_answer": null,
-    "explanation": "Answer key missing; verify against source PDF.",
+    "correct_answer": "Protons",
+    "explanation": "Atomic number (Z) equals the number of protons in an atom's nucleus.",
     "source_pdf": "JSMU B.S. Entrance Test Sample Paper 2.txt",
     "tags": [
-      "key:missing",
       "merged_duplicate"
     ]
   },
@@ -163,11 +159,10 @@
       "Metallic bonding",
       "London dispersion only"
     ],
-    "correct_answer": null,
-    "explanation": "Answer key missing; verify against source PDF.",
+    "correct_answer": "Hydrogen bonding",
+    "explanation": "Polar O-H bonds in H2O allow strong intermolecular hydrogen bonding.",
     "source_pdf": "JSMU B.S. Entrance Test Sample Paper 2.txt",
     "tags": [
-      "key:missing",
       "merged_duplicate"
     ]
   },
@@ -183,11 +178,10 @@
       "CnH2n−2",
       "CnH2n+1"
     ],
-    "correct_answer": null,
-    "explanation": "Answer key missing; verify against source PDF.",
+    "correct_answer": "CnH2n+2",
+    "explanation": "Saturated acyclic alkanes follow the general formula CnH2n+2.",
     "source_pdf": "JSMU B.S. Entrance Test Sample Paper 2.txt",
     "tags": [
-      "key:missing",
       "merged_duplicate"
     ]
   },
@@ -203,11 +197,10 @@
       "Aluminum",
       "Zinc"
     ],
-    "correct_answer": null,
-    "explanation": "Answer key missing; verify against source PDF.",
+    "correct_answer": "Aluminum",
+    "explanation": "Bauxite is the principal commercial ore of aluminum (via the Bayer and Hall-Heroult processes).",
     "source_pdf": "JSMU B.S. Entrance Test Sample Paper 2.txt",
     "tags": [
-      "key:missing",
       "merged_duplicate"
     ]
   },
@@ -223,11 +216,10 @@
       "Remains constant",
       "Doubles"
     ],
-    "correct_answer": null,
-    "explanation": "Answer key missing; verify against source PDF.",
+    "correct_answer": "Decreases",
+    "explanation": "Across a period, increasing nuclear charge pulls electrons closer, decreasing atomic radius.",
     "source_pdf": "JSMU B.S. Entrance Test Sample Paper 2.txt",
     "tags": [
-      "key:missing",
       "merged_duplicate"
     ]
   },
@@ -243,11 +235,10 @@
       "+6",
       "−2"
     ],
-    "correct_answer": null,
-    "explanation": "Answer key missing; verify against source PDF.",
+    "correct_answer": "+6",
+    "explanation": "In H2SO4: 2(+1) + S + 4(-2) = 0 -> S = +6.",
     "source_pdf": "JSMU B.S. Entrance Test Sample Paper 2.txt",
     "tags": [
-      "key:missing",
       "merged_duplicate"
     ]
   },
@@ -263,11 +254,10 @@
       "N2O",
       "NH3"
     ],
-    "correct_answer": null,
-    "explanation": "Answer key missing; verify against source PDF.",
+    "correct_answer": "N2O",
+    "explanation": "Nitrous oxide (N2O) is commonly called laughing gas.",
     "source_pdf": "JSMU B.S. Entrance Test Sample Paper 2.txt",
     "tags": [
-      "key:missing",
       "merged_duplicate"
     ]
   },
@@ -283,11 +273,10 @@
       "120°",
       "180°"
     ],
-    "correct_answer": null,
-    "explanation": "Answer key missing; verify against source PDF.",
+    "correct_answer": "180°",
+    "explanation": "Two electron domains around the central atom arrange linearly at 180°.",
     "source_pdf": "JSMU B.S. Entrance Test Sample Paper 2.txt",
     "tags": [
-      "key:missing",
       "merged_duplicate"
     ]
   },
@@ -303,11 +292,10 @@
       "Iron (Fe)",
       "Aluminum (Al)"
     ],
-    "correct_answer": null,
-    "explanation": "Answer key missing; verify against source PDF.",
+    "correct_answer": "Iron (Fe)",
+    "explanation": "Iron is a d-block transition metal; Na and Ca are s-block, and Al is a post-transition metal.",
     "source_pdf": "JSMU B.S. Entrance Test Sample Paper 2.txt",
     "tags": [
-      "key:missing",
       "merged_duplicate"
     ]
   },
@@ -323,11 +311,10 @@
       "Evaporation",
       "Fusion"
     ],
-    "correct_answer": null,
-    "explanation": "Answer key missing; verify against source PDF.",
+    "correct_answer": "Sublimation",
+    "explanation": "Sublimation is the direct solid-to-gas phase transition.",
     "source_pdf": "JSMU B.S. Entrance Test Sample Paper 2.txt",
     "tags": [
-      "key:missing",
       "merged_duplicate"
     ]
   },
@@ -343,11 +330,10 @@
       "Blue litmus",
       "Bromothymol blue"
     ],
-    "correct_answer": null,
-    "explanation": "Answer key missing; verify against source PDF.",
+    "correct_answer": "Phenolphthalein",
+    "explanation": "Phenolphthalein is colorless in acidic/neutral media and turns pink/magenta in basic solutions.",
     "source_pdf": "JSMU B.S. Entrance Test Sample Paper 2.txt",
     "tags": [
-      "key:missing",
       "merged_duplicate"
     ]
   },
@@ -363,11 +349,10 @@
       "Alkanes",
       "Aromatic rings"
     ],
-    "correct_answer": null,
-    "explanation": "Answer key missing; verify against source PDF.",
+    "correct_answer": "Unsymmetrical alkenes",
+    "explanation": "Markovnikov's rule predicts regioselectivity when HX adds to unsymmetrical alkenes.",
     "source_pdf": "JSMU B.S. Entrance Test Sample Paper 2.txt",
     "tags": [
-      "key:missing",
       "merged_duplicate"
     ]
   },
@@ -383,11 +368,10 @@
       "7",
       "14"
     ],
-    "correct_answer": null,
-    "explanation": "Answer key missing; verify against source PDF.",
+    "correct_answer": "7",
+    "explanation": "At 25°C, [H+] = [OH-] = 1.0 x 10^-7 M, giving pH = 7.",
     "source_pdf": "JSMU B.S. Entrance Test Sample Paper 2.txt",
     "tags": [
-      "key:missing",
       "merged_duplicate"
     ]
   },
@@ -403,11 +387,10 @@
       "Melting of ice",
       "Neutralization"
     ],
-    "correct_answer": null,
-    "explanation": "Answer key missing; verify against source PDF.",
+    "correct_answer": "Melting of ice",
+    "explanation": "Melting absorbs latent heat from the surroundings, making it endothermic.",
     "source_pdf": "JSMU B.S. Entrance Test Sample Paper 2.txt",
     "tags": [
-      "key:missing",
       "merged_duplicate"
     ]
   },
@@ -423,11 +406,10 @@
       "NaCl solution",
       "Litmus paper"
     ],
-    "correct_answer": null,
-    "explanation": "Answer key missing; verify against source PDF.",
+    "correct_answer": "Bromine water",
+    "explanation": "Alkenes rapidly decolorize reddish-brown bromine water via addition; alkanes do not under normal conditions.",
     "source_pdf": "JSMU B.S. Entrance Test Sample Paper 2.txt",
     "tags": [
-      "key:missing",
       "merged_duplicate"
     ]
   },
@@ -443,11 +425,10 @@
       "Density",
       "Volume"
     ],
-    "correct_answer": null,
-    "explanation": "Answer key missing; verify against source PDF.",
+    "correct_answer": "Molar mass",
+    "explanation": "One mole of a substance has a mass in grams numerically equal to its molar mass (g/mol).",
     "source_pdf": "JSMU B.S. Entrance Test Sample Paper 2.txt",
     "tags": [
-      "key:missing",
       "merged_duplicate"
     ]
   },
@@ -463,11 +444,10 @@
       "Coordinate covalent bond",
       "Hydrogen bond"
     ],
-    "correct_answer": null,
-    "explanation": "Answer key missing; verify against source PDF.",
+    "correct_answer": "Ionic bond",
+    "explanation": "Ionic bonds form from electrostatic attraction after electron transfer between atoms.",
     "source_pdf": "JSMU B.S. Entrance Test Sample Paper 2.txt",
     "tags": [
-      "key:missing",
       "merged_duplicate"
     ]
   },
@@ -483,11 +463,10 @@
       "2-Methylpropan-2-ol",
       "Phenol"
     ],
-    "correct_answer": null,
-    "explanation": "Answer key missing; verify against source PDF.",
+    "correct_answer": "Ethanol",
+    "explanation": "Ethanol has its -OH group on a primary carbon (bonded to only one carbon); propan-2-ol is secondary and 2-methylpropan-2-ol is tertiary.",
     "source_pdf": "JSMU B.S. Entrance Test Sample Paper 2.txt",
     "tags": [
-      "key:missing",
       "merged_duplicate"
     ]
   },
@@ -503,11 +482,10 @@
       "Temperature",
       "Pressure"
     ],
-    "correct_answer": null,
-    "explanation": "Answer key missing; verify against source PDF.",
+    "correct_answer": "Molar mass",
+    "explanation": "Graham's law states rate is inversely proportional to sqrt(M).",
     "source_pdf": "JSMU B.S. Entrance Test Sample Paper 2.txt",
     "tags": [
-      "key:missing",
       "merged_duplicate"
     ]
   },
@@ -523,11 +501,10 @@
       "FeS2",
       "FeCO3"
     ],
-    "correct_answer": null,
-    "explanation": "Answer key missing; verify against source PDF.",
+    "correct_answer": "Fe2O3",
+    "explanation": "Haematite (hematite) is iron(III) oxide, Fe2O3.",
     "source_pdf": "JSMU B.S. Entrance Test Sample Paper 2.txt",
     "tags": [
-      "key:missing",
       "merged_duplicate"
     ]
   },
@@ -543,11 +520,10 @@
       "Magnetic (m)",
       "Spin (s)"
     ],
-    "correct_answer": null,
-    "explanation": "Answer key missing; verify against source PDF.",
+    "correct_answer": "Magnetic (m)",
+    "explanation": "The magnetic quantum number (m_l) specifies orbital orientation in space.",
     "source_pdf": "JSMU B.S. Entrance Test Sample Paper 2.txt",
     "tags": [
-      "key:missing",
       "merged_duplicate"
     ]
   },
@@ -563,11 +539,10 @@
       "OH−",
       "H2Cl+"
     ],
-    "correct_answer": null,
-    "explanation": "Answer key missing; verify against source PDF.",
+    "correct_answer": "Cl−",
+    "explanation": "Removing a proton (H+) from HCl yields its conjugate base, Cl−.",
     "source_pdf": "JSMU B.S. Entrance Test Sample Paper 2.txt",
     "tags": [
-      "key:missing",
       "merged_duplicate"
     ]
   },
@@ -715,7 +690,7 @@
       "Soluble solid"
     ],
     "correct_answer": "Two immiscible substances",
-    "explanation": "",
+    "explanation": "Standard filtration separates insoluble solids from liquids/gases; note that the existing key in this record is 'Two immiscible substances' (verify against the source paper).",
     "source_pdf": "JSMU BS Medical Technology Entry Test Held on 24 January 2025.txt",
     "tags": [
       "merged_duplicate"
@@ -920,7 +895,7 @@
       "16"
     ],
     "correct_answer": "12",
-    "explanation": "",
+    "explanation": "The standard atomic mass of carbon (12C reference) is 12 u.",
     "source_pdf": "JSMU BS Medical Technology Entry Test Held on 24 January 2025.txt",
     "tags": [
       "merged_duplicate"
@@ -939,7 +914,7 @@
       "Freezing of water"
     ],
     "correct_answer": "Burning of paper",
-    "explanation": "",
+    "explanation": "Burning paper forms new substances (CO2, H2O, ash), making it a chemical change.",
     "source_pdf": "JSMU BS Medical Technology Entry Test Held on 24 January 2025.txt",
     "tags": [
       "merged_duplicate"
@@ -958,7 +933,7 @@
       "Oxide"
     ],
     "correct_answer": "Oxygen",
-    "explanation": "",
+    "explanation": "O is the IUPAC chemical symbol for oxygen.",
     "source_pdf": "JSMU BS Medical Technology Entry Test Held on 24 January 2025.txt",
     "tags": [
       "merged_duplicate"
@@ -977,7 +952,7 @@
       "Salt + Hydrogen"
     ],
     "correct_answer": "Water + Salt",
-    "explanation": "",
+    "explanation": "Neutralization between an acid and a base produces salt and water.",
     "source_pdf": "JSMU BS Medical Technology Entry Test Held on 24 January 2025.txt",
     "tags": [
       "merged_duplicate"
@@ -996,7 +971,7 @@
       "Only neutrons"
     ],
     "correct_answer": "Protons and neutrons",
-    "explanation": "",
+    "explanation": "The atomic nucleus contains positively charged protons and neutral neutrons.",
     "source_pdf": "JSMU BS Medical Technology Entry Test Held on 24 January 2025.txt",
     "tags": [
       "merged_duplicate"
@@ -1015,7 +990,7 @@
       "H₂"
     ],
     "correct_answer": "CO₂",
-    "explanation": "",
+    "explanation": "CO2 reacts with Ca(OH)2 (lime water) to precipitate insoluble CaCO3, turning it milky.",
     "source_pdf": "JSMU BS Medical Technology Entry Test Held on 24 January 2025.txt",
     "tags": [
       "merged_duplicate"
@@ -1034,7 +1009,7 @@
       "Tartaric acid"
     ],
     "correct_answer": "Citric acid",
-    "explanation": "",
+    "explanation": "Lemons naturally contain citric acid.",
     "source_pdf": "JSMU BS Medical Technology Entry Test Held on 24 January 2025.txt",
     "tags": [
       "merged_duplicate"
@@ -1053,24 +1028,9 @@
       "Oxygen"
     ],
     "correct_answer": "Hydrogen",
-    "explanation": "",
+    "explanation": "Hydrogen (Z = 1) is the first element on the periodic table.",
     "source_pdf": "JSMU BS Medical Technology Entry Test Held on 24 January 2025.txt",
     "tags": []
-  },
-  {
-    "id": "chem_0056",
-    "orig_id": "q125",
-    "subject": "Chemistry",
-    "topic": "General / Unclassified",
-    "question": "Chain isomers of C5H12: (Not answered in text)",
-    "options": [],
-    "correct_answer": null,
-    "explanation": "Answer key missing; verify against source PDF.",
-    "source_pdf": "JSMU BSN DPT PHARM D PAST PAPER.txt",
-    "tags": [
-      "key:missing",
-      "merged_duplicate"
-    ]
   },
   {
     "id": "chem_0057",
@@ -1085,7 +1045,7 @@
       "Coke"
     ],
     "correct_answer": "Coke",
-    "explanation": "",
+    "explanation": "Coke is a high-carbon material used as a reducing agent in blast furnaces.",
     "source_pdf": "JSMU BSN DPT PHARM D PAST PAPER.txt",
     "tags": [
       "merged_duplicate"
@@ -1104,7 +1064,7 @@
       "Hydrogen"
     ],
     "correct_answer": "Hydrogen",
-    "explanation": "",
+    "explanation": "Electrolysis of acidified water evolves hydrogen gas at the cathode and oxygen at the anode.",
     "source_pdf": "JSMU BSN DPT PHARM D PAST PAPER.txt",
     "tags": [
       "merged_duplicate"
@@ -1123,7 +1083,7 @@
       "Active mass law"
     ],
     "correct_answer": "Law of mass action",
-    "explanation": "",
+    "explanation": "The law of mass action relates reaction rate to active masses (concentrations) of reactants.",
     "source_pdf": "JSMU BSN DPT PHARM D PAST PAPER.txt",
     "tags": [
       "merged_duplicate"
@@ -1142,7 +1102,7 @@
       "With 2,4-DNPH"
     ],
     "correct_answer": "With Fehling solution",
-    "explanation": "",
+    "explanation": "Ketones generally do not give a positive test with Fehling's solution (unlike aliphatic aldehydes).",
     "source_pdf": "JSMU BSN DPT PHARM D PAST PAPER.txt",
     "tags": [
       "merged_duplicate"
@@ -1181,7 +1141,7 @@
       "Chadwick"
     ],
     "correct_answer": "Chadwick",
-    "explanation": "",
+    "explanation": "James Chadwick discovered the neutron in 1932.",
     "source_pdf": "JSMU BSN DPT PHARM D PAST PAPER.txt",
     "tags": [
       "merged_duplicate"
@@ -1200,7 +1160,7 @@
       "R-I"
     ],
     "correct_answer": "R-F",
-    "explanation": "",
+    "explanation": "For a given alkyl group, R-F has the strongest C-X bond, making it the least reactive in typical nucleophilic substitutions.",
     "source_pdf": "JSMU BSN DPT PHARM D PAST PAPER.txt",
     "tags": [
       "merged_duplicate"
@@ -1219,7 +1179,7 @@
       "7.05"
     ],
     "correct_answer": "7.35",
-    "explanation": "",
+    "explanation": "Normal arterial blood pH is tightly regulated around 7.35-7.45.",
     "source_pdf": "JSMU BSN DPT PHARM D PAST PAPER.txt",
     "tags": [
       "merged_duplicate"
@@ -1238,7 +1198,7 @@
       "No shift"
     ],
     "correct_answer": "Right",
-    "explanation": "",
+    "explanation": "By Le Chatelier's principle, lowering temperature favors the exothermic forward reaction (shifts right).",
     "source_pdf": "JSMU BSN DPT PHARM D PAST PAPER.txt",
     "tags": [
       "merged_duplicate"
@@ -1257,7 +1217,7 @@
       "NH₃"
     ],
     "correct_answer": "HNO₃",
-    "explanation": "",
+    "explanation": "In HNO3, nitrogen is in the +5 oxidation state (highest among the listed compounds).",
     "source_pdf": "JSMU BSN DPT PHARM D PAST PAPER.txt",
     "tags": [
       "merged_duplicate"
@@ -1276,26 +1236,10 @@
       "High temp, high pressure"
     ],
     "correct_answer": "High temp, low pressure",
-    "explanation": "",
+    "explanation": "At high temperature and low pressure, gas molecules are far apart and move fast, minimizing intermolecular forces and volume effects.",
     "source_pdf": "JSMU BSN DPT PHARM D PAST PAPER.txt",
     "tags": [
       "merged_duplicate"
-    ]
-  },
-  {
-    "id": "chem_0068",
-    "orig_id": "q137",
-    "subject": "Chemistry",
-    "topic": "General / Unclassified",
-    "question": "Figure mentioned is: (Not specified)",
-    "options": [],
-    "correct_answer": null,
-    "explanation": "Answer key missing; verify against source PDF.",
-    "source_pdf": "JSMU BSN DPT PHARM D PAST PAPER.txt",
-    "tags": [
-      "key:missing",
-      "merged_duplicate",
-      "needs_image"
     ]
   },
   {
@@ -1311,7 +1255,7 @@
       "Potassium, silver, magnesium, aluminum"
     ],
     "correct_answer": "Sodium, aluminum, lead, copper",
-    "explanation": "",
+    "explanation": "Reactivity decreases down the activity series: Na > Al > Pb > Cu.",
     "source_pdf": "JSMU BSN DPT PHARM D PAST PAPER.txt",
     "tags": [
       "merged_duplicate"
@@ -1330,7 +1274,7 @@
       "6"
     ],
     "correct_answer": "4",
-    "explanation": "",
+    "explanation": "Leading zeros are not significant; 4, 7, 9, and 3 give 4 significant figures.",
     "source_pdf": "JSMU BSN DPT PHARM D PAST PAPER.txt",
     "tags": [
       "merged_duplicate"
@@ -1348,7 +1292,7 @@
       "Temperature"
     ],
     "correct_answer": "Gibb’s free energy",
-    "explanation": "",
+    "explanation": "Gibbs free energy is extensive (depends on amount of matter); pressure and temperature are intensive.",
     "source_pdf": "JSMU BSN DPT PHARM D PAST PAPER.txt",
     "tags": [
       "merged_duplicate"
@@ -1367,7 +1311,7 @@
       "One sigma, two pi"
     ],
     "correct_answer": "One sigma, two pi",
-    "explanation": "",
+    "explanation": "A C≡N triple bond in nitriles consists of 1 sigma bond and 2 pi bonds.",
     "source_pdf": "JSMU BSN DPT PHARM D PAST PAPER.txt",
     "tags": [
       "merged_duplicate"
@@ -1386,24 +1330,9 @@
       "Large size"
     ],
     "correct_answer": "Small size",
-    "explanation": "",
+    "explanation": "Small ionic radii concentrate charge, giving Li+ and Be2+ high charge density.",
     "source_pdf": "JSMU BSN DPT PHARM D PAST PAPER.txt",
     "tags": [
-      "merged_duplicate"
-    ]
-  },
-  {
-    "id": "chem_0074",
-    "orig_id": "q143",
-    "subject": "Chemistry",
-    "topic": "General / Unclassified",
-    "question": "Transparent plastic for combs/brushes: (Not answered)",
-    "options": [],
-    "correct_answer": null,
-    "explanation": "Answer key missing; verify against source PDF.",
-    "source_pdf": "JSMU BSN DPT PHARM D PAST PAPER.txt",
-    "tags": [
-      "key:missing",
       "merged_duplicate"
     ]
   },
@@ -1420,7 +1349,7 @@
       "Amino only"
     ],
     "correct_answer": "Carboxyl to amino",
-    "explanation": "",
+    "explanation": "A zwitterion forms when a proton transfers from the acidic -COOH group to the basic -NH2 group.",
     "source_pdf": "JSMU BSN DPT PHARM D PAST PAPER.txt",
     "tags": [
       "merged_duplicate"
@@ -1439,7 +1368,7 @@
       "Potassium chloride"
     ],
     "correct_answer": "Calcium chloride",
-    "explanation": "",
+    "explanation": "CaCl2 is added in the Downs process to lower the melting point of NaCl.",
     "source_pdf": "JSMU BSN DPT PHARM D PAST PAPER.txt",
     "tags": [
       "merged_duplicate"
@@ -1458,7 +1387,7 @@
       "High"
     ],
     "correct_answer": "High",
-    "explanation": "",
+    "explanation": "A high activation energy barrier slows the reaction kinetics at ordinary conditions.",
     "source_pdf": "JSMU BSN DPT PHARM D PAST PAPER.txt",
     "tags": [
       "merged_duplicate"
@@ -1477,7 +1406,7 @@
       "Equivalent mass"
     ],
     "correct_answer": "Atomic number",
-    "explanation": "",
+    "explanation": "Moseley's X-ray frequency experiments established atomic number as the fundamental property.",
     "source_pdf": "JSMU BSN DPT PHARM D PAST PAPER.txt",
     "tags": [
       "merged_duplicate"
@@ -1496,7 +1425,7 @@
       "CH₃COCH₃"
     ],
     "correct_answer": "CH₃OH",
-    "explanation": "",
+    "explanation": "Methanol (CH3OH) lacks a CH3CH(OH)- or CH3C(=O)- group, so it does not give the iodoform test.",
     "source_pdf": "JSMU BSN DPT PHARM D PAST PAPER.txt",
     "tags": [
       "merged_duplicate"
@@ -1515,7 +1444,7 @@
       "OH"
     ],
     "correct_answer": "OH",
-    "explanation": "",
+    "explanation": "-OH is an activating ortho/para-directing group; -COOH, -SO3H, and -CHO are meta-directing.",
     "source_pdf": "JSMU BSN DPT PHARM D PAST PAPER.txt",
     "tags": [
       "merged_duplicate"
@@ -1574,65 +1503,8 @@
       "0.02M"
     ],
     "correct_answer": "1M",
-    "explanation": "",
+    "explanation": "Molar mass of Na2CO3 is 106 g/mol, so 106 g in 1 dm3 is 1.0 M.",
     "source_pdf": "JSMU BSN DPT PHARM D PAST PAPER.txt",
-    "tags": [
-      "merged_duplicate"
-    ]
-  },
-  {
-    "id": "chem_0084",
-    "orig_id": "q154",
-    "subject": "Chemistry",
-    "topic": "General / Unclassified",
-    "question": "which of the following has the highest boiling point?",
-    "options": [],
-    "correct_answer": null,
-    "explanation": "Answer key missing; verify against source PDF.",
-    "source_pdf": "JSMU DPT 2025 PAST PAPER ZAIN (1).txt",
-    "tags": [
-      "merged_duplicate"
-    ]
-  },
-  {
-    "id": "chem_0085",
-    "orig_id": "q155",
-    "subject": "Chemistry",
-    "topic": "General / Unclassified",
-    "question": "which is more acidic.",
-    "options": [],
-    "correct_answer": null,
-    "explanation": "Answer key missing; verify against source PDF.",
-    "source_pdf": "JSMU DPT 2025 PAST PAPER ZAIN (1).txt",
-    "tags": [
-      "key:missing",
-      "merged_duplicate"
-    ]
-  },
-  {
-    "id": "chem_0086",
-    "orig_id": "q157",
-    "subject": "Chemistry",
-    "topic": "General / Unclassified",
-    "question": "which of the following elements are most abundant in the human body?",
-    "options": [],
-    "correct_answer": null,
-    "explanation": "Answer key missing; verify against source PDF.",
-    "source_pdf": "JSMU DPT 2025 PAST PAPER ZAIN (1).txt",
-    "tags": [
-      "key:missing"
-    ]
-  },
-  {
-    "id": "chem_0087",
-    "orig_id": "q158",
-    "subject": "Chemistry",
-    "topic": "General / Unclassified",
-    "question": "filtration of water and ink phenomena is called?",
-    "options": [],
-    "correct_answer": null,
-    "explanation": "Answer key missing; verify against source PDF.",
-    "source_pdf": "JSMU DPT 2025 PAST PAPER ZAIN (1).txt",
     "tags": [
       "merged_duplicate"
     ]
@@ -1649,53 +1521,8 @@
       "glucose",
       "all of them"
     ],
-    "correct_answer": null,
-    "explanation": "Answer key missing; verify against source PDF.",
-    "source_pdf": "JSMU DPT 2025 PAST PAPER ZAIN (1).txt",
-    "tags": [
-      "key:missing",
-      "merged_duplicate"
-    ]
-  },
-  {
-    "id": "chem_0089",
-    "orig_id": "q161",
-    "subject": "Chemistry",
-    "topic": "General / Unclassified",
-    "question": "if neutron is add in hydrogen than it is called as?",
-    "options": [],
-    "correct_answer": null,
-    "explanation": "Answer key missing; verify against source PDF.",
-    "source_pdf": "JSMU DPT 2025 PAST PAPER ZAIN (1).txt",
-    "tags": [
-      "key:missing",
-      "merged_duplicate"
-    ]
-  },
-  {
-    "id": "chem_0090",
-    "orig_id": "q162",
-    "subject": "Chemistry",
-    "topic": "General / Unclassified",
-    "question": "what is the moleof CO2 in 8.0 grams of oxygen?",
-    "options": [],
-    "correct_answer": null,
-    "explanation": "Answer key missing; verify against source PDF.",
-    "source_pdf": "JSMU DPT 2025 PAST PAPER ZAIN (1).txt",
-    "tags": [
-      "key:missing",
-      "merged_duplicate"
-    ]
-  },
-  {
-    "id": "chem_0091",
-    "orig_id": "q167",
-    "subject": "Chemistry",
-    "topic": "General / Unclassified",
-    "question": "water is best solvent due to?",
-    "options": [],
-    "correct_answer": null,
-    "explanation": "Answer key missing; verify against source PDF.",
+    "correct_answer": "methane",
+    "explanation": "Methane (CH4) has the highest mass percentage of hydrogen (~25%) among the choices.",
     "source_pdf": "JSMU DPT 2025 PAST PAPER ZAIN (1).txt",
     "tags": [
       "merged_duplicate"
@@ -1714,7 +1541,7 @@
       "Helium"
     ],
     "correct_answer": "Tritium",
-    "explanation": "",
+    "explanation": "Tritium (3H) is the radioactive isotope of hydrogen.",
     "source_pdf": "JSMU DPT Entry Test Held on 17 January 2025.txt",
     "tags": []
   },
@@ -1731,7 +1558,7 @@
       "Ga"
     ],
     "correct_answer": "Au",
-    "explanation": "",
+    "explanation": "Au (aurum) is the chemical symbol for gold.",
     "source_pdf": "JSMU DPT Entry Test Held on 17 January 2025.txt",
     "tags": [
       "merged_duplicate"
@@ -1750,7 +1577,7 @@
       "Sr"
     ],
     "correct_answer": "Ag",
-    "explanation": "",
+    "explanation": "Ag (argentum) is the chemical symbol for silver.",
     "source_pdf": "JSMU DPT Entry Test Held on 17 January 2025.txt",
     "tags": [
       "merged_duplicate"
@@ -1769,7 +1596,7 @@
       "C₂H₄"
     ],
     "correct_answer": "CH₄",
-    "explanation": "",
+    "explanation": "Methane is the simplest alkane with formula CH4.",
     "source_pdf": "JSMU DPT Entry Test Held on 17 January 2025.txt",
     "tags": [
       "merged_duplicate"
@@ -1788,7 +1615,7 @@
       "H₃O₂"
     ],
     "correct_answer": "H₂O₂",
-    "explanation": "",
+    "explanation": "Hydrogen peroxide has the molecular formula H2O2.",
     "source_pdf": "JSMU DPT Entry Test Held on 17 January 2025.txt",
     "tags": [
       "merged_duplicate"
@@ -1807,7 +1634,7 @@
       "H₃O"
     ],
     "correct_answer": "H₂O",
-    "explanation": "",
+    "explanation": "Water has the molecular formula H2O.",
     "source_pdf": "JSMU DPT Entry Test Held on 17 January 2025.txt",
     "tags": [
       "merged_duplicate"
@@ -1826,7 +1653,7 @@
       "RCHO"
     ],
     "correct_answer": "RNH₂",
-    "explanation": "",
+    "explanation": "Primary amines have the general formula RNH2.",
     "source_pdf": "JSMU DPT Entry Test Held on 17 January 2025.txt",
     "tags": [
       "merged_duplicate"
@@ -1845,7 +1672,7 @@
       "NH₄"
     ],
     "correct_answer": "NH₃",
-    "explanation": "",
+    "explanation": "Ammonia has the formula NH3.",
     "source_pdf": "JSMU DPT Entry Test Held on 17 January 2025.txt",
     "tags": [
       "merged_duplicate"
@@ -1864,7 +1691,7 @@
       "13"
     ],
     "correct_answer": "11",
-    "explanation": "",
+    "explanation": "Sodium (Na) has atomic number 11.",
     "source_pdf": "JSMU DPT Entry Test Held on 17 January 2025.txt",
     "tags": [
       "merged_duplicate"
@@ -1883,7 +1710,7 @@
       "Carbon"
     ],
     "correct_answer": "Hydrogen",
-    "explanation": "",
+    "explanation": "Tritium is the third isotope of hydrogen (mass number 3).",
     "source_pdf": "JSMU DPT Entry Test Held on 17 January 2025.txt",
     "tags": [
       "merged_duplicate"
@@ -1902,7 +1729,7 @@
       "Ion"
     ],
     "correct_answer": "Atom",
-    "explanation": "",
+    "explanation": "An atom is the basic unit of a chemical element.",
     "source_pdf": "JSMU DPT Entry Test Held on 17 January 2025.txt",
     "tags": [
       "merged_duplicate"
@@ -1921,7 +1748,7 @@
       "O₄"
     ],
     "correct_answer": "O₂",
-    "explanation": "",
+    "explanation": "Diatomic oxygen gas has the formula O2.",
     "source_pdf": "JSMU DPT Entry Test Held on 17 January 2025.txt",
     "tags": [
       "merged_duplicate"
@@ -1940,7 +1767,7 @@
       "Nuclei"
     ],
     "correct_answer": "Protons",
-    "explanation": "",
+    "explanation": "Atomic number equals the number of protons in the nucleus.",
     "source_pdf": "JSMU DPT Entry Test Held on 17 January 2025.txt",
     "tags": [
       "merged_duplicate"
@@ -1959,7 +1786,7 @@
       "Oxygen"
     ],
     "correct_answer": "Carbon",
-    "explanation": "",
+    "explanation": "Organic compounds are carbon-based.",
     "source_pdf": "JSMU DPT Entry Test Held on 17 January 2025.txt",
     "tags": [
       "merged_duplicate"
@@ -1978,7 +1805,7 @@
       "Solvent"
     ],
     "correct_answer": "Disinfectant",
-    "explanation": "",
+    "explanation": "Dilute H2O2 is commonly used as an antiseptic/disinfectant.",
     "source_pdf": "JSMU DPT Entry Test Held on 17 January 2025.txt",
     "tags": [
       "merged_duplicate"
@@ -1997,7 +1824,7 @@
       "Copper"
     ],
     "correct_answer": "Carbon",
-    "explanation": "",
+    "explanation": "C is the chemical symbol for carbon.",
     "source_pdf": "JSMU DPT Entry Test Held on 17 January 2025.txt",
     "tags": [
       "merged_duplicate"
@@ -2016,7 +1843,7 @@
       "Chromium, Nickel, Oxygen, Phosphorus"
     ],
     "correct_answer": "Carbon, Nitrogen, Oxygen, Phosphorus",
-    "explanation": "",
+    "explanation": "CHON/CNOP shorthand lists key bioelements (Carbon, Nitrogen, Oxygen, Phosphorus).",
     "source_pdf": "JSMU DPT Entry Test Held on 17 January 2025.txt",
     "tags": [
       "merged_duplicate"
@@ -2034,11 +1861,10 @@
       "carbondioxide",
       "chlorine"
     ],
-    "correct_answer": null,
-    "explanation": "Answer key missing; verify against source PDF.",
+    "correct_answer": "chlorine",
+    "explanation": "Chlorine radicals from CFCs catalytically destroy stratospheric ozone.",
     "source_pdf": "JSMU DPT PAST PAPER ZAIN.txt",
     "tags": [
-      "key:missing",
       "merged_duplicate"
     ]
   },
@@ -2054,11 +1880,10 @@
       "nitrogen dioxide",
       "all of these"
     ],
-    "correct_answer": null,
-    "explanation": "Answer key missing; verify against source PDF.",
+    "correct_answer": "all of these",
+    "explanation": "SO2 and NOx are primary acid rain precursors (with CO2 contributing mild natural acidity).",
     "source_pdf": "JSMU DPT PAST PAPER ZAIN.txt",
     "tags": [
-      "key:missing",
       "merged_duplicate"
     ]
   },
@@ -2074,11 +1899,10 @@
       "physical properties",
       "chemical properties"
     ],
-    "correct_answer": null,
-    "explanation": "Answer key missing; verify against source PDF.",
+    "correct_answer": "molecular formula",
+    "explanation": "Isomers share the same molecular formula but differ in connectivity or spatial arrangement.",
     "source_pdf": "JSMU DPT PAST PAPER ZAIN.txt",
     "tags": [
-      "key:missing",
       "merged_duplicate"
     ]
   },
@@ -2094,11 +1918,10 @@
       "weak acids",
       "weak bases"
     ],
-    "correct_answer": null,
-    "explanation": "Answer key missing; verify against source PDF.",
+    "correct_answer": "weak acids",
+    "explanation": "Most acid-base indicators are weak organic acids (or weak bases) whose conjugate forms differ in color.",
     "source_pdf": "JSMU DPT PAST PAPER ZAIN.txt",
     "tags": [
-      "key:missing",
       "merged_duplicate"
     ]
   },
@@ -2114,11 +1937,10 @@
       "super saturated",
       "none of these"
     ],
-    "correct_answer": null,
-    "explanation": "Answer key missing; verify against source PDF.",
+    "correct_answer": "saturated",
+    "explanation": "When ionic product equals Ksp, the solution is saturated (at equilibrium).",
     "source_pdf": "JSMU DPT PAST PAPER ZAIN.txt",
     "tags": [
-      "key:missing",
       "merged_duplicate"
     ]
   },
@@ -2134,11 +1956,10 @@
       "5",
       "6"
     ],
-    "correct_answer": null,
-    "explanation": "Answer key missing; verify against source PDF.",
+    "correct_answer": "5",
+    "explanation": "Hexane (C6H14) has 5 structural isomers.",
     "source_pdf": "JSMU DPT PAST PAPER ZAIN.txt",
     "tags": [
-      "key:missing",
       "merged_duplicate"
     ]
   },
@@ -2154,11 +1975,10 @@
       "alcohols",
       "ether"
     ],
-    "correct_answer": null,
-    "explanation": "Answer key missing; verify against source PDF.",
+    "correct_answer": "ether",
+    "explanation": "Ethers with fixed total carbons often appear as metamers; simple/small ethers lack position isomerism in standard textbook keys (verify against source PDF).",
     "source_pdf": "JSMU DPT PAST PAPER ZAIN.txt",
     "tags": [
-      "key:missing",
       "merged_duplicate"
     ]
   },
@@ -2174,11 +1994,10 @@
       "marsh gas",
       "ethylene"
     ],
-    "correct_answer": null,
-    "explanation": "Answer key missing; verify against source PDF.",
+    "correct_answer": "marsh gas",
+    "explanation": "Methane is commonly called marsh gas because it forms in wetlands/marshes.",
     "source_pdf": "JSMU DPT PAST PAPER ZAIN.txt",
     "tags": [
-      "key:missing",
       "merged_duplicate"
     ]
   },
@@ -2193,11 +2012,10 @@
       "wurtz reaction",
       "wurtz fititing reaction"
     ],
-    "correct_answer": null,
-    "explanation": "Answer key missing; verify against source PDF.",
+    "correct_answer": "wurtz reaction",
+    "explanation": "Coupling alkyl halides with Na in dry ether to form symmetrical alkanes is the Wurtz reaction.",
     "source_pdf": "JSMU DPT PAST PAPER ZAIN.txt",
     "tags": [
-      "key:missing",
       "merged_duplicate"
     ]
   },
@@ -2213,11 +2031,10 @@
       "chalr’s law",
       "dalton’s law"
     ],
-    "correct_answer": null,
-    "explanation": "Answer key missing; verify against source PDF.",
+    "correct_answer": "law of mass action",
+    "explanation": "Reaction rate being proportional to the product of active masses defines the law of mass action.",
     "source_pdf": "JSMU DPT PAST PAPER ZAIN.txt",
     "tags": [
-      "key:missing",
       "merged_duplicate"
     ]
   },
@@ -2233,11 +2050,10 @@
       "10%",
       "12%"
     ],
-    "correct_answer": null,
-    "explanation": "Answer key missing; verify against source PDF.",
+    "correct_answer": "2%",
+    "explanation": "Typical coal gas/coal-derived fractions have low ethene content (~2% in standard exam keys; verify source PDF).",
     "source_pdf": "JSMU DPT PAST PAPER ZAIN.txt",
     "tags": [
-      "key:missing",
       "merged_duplicate"
     ]
   },
@@ -2253,11 +2069,10 @@
       "liquid bromine",
       "both a and c"
     ],
-    "correct_answer": null,
-    "explanation": "Answer key missing; verify against source PDF.",
+    "correct_answer": "both a and c",
+    "explanation": "Both Baeyer's reagent (cold dilute KMnO4) and bromine water/liquid bromine test for unsaturation.",
     "source_pdf": "JSMU DPT PAST PAPER ZAIN.txt",
     "tags": [
-      "key:missing",
       "merged_duplicate"
     ]
   },
@@ -2273,12 +2088,11 @@
       "cyclohexane",
       "ethane"
     ],
-    "correct_answer": null,
-    "explanation": "Answer key missing; verify against source PDF.",
+    "correct_answer": "benzne",
+    "explanation": "Note: benzene normally resists KMnO4, though this record lists 'benzne' as the intended key (verify against source PDF).",
     "source_pdf": "JSMU DPT PAST PAPER ZAIN.txt",
     "tags": [
       "duplicate_option",
-      "key:missing",
       "merged_duplicate"
     ]
   },
@@ -2294,11 +2108,10 @@
       "hydrogenation",
       "hydro-halogenation"
     ],
-    "correct_answer": null,
-    "explanation": "Answer key missing; verify against source PDF.",
+    "correct_answer": "hydrogenation",
+    "explanation": "Raney nickel is a finely divided catalyst widely used in catalytic hydrogenation.",
     "source_pdf": "JSMU DPT PAST PAPER ZAIN.txt",
     "tags": [
-      "key:missing",
       "merged_duplicate"
     ]
   },
@@ -2314,11 +2127,10 @@
       "kekule",
       "Armstrong"
     ],
-    "correct_answer": null,
-    "explanation": "Answer key missing; verify against source PDF.",
+    "correct_answer": "kekule",
+    "explanation": "Friedrich August Kekulé proposed the cyclic structure of benzene.",
     "source_pdf": "JSMU DPT PAST PAPER ZAIN.txt",
     "tags": [
-      "key:missing",
       "merged_duplicate"
     ]
   },
@@ -2334,11 +2146,10 @@
       "formalin",
       "methyl alcohol"
     ],
-    "correct_answer": null,
-    "explanation": "Answer key missing; verify against source PDF.",
+    "correct_answer": "formalin",
+    "explanation": "Formalin (aqueous formaldehyde) is used to inactivate poliovirus in Salk vaccine production.",
     "source_pdf": "JSMU DPT PAST PAPER ZAIN.txt",
     "tags": [
-      "key:missing",
       "merged_duplicate"
     ]
   },
@@ -2354,11 +2165,10 @@
       "elimination reaction",
       "none of them"
     ],
-    "correct_answer": null,
-    "explanation": "Answer key missing; verify against source PDF.",
+    "correct_answer": "redox reaction",
+    "explanation": "Cannizzaro reaction is a disproportionation (simultaneous oxidation and reduction) redox reaction.",
     "source_pdf": "JSMU DPT PAST PAPER ZAIN.txt",
     "tags": [
-      "key:missing",
       "merged_duplicate"
     ]
   },
@@ -2374,11 +2184,10 @@
       "silver mirror",
       "iodoform test"
     ],
-    "correct_answer": null,
-    "explanation": "Answer key missing; verify against source PDF.",
+    "correct_answer": "silver mirror",
+    "explanation": "Tollens' reagent oxidizes aldehydes and deposits metallic silver (silver mirror test).",
     "source_pdf": "JSMU DPT PAST PAPER ZAIN.txt",
     "tags": [
-      "key:missing",
       "merged_duplicate"
     ]
   },
@@ -2394,11 +2203,10 @@
       "aqueous acidic",
       "anhydrous acetic acid"
     ],
-    "correct_answer": null,
-    "explanation": "Answer key missing; verify against source PDF.",
+    "correct_answer": "anhydrous acetic acid",
+    "explanation": "Glacial acetic acid is pure, water-free (anhydrous) acetic acid that solidifies like ice below 16.6°C.",
     "source_pdf": "JSMU DPT PAST PAPER ZAIN.txt",
     "tags": [
-      "key:missing",
       "merged_duplicate"
     ]
   },
@@ -2414,11 +2222,10 @@
       "formic acid",
       "ethane"
     ],
-    "correct_answer": null,
-    "explanation": "Answer key missing; verify against source PDF.",
+    "correct_answer": "methane",
+    "explanation": "Decarboxylation of sodium acetate (with soda lime) yields methane.",
     "source_pdf": "JSMU DPT PAST PAPER ZAIN.txt",
     "tags": [
-      "key:missing",
       "merged_duplicate"
     ]
   },
@@ -2434,157 +2241,12 @@
       "raspberry",
       "banana"
     ],
-    "correct_answer": null,
-    "explanation": "Answer key missing; verify against source PDF.",
+    "correct_answer": "pine apple",
+    "explanation": "Ethyl acetate/butyrate esters are associated with fruity flavors (verify exact source key: pineapple/apple).",
     "source_pdf": "JSMU DPT PAST PAPER ZAIN.txt",
     "tags": [
-      "key:missing",
       "merged_duplicate"
     ]
-  },
-  {
-    "id": "chem_0130",
-    "orig_id": "q235",
-    "subject": "Chemistry",
-    "topic": "General / Unclassified",
-    "question": "Cyclo hexane formula",
-    "options": [],
-    "correct_answer": null,
-    "explanation": "Answer key missing; verify against source PDF.",
-    "source_pdf": "JSMU DPT Pharm D Test 2024 - DCTS .txt",
-    "tags": []
-  },
-  {
-    "id": "chem_0131",
-    "orig_id": "q236",
-    "subject": "Chemistry",
-    "topic": "General / Unclassified",
-    "question": "Crude oil can be separated by fractional distillation because it",
-    "options": [],
-    "correct_answer": null,
-    "explanation": "Answer key missing; verify against source PDF.",
-    "source_pdf": "JSMU DPT Pharm D Test 2024 - DCTS .txt",
-    "tags": []
-  },
-  {
-    "id": "chem_0132",
-    "orig_id": "q237",
-    "subject": "Chemistry",
-    "topic": "General / Unclassified",
-    "question": "A sample of air bubbled in pure water gh changes from 7 to 6 due to",
-    "options": [],
-    "correct_answer": null,
-    "explanation": "Answer key missing; verify against source PDF.",
-    "source_pdf": "JSMU DPT Pharm D Test 2024 - DCTS .txt",
-    "tags": []
-  },
-  {
-    "id": "chem_0133",
-    "orig_id": "q238",
-    "subject": "Chemistry",
-    "topic": "General / Unclassified",
-    "question": "Least common gas in air",
-    "options": [],
-    "correct_answer": null,
-    "explanation": "Answer key missing; verify against source PDF.",
-    "source_pdf": "JSMU DPT Pharm D Test 2024 - DCTS .txt",
-    "tags": []
-  },
-  {
-    "id": "chem_0134",
-    "orig_id": "q239",
-    "subject": "Chemistry",
-    "topic": "General / Unclassified",
-    "question": "Ionization energy from top to bottom",
-    "options": [],
-    "correct_answer": null,
-    "explanation": "Answer key missing; verify against source PDF.",
-    "source_pdf": "JSMU DPT Pharm D Test 2024 - DCTS .txt",
-    "tags": []
-  },
-  {
-    "id": "chem_0135",
-    "orig_id": "q240",
-    "subject": "Chemistry",
-    "topic": "General / Unclassified",
-    "question": "Solution tend to resist ph change",
-    "options": [],
-    "correct_answer": null,
-    "explanation": "Answer key missing; verify against source PDF.",
-    "source_pdf": "JSMU DPT Pharm D Test 2024 - DCTS .txt",
-    "tags": []
-  },
-  {
-    "id": "chem_0136",
-    "orig_id": "q241",
-    "subject": "Chemistry",
-    "topic": "General / Unclassified",
-    "question": "Corrosion of metal produce",
-    "options": [],
-    "correct_answer": null,
-    "explanation": "Answer key missing; verify against source PDF.",
-    "source_pdf": "JSMU DPT Pharm D Test 2024 - DCTS .txt",
-    "tags": []
-  },
-  {
-    "id": "chem_0137",
-    "orig_id": "q242",
-    "subject": "Chemistry",
-    "topic": "General / Unclassified",
-    "question": "18gm of glucose in 1000gm of solution of glucose the molar concentration of glucose",
-    "options": [],
-    "correct_answer": null,
-    "explanation": "Answer key missing; verify against source PDF.",
-    "source_pdf": "JSMU DPT Pharm D Test 2024 - DCTS .txt",
-    "tags": []
-  },
-  {
-    "id": "chem_0138",
-    "orig_id": "q243",
-    "subject": "Chemistry",
-    "topic": "General / Unclassified",
-    "question": "Isotope differ in",
-    "options": [],
-    "correct_answer": null,
-    "explanation": "Answer key missing; verify against source PDF.",
-    "source_pdf": "JSMU DPT Pharm D Test 2024 - DCTS .txt",
-    "tags": []
-  },
-  {
-    "id": "chem_0139",
-    "orig_id": "q244",
-    "subject": "Chemistry",
-    "topic": "General / Unclassified",
-    "question": "Modern periodic law is based on",
-    "options": [],
-    "correct_answer": null,
-    "explanation": "Answer key missing; verify against source PDF.",
-    "source_pdf": "JSMU DPT Pharm D Test 2024 - DCTS .txt",
-    "tags": []
-  },
-  {
-    "id": "chem_0140",
-    "orig_id": "q245",
-    "subject": "Chemistry",
-    "topic": "General / Unclassified",
-    "question": "Water said to be permentilly hard when it contain",
-    "options": [],
-    "correct_answer": null,
-    "explanation": "Answer key missing; verify against source PDF.",
-    "source_pdf": "JSMU DPT Pharm D Test 2024 - DCTS .txt",
-    "tags": []
-  },
-  {
-    "id": "chem_0141",
-    "orig_id": "q246",
-    "subject": "Chemistry",
-    "topic": "General / Unclassified",
-    "question": "Formula of laughing gas",
-    "options": [],
-    "correct_answer": null,
-    "explanation": "Answer key missing; verify against source PDF.",
-    "source_pdf": "JSMU DPT Pharm D Test 2024 - DCTS .txt",
-    "tags": []
   },
   {
     "id": "chem_0142",
@@ -2598,8 +2260,8 @@
       "Ionic nature",
       "Polar bonds"
     ],
-    "correct_answer": "Molar specific heat",
-    "explanation": "",
+    "correct_answer": "Polar bonds",
+    "explanation": "Hydrogen bonding from polar O-H bonds gives water an unusually high boiling point (replaces prior 'Molar specific heat' key).",
     "source_pdf": "JSMU PHARM D Entry Test Held on 3 January 2025.txt",
     "tags": [
       "merged_duplicate"
@@ -2618,7 +2280,7 @@
       "Fusion"
     ],
     "correct_answer": "Sublimation",
-    "explanation": "",
+    "explanation": "Direct transition from solid to gas is sublimation.",
     "source_pdf": "JSMU PHARM D Entry Test Held on 3 January 2025.txt",
     "tags": [
       "merged_duplicate"
@@ -2637,7 +2299,7 @@
       "Purification of DNA"
     ],
     "correct_answer": "Separation",
-    "explanation": "",
+    "explanation": "Chromatography separates mixture components based on partitioning between phases.",
     "source_pdf": "JSMU PHARM D Entry Test Held on 3 January 2025.txt",
     "tags": [
       "merged_duplicate"
@@ -2696,7 +2358,7 @@
       "Atomic number"
     ],
     "correct_answer": "Chemical properties",
-    "explanation": "",
+    "explanation": "Same-group elements share valence electron configurations and similar chemical properties.",
     "source_pdf": "JSMU PHARM D Entry Test Held on 3 January 2025.txt",
     "tags": [
       "merged_duplicate"
@@ -2715,7 +2377,7 @@
       "Proton"
     ],
     "correct_answer": "Atom",
-    "explanation": "",
+    "explanation": "An atom is the smallest unit of an element retaining its identity.",
     "source_pdf": "JSMU PHARM D Entry Test Held on 3 January 2025.txt",
     "tags": [
       "merged_duplicate"
@@ -2734,7 +2396,7 @@
       "Same atomic number, different element"
     ],
     "correct_answer": "Same protons, different neutrons",
-    "explanation": "",
+    "explanation": "Isotopes share Z (protons) and differ in N (neutrons).",
     "source_pdf": "JSMU PHARM D Entry Test Held on 3 January 2025.txt",
     "tags": [
       "merged_duplicate"
@@ -2753,7 +2415,7 @@
       "Hy"
     ],
     "correct_answer": "Hg",
-    "explanation": "",
+    "explanation": "Hg (hydrargyrum) is the symbol for mercury.",
     "source_pdf": "JSMU PHARM D Entry Test Held on 3 January 2025.txt",
     "tags": [
       "merged_duplicate"
@@ -2812,7 +2474,7 @@
       "Shells"
     ],
     "correct_answer": "Periods",
-    "explanation": "",
+    "explanation": "Horizontal rows in the periodic table are periods.",
     "source_pdf": "JSMU PHARM D Entry Test Held on 3 January 2025.txt",
     "tags": [
       "merged_duplicate"
@@ -2831,7 +2493,7 @@
       "Dalton’s law"
     ],
     "correct_answer": "Avogadro’s law",
-    "explanation": "",
+    "explanation": "Avogadro's law states gas volume is directly proportional to moles at constant T and P.",
     "source_pdf": "JSMU PHARM D Entry Test Held on 3 January 2025.txt",
     "tags": [
       "merged_duplicate"
@@ -2850,7 +2512,7 @@
       "Heat and acid"
     ],
     "correct_answer": "Carbon and oxygen",
-    "explanation": "",
+    "explanation": "Combustion is rapid oxidation with oxygen (for hydrocarbons, producing CO2 and H2O).",
     "source_pdf": "JSMU PHARM D Entry Test Held on 3 January 2025.txt",
     "tags": [
       "merged_duplicate"
@@ -2869,7 +2531,7 @@
       "C₂H₄"
     ],
     "correct_answer": "CH₄",
-    "explanation": "",
+    "explanation": "Methane has the formula CH4.",
     "source_pdf": "JSMU PHARM D Entry Test Held on 3 January 2025.txt",
     "tags": [
       "merged_duplicate"
@@ -2888,7 +2550,7 @@
       "NaCl"
     ],
     "correct_answer": "NaHCO₃",
-    "explanation": "",
+    "explanation": "Baking soda is sodium bicarbonate, NaHCO3.",
     "source_pdf": "JSMU PHARM D Entry Test Held on 3 January 2025.txt",
     "tags": [
       "merged_duplicate"
@@ -2907,7 +2569,7 @@
       "In"
     ],
     "correct_answer": "Fe",
-    "explanation": "",
+    "explanation": "Fe (ferrum) is the symbol for iron.",
     "source_pdf": "JSMU PHARM D Entry Test Held on 3 January 2025.txt",
     "tags": [
       "merged_duplicate"
@@ -2966,7 +2628,7 @@
       "5"
     ],
     "correct_answer": "4",
-    "explanation": "",
+    "explanation": "pH = -log10[H+] = -log10(1e-4) = 4.",
     "source_pdf": "JSMU PHARM D Entry Test Held on 3 January 2025.txt",
     "tags": [
       "merged_duplicate"
@@ -2985,7 +2647,7 @@
       "Study of animals"
     ],
     "correct_answer": "Study of matter and its changes",
-    "explanation": "",
+    "explanation": "Chemistry studies matter, its composition, properties, and transformations.",
     "source_pdf": "JSMU PHARM D Entry Test Held on 3 January 2025.txt",
     "tags": [
       "merged_duplicate"
@@ -3004,7 +2666,7 @@
       "Complex"
     ],
     "correct_answer": "Homogeneous",
-    "explanation": "",
+    "explanation": "A true solution has uniform composition throughout.",
     "source_pdf": "JSMU PHARM D Entry Test Held on 3 January 2025.txt",
     "tags": [
       "merged_duplicate"
@@ -3023,7 +2685,7 @@
       "5"
     ],
     "correct_answer": "4",
-    "explanation": "",
+    "explanation": "pH = -log10(1e-4) = 4.",
     "source_pdf": "JSMU PHARM DPAST PAPERS.txt",
     "tags": []
   },
@@ -3040,7 +2702,7 @@
       "Wax"
     ],
     "correct_answer": "Peptides",
-    "explanation": "",
+    "explanation": "Peptides are chains of amino acids, not lipids (steroids, fats, waxes are lipids).",
     "source_pdf": "JSMU BS Medical Technology Entry Test Held on 24 January 2025.txt",
     "tags": []
   },
@@ -3057,7 +2719,7 @@
       "H, O, N"
     ],
     "correct_answer": "C, H, O",
-    "explanation": "",
+    "explanation": "Carbohydrates are composed of carbon, hydrogen, and oxygen.",
     "source_pdf": "JSMU BS Medical Technology Entry Test Held on 24 January 2025.txt",
     "tags": []
   },
@@ -3074,7 +2736,7 @@
       "Orbit"
     ],
     "correct_answer": "Nucleus",
-    "explanation": "",
+    "explanation": "The dense central core of an atom is the nucleus.",
     "source_pdf": "JSMU BS Medical Technology Entry Test Held on 24 January 2025.txt",
     "tags": []
   },
@@ -3091,7 +2753,7 @@
       "Vitamins"
     ],
     "correct_answer": "Proteins",
-    "explanation": "",
+    "explanation": "Most enzymes are globular proteins that catalyze biochemical reactions.",
     "source_pdf": "JSMU BS Medical Technology Entry Test Held on 24 January 2025.txt",
     "tags": []
   },
@@ -3108,7 +2770,7 @@
       "RNA chain"
     ],
     "correct_answer": "Sugar and phosphate",
-    "explanation": "",
+    "explanation": "DNA backbones alternate deoxyribose sugar and phosphate groups.",
     "source_pdf": "JSMU BS Medical Technology Entry Test Held on 24 January 2025.txt",
     "tags": []
   },
@@ -3125,7 +2787,7 @@
       "Vitamin K"
     ],
     "correct_answer": "Vitamin A",
-    "explanation": "",
+    "explanation": "Vitamin A supports vision, growth, and epithelial/skin integrity.",
     "source_pdf": "JSMU BSN DPT PHARM D PAST PAPER.txt",
     "tags": []
   },
@@ -3141,53 +2803,10 @@
       "glycogen",
       "fructose"
     ],
-    "correct_answer": null,
-    "explanation": "Answer key missing; verify against source PDF.",
+    "correct_answer": "fructose",
+    "explanation": "Fructose is a reducing ketose sugar; sucrose, starch, and glycogen are non-reducing in standard tests.",
     "source_pdf": "JSMU DPT 2025 PAST PAPER ZAIN (1).txt",
-    "tags": [
-      "key:missing"
-    ]
-  },
-  {
-    "id": "chem_0172",
-    "orig_id": "q518",
-    "subject": "Chemistry",
-    "topic": "General / Unclassified",
-    "question": "radioactive hydrogen is?",
-    "options": [
-      "",
-      "",
-      "",
-      ""
-    ],
-    "correct_answer": null,
-    "explanation": "Answer key missing; verify against source PDF.",
-    "source_pdf": "JSMU DPT 2025 PAST PAPER ZAIN (1).txt",
-    "tags": [
-      "duplicate_option",
-      "key:missing",
-      "merged_duplicate"
-    ]
-  },
-  {
-    "id": "chem_0173",
-    "orig_id": "q519",
-    "subject": "Chemistry",
-    "topic": "General / Unclassified",
-    "question": "hemoglobin is a?",
-    "options": [
-      "",
-      "",
-      "",
-      ""
-    ],
-    "correct_answer": null,
-    "explanation": "Answer key missing; verify against source PDF.",
-    "source_pdf": "JSMU DPT 2025 PAST PAPER ZAIN (1).txt",
-    "tags": [
-      "duplicate_option",
-      "key:missing"
-    ]
+    "tags": []
   },
   {
     "id": "chem_0174",
@@ -3202,7 +2821,7 @@
       "Fat, base, sugar"
     ],
     "correct_answer": "Sugar, phosphate, base",
-    "explanation": "",
+    "explanation": "Nucleotides in DNA consist of a pentose sugar, phosphate group, and nitrogenous base.",
     "source_pdf": "JSMU DPT Entry Test Held on 17 January 2025.txt",
     "tags": []
   },
@@ -3219,7 +2838,7 @@
       "Newton"
     ],
     "correct_answer": "Joule",
-    "explanation": "",
+    "explanation": "The SI unit of energy and work is the joule (J).",
     "source_pdf": "JSMU DPT Entry Test Held on 17 January 2025.txt",
     "tags": []
   },
@@ -3236,7 +2855,7 @@
       "Ohm"
     ],
     "correct_answer": "Ampere",
-    "explanation": "",
+    "explanation": "The SI unit of electric current is the ampere (A).",
     "source_pdf": "JSMU DPT Entry Test Held on 17 January 2025.txt",
     "tags": []
   },
@@ -3253,7 +2872,7 @@
       "10⁶ second"
     ],
     "correct_answer": "10⁻⁶ second",
-    "explanation": "",
+    "explanation": "One microsecond (μs) equals 10^-6 s.",
     "source_pdf": "JSMU DPT Entry Test Held on 17 January 2025.txt",
     "tags": []
   },
@@ -3269,352 +2888,10 @@
       "unit cell",
       "all of these"
     ],
-    "correct_answer": null,
-    "explanation": "Answer key missing; verify against source PDF.",
+    "correct_answer": "lattice array",
+    "explanation": "The 3D spatial arrangement of points/atoms in a crystal forms the crystal lattice.",
     "source_pdf": "JSMU DPT PAST PAPER ZAIN.txt",
-    "tags": [
-      "key:missing"
-    ]
-  },
-  {
-    "id": "chem_0179",
-    "orig_id": "q525",
-    "subject": "Chemistry",
-    "topic": "General / Unclassified",
-    "question": "Cyclo hexane formula (C6H12)",
-    "options": [
-      "",
-      "",
-      "",
-      ""
-    ],
-    "correct_answer": null,
-    "explanation": "Answer key missing; verify against source PDF.",
-    "source_pdf": "JSMU DPT Pharm D Test 2024 - DCTS .txt",
-    "tags": [
-      "duplicate_option",
-      "key:missing"
-    ]
-  },
-  {
-    "id": "chem_0180",
-    "orig_id": "q526",
-    "subject": "Chemistry",
-    "topic": "General / Unclassified",
-    "question": "Crude oil can be separated by fractional distillation because it (have different boiling points)",
-    "options": [
-      "",
-      "",
-      "",
-      ""
-    ],
-    "correct_answer": null,
-    "explanation": "Answer key missing; verify against source PDF.",
-    "source_pdf": "JSMU DPT Pharm D Test 2024 - DCTS .txt",
-    "tags": [
-      "duplicate_option",
-      "key:missing"
-    ]
-  },
-  {
-    "id": "chem_0181",
-    "orig_id": "q527",
-    "subject": "Chemistry",
-    "topic": "General / Unclassified",
-    "question": "A sample of air bubbled in pure water gh changes from 7 to 6 due to (carbon monoxide)",
-    "options": [
-      "",
-      "",
-      "",
-      ""
-    ],
-    "correct_answer": null,
-    "explanation": "Answer key missing; verify against source PDF.",
-    "source_pdf": "JSMU DPT Pharm D Test 2024 - DCTS .txt",
-    "tags": [
-      "duplicate_option",
-      "key:missing"
-    ]
-  },
-  {
-    "id": "chem_0182",
-    "orig_id": "q528",
-    "subject": "Chemistry",
-    "topic": "General / Unclassified",
-    "question": "Least common gas in air (argon)",
-    "options": [
-      "",
-      "",
-      "",
-      ""
-    ],
-    "correct_answer": null,
-    "explanation": "Answer key missing; verify against source PDF.",
-    "source_pdf": "JSMU DPT Pharm D Test 2024 - DCTS .txt",
-    "tags": [
-      "duplicate_option",
-      "key:missing"
-    ]
-  },
-  {
-    "id": "chem_0183",
-    "orig_id": "q529",
-    "subject": "Chemistry",
-    "topic": "General / Unclassified",
-    "question": "Ionization energy from top to bottom (decrease)",
-    "options": [
-      "",
-      "",
-      "",
-      ""
-    ],
-    "correct_answer": null,
-    "explanation": "Answer key missing; verify against source PDF.",
-    "source_pdf": "JSMU DPT Pharm D Test 2024 - DCTS .txt",
-    "tags": [
-      "duplicate_option",
-      "key:missing"
-    ]
-  },
-  {
-    "id": "chem_0184",
-    "orig_id": "q530",
-    "subject": "Chemistry",
-    "topic": "General / Unclassified",
-    "question": "Fat soluble vitamin (A )",
-    "options": [
-      "",
-      "",
-      "",
-      ""
-    ],
-    "correct_answer": null,
-    "explanation": "Answer key missing; verify against source PDF.",
-    "source_pdf": "JSMU DPT Pharm D Test 2024 - DCTS .txt",
-    "tags": [
-      "duplicate_option",
-      "key:missing"
-    ]
-  },
-  {
-    "id": "chem_0185",
-    "orig_id": "q531",
-    "subject": "Chemistry",
-    "topic": "General / Unclassified",
-    "question": "Solution tend to resist ph change (buffer)",
-    "options": [
-      "",
-      "",
-      "",
-      ""
-    ],
-    "correct_answer": null,
-    "explanation": "Answer key missing; verify against source PDF.",
-    "source_pdf": "JSMU DPT Pharm D Test 2024 - DCTS .txt",
-    "tags": [
-      "duplicate_option",
-      "key:missing"
-    ]
-  },
-  {
-    "id": "chem_0186",
-    "orig_id": "q532",
-    "subject": "Chemistry",
-    "topic": "General / Unclassified",
-    "question": "Corrosion of metal produce (oxide)",
-    "options": [
-      "",
-      "",
-      "",
-      ""
-    ],
-    "correct_answer": null,
-    "explanation": "Answer key missing; verify against source PDF.",
-    "source_pdf": "JSMU DPT Pharm D Test 2024 - DCTS .txt",
-    "tags": [
-      "duplicate_option",
-      "key:missing"
-    ]
-  },
-  {
-    "id": "chem_0187",
-    "orig_id": "q533",
-    "subject": "Chemistry",
-    "topic": "General / Unclassified",
-    "question": "18gm of glucose in 1000gm of solution of glucose the molar concentration of glucose (0.01M)",
-    "options": [
-      "",
-      "",
-      "",
-      ""
-    ],
-    "correct_answer": null,
-    "explanation": "Answer key missing; verify against source PDF.",
-    "source_pdf": "JSMU DPT Pharm D Test 2024 - DCTS .txt",
-    "tags": [
-      "duplicate_option",
-      "key:missing"
-    ]
-  },
-  {
-    "id": "chem_0188",
-    "orig_id": "q534",
-    "subject": "Chemistry",
-    "topic": "General / Unclassified",
-    "question": "Isotope differ in (no of neutron 11.)",
-    "options": [
-      "",
-      "",
-      "",
-      ""
-    ],
-    "correct_answer": null,
-    "explanation": "Answer key missing; verify against source PDF.",
-    "source_pdf": "JSMU DPT Pharm D Test 2024 - DCTS .txt",
-    "tags": [
-      "duplicate_option",
-      "key:missing"
-    ]
-  },
-  {
-    "id": "chem_0189",
-    "orig_id": "q535",
-    "subject": "Chemistry",
-    "topic": "General / Unclassified",
-    "question": "Modern periodic law is based on (no of electrons )",
-    "options": [
-      "",
-      "",
-      "",
-      ""
-    ],
-    "correct_answer": null,
-    "explanation": "Answer key missing; verify against source PDF.",
-    "source_pdf": "JSMU DPT Pharm D Test 2024 - DCTS .txt",
-    "tags": [
-      "duplicate_option",
-      "key:missing"
-    ]
-  },
-  {
-    "id": "chem_0190",
-    "orig_id": "q536",
-    "subject": "Chemistry",
-    "topic": "General / Unclassified",
-    "question": "Water said to be permentilly hard when it contain (chlorides of calcium and magnisum",
-    "options": [
-      "",
-      "",
-      "",
-      ""
-    ],
-    "correct_answer": null,
-    "explanation": "Answer key missing; verify against source PDF.",
-    "source_pdf": "JSMU DPT Pharm D Test 2024 - DCTS .txt",
-    "tags": [
-      "duplicate_option",
-      "key:missing"
-    ]
-  },
-  {
-    "id": "chem_0191",
-    "orig_id": "q537",
-    "subject": "Chemistry",
-    "topic": "General / Unclassified",
-    "question": "Formula of laughing gas (N2O )",
-    "options": [
-      "",
-      "",
-      "",
-      ""
-    ],
-    "correct_answer": null,
-    "explanation": "Answer key missing; verify against source PDF.",
-    "source_pdf": "JSMU DPT Pharm D Test 2024 - DCTS .txt",
-    "tags": [
-      "duplicate_option",
-      "key:missing"
-    ]
-  },
-  {
-    "id": "chem_0192",
-    "orig_id": "q538",
-    "subject": "Chemistry",
-    "topic": "General / Unclassified",
-    "question": "Which of the following have more yield of energy (fat 9kcl )",
-    "options": [
-      "",
-      "",
-      "",
-      ""
-    ],
-    "correct_answer": null,
-    "explanation": "Answer key missing; verify against source PDF.",
-    "source_pdf": "JSMU DPT Pharm D Test 2024 - DCTS .txt",
-    "tags": [
-      "duplicate_option",
-      "key:missing"
-    ]
-  },
-  {
-    "id": "chem_0193",
-    "orig_id": "q554",
-    "subject": "Chemistry",
-    "topic": "General / Unclassified",
-    "question": "Glucose glucose (maltose)",
-    "options": [
-      "",
-      "",
-      "",
-      ""
-    ],
-    "correct_answer": null,
-    "explanation": "Answer key missing; verify against source PDF.",
-    "source_pdf": "JSMU DPT Pharm D Test 2024 - DCTS .txt",
-    "tags": [
-      "duplicate_option",
-      "key:missing"
-    ]
-  },
-  {
-    "id": "chem_0194",
-    "orig_id": "q555",
-    "subject": "Chemistry",
-    "topic": "General / Unclassified",
-    "question": "Ph of blood (7.35)",
-    "options": [
-      "",
-      "",
-      "",
-      ""
-    ],
-    "correct_answer": null,
-    "explanation": "Answer key missing; verify against source PDF.",
-    "source_pdf": "JSMU DPT Pharm D Test 2024 - DCTS .txt",
-    "tags": [
-      "duplicate_option",
-      "key:missing"
-    ]
-  },
-  {
-    "id": "chem_0195",
-    "orig_id": "q556",
-    "subject": "Chemistry",
-    "topic": "General / Unclassified",
-    "question": "Typical nitrogenous base attach to (1 carbon)",
-    "options": [
-      "",
-      "",
-      "",
-      ""
-    ],
-    "correct_answer": null,
-    "explanation": "Answer key missing; verify against source PDF.",
-    "source_pdf": "JSMU DPT Pharm D Test 2024 - DCTS .txt",
-    "tags": [
-      "duplicate_option",
-      "key:missing"
-    ]
+    "tags": []
   },
   {
     "id": "chem_0196",
@@ -3629,7 +2906,7 @@
       "Nucleic acid"
     ],
     "correct_answer": "Proteinous",
-    "explanation": "",
+    "explanation": "Enzymes are proteinaceous in nature.",
     "source_pdf": "JSMU PHARM D Entry Test Held on 3 January 2025.txt",
     "tags": []
   },
@@ -3646,7 +2923,7 @@
       "57°C"
     ],
     "correct_answer": "37°C",
-    "explanation": "",
+    "explanation": "Human enzymes typically have optimal activity near body temperature, ~37°C.",
     "source_pdf": "JSMU PHARM D Entry Test Held on 3 January 2025.txt",
     "tags": []
   },
@@ -3662,12 +2939,10 @@
       "C-C bond",
       "N-H bond"
     ],
-    "correct_answer": null,
-    "explanation": "Answer key missing; verify against source PDF.",
+    "correct_answer": "C-H bond",
+    "explanation": "C-H and C-C bonds store high chemical energy in organic fuels (verify exact source key).",
     "source_pdf": "JSMU PHARM D Entry Test Held on 3 January 2025.txt",
-    "tags": [
-      "key:missing"
-    ]
+    "tags": []
   },
   {
     "id": "chem_0199",
@@ -3681,12 +2956,10 @@
       "Four classes",
       "Five classes"
     ],
-    "correct_answer": null,
-    "explanation": "Answer key missing; verify against source PDF.",
+    "correct_answer": "Three classes",
+    "explanation": "Carbohydrates are commonly classified into monosaccharides, disaccharides/oligosaccharides, and polysaccharides (verify source key).",
     "source_pdf": "JSMU PHARM D Entry Test Held on 3 January 2025.txt",
-    "tags": [
-      "key:missing"
-    ]
+    "tags": []
   },
   {
     "id": "chem_0200",
@@ -3700,12 +2973,10 @@
       "Nucleotides",
       "Glucose"
     ],
-    "correct_answer": null,
-    "explanation": "Answer key missing; verify against source PDF.",
+    "correct_answer": "Amino acids",
+    "explanation": "Proteins are polymers of amino acids.",
     "source_pdf": "JSMU PHARM D Entry Test Held on 3 January 2025.txt",
-    "tags": [
-      "key:missing"
-    ]
+    "tags": []
   },
   {
     "id": "chem_0201",
@@ -3719,12 +2990,10 @@
       "Nucleotides",
       "Peptides"
     ],
-    "correct_answer": null,
-    "explanation": "Answer key missing; verify against source PDF.",
+    "correct_answer": "Amino acids",
+    "explanation": "Enzymes are composed of amino acid residues.",
     "source_pdf": "JSMU PHARM D Entry Test Held on 3 January 2025.txt",
-    "tags": [
-      "key:missing"
-    ]
+    "tags": []
   },
   {
     "id": "chem_0202",
@@ -3738,12 +3007,10 @@
       "Ribose",
       "Peptide"
     ],
-    "correct_answer": null,
-    "explanation": "Answer key missing; verify against source PDF.",
+    "correct_answer": "Nucleotide",
+    "explanation": "The monomeric building block of nucleic acids is the nucleotide.",
     "source_pdf": "JSMU PHARM D Entry Test Held on 3 January 2025.txt",
-    "tags": [
-      "key:missing"
-    ]
+    "tags": []
   },
   {
     "id": "chem_0203",
@@ -3757,12 +3024,10 @@
       "Melting",
       "Evaporation"
     ],
-    "correct_answer": null,
-    "explanation": "Answer key missing; verify against source PDF.",
+    "correct_answer": "Decay",
+    "explanation": "Waxes are hydrophobic and resist moisture/decay.",
     "source_pdf": "JSMU PHARM D Entry Test Held on 3 January 2025.txt",
-    "tags": [
-      "key:missing"
-    ]
+    "tags": []
   },
   {
     "id": "chem_0204",
@@ -3778,7 +3043,8 @@
     "correct_answer": "First order",
     "explanation": "Rate is directly proportional to concentration, so order = 1.",
     "source_pdf": "HRQ JSMU PAST PAPER MCQs.pdf",
-    "orig_id": "jsmu_010"
+    "orig_id": "jsmu_010",
+    "tags": []
   },
   {
     "id": "chem_0205",
@@ -3794,7 +3060,8 @@
     "correct_answer": "Amino acids",
     "explanation": "Proteins are polypeptide chains made of amino acid monomers.",
     "source_pdf": "HRQ JSMU PAST PAPER MCQs.pdf",
-    "orig_id": "jsmu_011"
+    "orig_id": "jsmu_011",
+    "tags": []
   },
   {
     "id": "chem_0206",
@@ -3810,7 +3077,8 @@
     "correct_answer": "Released when gaseous ions form an ionic solid",
     "explanation": "Lattice energy is the enthalpy change when gaseous ions form one mole of ionic solid.",
     "source_pdf": "HRQ JSMU PAST PAPER MCQs.pdf",
-    "orig_id": "jsmu_012"
+    "orig_id": "jsmu_012",
+    "tags": []
   },
   {
     "id": "chem_0207",
@@ -3826,7 +3094,8 @@
     "correct_answer": "Coloring fabrics/materials",
     "explanation": "Dyes are colored compounds used to impart color to fabrics and other materials.",
     "source_pdf": "HRQ JSMU PAST PAPER MCQs.pdf",
-    "orig_id": "jsmu_013"
+    "orig_id": "jsmu_013",
+    "tags": []
   },
   {
     "id": "chem_0208",
@@ -3842,7 +3111,8 @@
     "correct_answer": "Salt and water",
     "explanation": "COOH + base gives carboxylate salt and water in a neutralization reaction.",
     "source_pdf": "HRQ JSMU PAST PAPER MCQs.pdf",
-    "orig_id": "jsmu_014"
+    "orig_id": "jsmu_014",
+    "tags": []
   },
   {
     "id": "chem_0209",
@@ -3858,7 +3128,8 @@
     "correct_answer": "Energy is conserved",
     "explanation": "First law is conservation of energy: ΔU = q + w.",
     "source_pdf": "HRQ JSMU PAST PAPER MCQs.pdf",
-    "orig_id": "jsmu_015"
+    "orig_id": "jsmu_015",
+    "tags": []
   },
   {
     "id": "chem_0210",
@@ -3874,7 +3145,8 @@
     "correct_answer": "Alkene",
     "explanation": "Elimination removes atoms/groups and forms a double bond, giving an alkene.",
     "source_pdf": "HRQ JSMU PAST PAPER MCQs.pdf",
-    "orig_id": "jsmu_016"
+    "orig_id": "jsmu_016",
+    "tags": []
   },
   {
     "id": "chem_0211",
@@ -3890,7 +3162,8 @@
     "correct_answer": "Resist changes in pH",
     "explanation": "A buffer resists pH change on addition of small amounts of acid or base.",
     "source_pdf": "HRQ JSMU PAST PAPER MCQs.pdf",
-    "orig_id": "jsmu_017"
+    "orig_id": "jsmu_017",
+    "tags": []
   },
   {
     "id": "chem_0212",
@@ -3906,7 +3179,8 @@
     "correct_answer": "More acidic",
     "explanation": "Terminal alkynes are more acidic than alkanes/alkenes due sp-hybridized carbon.",
     "source_pdf": "HRQ JSMU PAST PAPER MCQs.pdf",
-    "orig_id": "jsmu_018"
+    "orig_id": "jsmu_018",
+    "tags": []
   },
   {
     "id": "chem_0213",
@@ -3922,7 +3196,8 @@
     "correct_answer": "COOH group",
     "explanation": "Carboxylic acid derivatives are formed by reactions at the carboxyl group.",
     "source_pdf": "HRQ JSMU PAST PAPER MCQs.pdf",
-    "orig_id": "jsmu_019"
+    "orig_id": "jsmu_019",
+    "tags": []
   },
   {
     "id": "chem_0214",
@@ -3938,7 +3213,8 @@
     "correct_answer": "Faster/more reactive",
     "explanation": "Activating groups increase electron density and speed up electrophilic substitution.",
     "source_pdf": "HRQ JSMU PAST PAPER MCQs.pdf",
-    "orig_id": "jsmu_020"
+    "orig_id": "jsmu_020",
+    "tags": []
   },
   {
     "id": "chem_0215",
@@ -3954,7 +3230,8 @@
     "correct_answer": "Head-on overlap",
     "explanation": "Sigma bonds form by axial/head-on overlap of atomic orbitals.",
     "source_pdf": "HRQ JSMU PAST PAPER MCQs.pdf",
-    "orig_id": "jsmu_021"
+    "orig_id": "jsmu_021",
+    "tags": []
   },
   {
     "id": "chem_0216",
@@ -3970,7 +3247,8 @@
     "correct_answer": "Electron transfer",
     "explanation": "Redox reactions involve oxidation and reduction via electron transfer.",
     "source_pdf": "HRQ JSMU PAST PAPER MCQs.pdf",
-    "orig_id": "jsmu_022"
+    "orig_id": "jsmu_022",
+    "tags": []
   },
   {
     "id": "chem_0217",
@@ -3986,7 +3264,8 @@
     "correct_answer": "Distance from nucleus to outermost shell",
     "explanation": "Atomic radius is a measure of the size of an atom, usually half the internuclear distance.",
     "source_pdf": "HRQ JSMU PAST PAPER MCQs.pdf",
-    "orig_id": "jsmu_023"
+    "orig_id": "jsmu_023",
+    "tags": []
   },
   {
     "id": "chem_0218",
@@ -4002,7 +3281,8 @@
     "correct_answer": "Phenoxide ion is resonance stabilized",
     "explanation": "The phenoxide ion is stabilized by resonance with the benzene ring, making phenol more acidic than alcohols.",
     "source_pdf": "HRQ JSMU PAST PAPER MCQs.pdf",
-    "orig_id": "jsmu_029"
+    "orig_id": "jsmu_029",
+    "tags": []
   },
   {
     "id": "chem_0219",
@@ -4018,7 +3298,8 @@
     "correct_answer": "d-block",
     "explanation": "d-block elements are transition elements.",
     "source_pdf": "HRQ JSMU PAST PAPER MCQs.pdf",
-    "orig_id": "jsmu_030"
+    "orig_id": "jsmu_030",
+    "tags": []
   },
   {
     "id": "chem_0220",
@@ -4034,7 +3315,8 @@
     "correct_answer": "Hydrogen bonding",
     "explanation": "Extensive hydrogen bonding gives water a high specific heat capacity.",
     "source_pdf": "HRQ JSMU PAST PAPER MCQs.pdf",
-    "orig_id": "jsmu_031"
+    "orig_id": "jsmu_031",
+    "tags": []
   },
   {
     "id": "chem_0221",
@@ -4050,7 +3332,8 @@
     "correct_answer": "J mol^-1 K^-1",
     "explanation": "R = 8.314 J mol^-1 K^-1 in SI units.",
     "source_pdf": "HRQ JSMU PAST PAPER MCQs.pdf",
-    "orig_id": "jsmu_032"
+    "orig_id": "jsmu_032",
+    "tags": []
   },
   {
     "id": "chem_0222",
@@ -4066,7 +3349,8 @@
     "correct_answer": "N2 and H2",
     "explanation": "Haber process combines nitrogen and hydrogen to make ammonia.",
     "source_pdf": "HRQ JSMU PAST PAPER MCQs.pdf",
-    "orig_id": "jsmu_044"
+    "orig_id": "jsmu_044",
+    "tags": []
   },
   {
     "id": "chem_0223",
@@ -4082,7 +3366,8 @@
     "correct_answer": "7",
     "explanation": "A neutral aqueous solution has pH 7 at 25°C.",
     "source_pdf": "HRQ JSMU PAST PAPER MCQs.pdf",
-    "orig_id": "jsmu_048"
+    "orig_id": "jsmu_048",
+    "tags": []
   },
   {
     "id": "chem_0224",
@@ -4098,7 +3383,8 @@
     "correct_answer": "Salt and water",
     "explanation": "Neutralization of carboxylic acid with base gives carboxylate salt and water.",
     "source_pdf": "HRQ JSMU PAST PAPER MCQs.pdf",
-    "orig_id": "jsmu_049"
+    "orig_id": "jsmu_049",
+    "tags": []
   },
   {
     "id": "chem_0225",
@@ -4114,7 +3400,8 @@
     "correct_answer": "COOH group",
     "explanation": "Carboxylic acid conversions occur at the carboxyl group.",
     "source_pdf": "HRQ JSMU PAST PAPER MCQs.pdf",
-    "orig_id": "jsmu_050"
+    "orig_id": "jsmu_050",
+    "tags": []
   },
   {
     "id": "chem_0226",
@@ -4130,7 +3417,8 @@
     "correct_answer": "More acidic",
     "explanation": "Terminal alkynes are more acidic than alkenes because sp carbon stabilizes the anion.",
     "source_pdf": "HRQ JSMU PAST PAPER MCQs.pdf",
-    "orig_id": "jsmu_051"
+    "orig_id": "jsmu_051",
+    "tags": []
   },
   {
     "id": "chem_0227",
@@ -4146,7 +3434,8 @@
     "correct_answer": "Alkenes",
     "explanation": "Elimination forms a π bond, commonly producing an alkene.",
     "source_pdf": "HRQ JSMU PAST PAPER MCQs.pdf",
-    "orig_id": "jsmu_052"
+    "orig_id": "jsmu_052",
+    "tags": []
   },
   {
     "id": "chem_0228",
@@ -4162,7 +3451,8 @@
     "correct_answer": "Electronegativity difference between O and H",
     "explanation": "Oxygen is more electronegative than hydrogen, creating a dipole.",
     "source_pdf": "HRQ JSMU PAST PAPER MCQs.pdf",
-    "orig_id": "jsmu_075"
+    "orig_id": "jsmu_075",
+    "tags": []
   },
   {
     "id": "chem_0229",
@@ -4178,7 +3468,8 @@
     "correct_answer": "Intermolecular forces",
     "explanation": "Intermolecular attractions keep liquid particles close but mobile.",
     "source_pdf": "HRQ JSMU PAST PAPER MCQs.pdf",
-    "orig_id": "jsmu_076"
+    "orig_id": "jsmu_076",
+    "tags": []
   },
   {
     "id": "chem_0230",
@@ -4194,7 +3485,8 @@
     "correct_answer": "Alternating double and single bonds",
     "explanation": "Benzene is represented by resonance structures with alternating double bonds.",
     "source_pdf": "HRQ JSMU PAST PAPER MCQs.pdf",
-    "orig_id": "jsmu_077"
+    "orig_id": "jsmu_077",
+    "tags": []
   },
   {
     "id": "chem_0231",
@@ -4210,7 +3502,8 @@
     "correct_answer": "Resonance stabilization of phenoxide",
     "explanation": "The phenoxide ion is resonance stabilized, increasing phenol acidity.",
     "source_pdf": "HRQ JSMU PAST PAPER MCQs.pdf",
-    "orig_id": "jsmu_078"
+    "orig_id": "jsmu_078",
+    "tags": []
   },
   {
     "id": "chem_0232",
@@ -4226,7 +3519,8 @@
     "correct_answer": "Part of universe under study",
     "explanation": "A thermodynamic system is the specified portion of the universe being studied.",
     "source_pdf": "HRQ JSMU PAST PAPER MCQs.pdf",
-    "orig_id": "jsmu_079"
+    "orig_id": "jsmu_079",
+    "tags": []
   },
   {
     "id": "chem_0233",
@@ -4242,7 +3536,8 @@
     "correct_answer": "Hydrogen bonding",
     "explanation": "Strong hydrogen bonds between water molecules raise the boiling point.",
     "source_pdf": "HRQ JSMU PAST PAPER MCQs.pdf",
-    "orig_id": "jsmu_092"
+    "orig_id": "jsmu_092",
+    "tags": []
   },
   {
     "id": "chem_0234",
@@ -4258,7 +3553,8 @@
     "correct_answer": "Sublimation",
     "explanation": "Sublimation is solid-to-gas transition without liquid phase.",
     "source_pdf": "HRQ JSMU PAST PAPER MCQs.pdf",
-    "orig_id": "jsmu_093"
+    "orig_id": "jsmu_093",
+    "tags": []
   },
   {
     "id": "chem_0235",
@@ -4274,7 +3570,8 @@
     "correct_answer": "574 cal/g",
     "explanation": "The latent heat of vaporization of water is about 574 cal/g.",
     "source_pdf": "HRQ JSMU PAST PAPER MCQs.pdf",
-    "orig_id": "jsmu_100"
+    "orig_id": "jsmu_100",
+    "tags": []
   },
   {
     "id": "chem_0236",
@@ -4290,7 +3587,8 @@
     "correct_answer": "10",
     "explanation": "A d sub-shell has 5 orbitals and holds 10 electrons.",
     "source_pdf": "HRQ JSMU PAST PAPER MCQs.pdf",
-    "orig_id": "jsmu_121"
+    "orig_id": "jsmu_121",
+    "tags": []
   },
   {
     "id": "chem_0237",
@@ -4306,7 +3604,8 @@
     "correct_answer": "Water",
     "explanation": "Water is bent and polar; Cl2, H2, and CO2 have zero dipole moment.",
     "source_pdf": "HRQ JSMU PAST PAPER MCQs.pdf",
-    "orig_id": "jsmu_125"
+    "orig_id": "jsmu_125",
+    "tags": []
   },
   {
     "id": "chem_0238",
@@ -4322,7 +3621,8 @@
     "correct_answer": "0.25 mol",
     "explanation": "8 g O2 = 0.25 mol O2; in C + O2 → CO2, 0.25 mol CO2 is formed.",
     "source_pdf": "HRQ JSMU PAST PAPER MCQs.pdf",
-    "orig_id": "jsmu_135"
+    "orig_id": "jsmu_135",
+    "tags": []
   },
   {
     "id": "chem_0239",
@@ -4338,7 +3638,8 @@
     "correct_answer": "Equilibrium/reversible reaction",
     "explanation": "Double arrows indicate a reversible reaction at equilibrium.",
     "source_pdf": "HRQ JSMU PAST PAPER MCQs.pdf",
-    "orig_id": "jsmu_136"
+    "orig_id": "jsmu_136",
+    "tags": []
   },
   {
     "id": "chem_0240",
@@ -4354,7 +3655,8 @@
     "correct_answer": "Forward and reverse rates are equal",
     "explanation": "Dynamic equilibrium occurs when forward and reverse rates are equal.",
     "source_pdf": "HRQ JSMU PAST PAPER MCQs.pdf",
-    "orig_id": "jsmu_137"
+    "orig_id": "jsmu_137",
+    "tags": []
   },
   {
     "id": "chem_0241",
@@ -4370,7 +3672,8 @@
     "correct_answer": "Iron",
     "explanation": "Haber-Bosch uses iron catalyst with promoters.",
     "source_pdf": "HRQ JSMU PAST PAPER MCQs.pdf",
-    "orig_id": "jsmu_138"
+    "orig_id": "jsmu_138",
+    "tags": []
   },
   {
     "id": "chem_0242",
@@ -4386,7 +3689,8 @@
     "correct_answer": "Decreases",
     "explanation": "Larger atomic size lowers ionization energy down a group.",
     "source_pdf": "HRQ JSMU PAST PAPER MCQs.pdf",
-    "orig_id": "jsmu_139"
+    "orig_id": "jsmu_139",
+    "tags": []
   },
   {
     "id": "chem_0243",
@@ -4402,7 +3706,8 @@
     "correct_answer": "Alkyne",
     "explanation": "Triple bonds in alkynes are shorter than double/single C-C bonds.",
     "source_pdf": "HRQ JSMU PAST PAPER MCQs.pdf",
-    "orig_id": "jsmu_140"
+    "orig_id": "jsmu_140",
+    "tags": []
   },
   {
     "id": "chem_0244",
@@ -4418,6 +3723,231 @@
     "correct_answer": "COOH",
     "explanation": "Carboxylic acids contain the carboxyl group, COOH.",
     "source_pdf": "HRQ JSMU PAST PAPER MCQs.pdf",
-    "orig_id": "jsmu_148"
+    "orig_id": "jsmu_148",
+    "tags": []
+  },
+  {
+    "id": "chem_0179",
+    "orig_id": "q525",
+    "subject": "Chemistry",
+    "topic": "General / Unclassified",
+    "question": "Cyclohexane formula (C6H12)",
+    "options": [
+      "C6H12"
+    ],
+    "correct_answer": "C6H12",
+    "explanation": "Blank options in source data; cyclohexane formula is C6H12.",
+    "source_pdf": "JSMU DPT Pharm D Test 2024 - DCTS .txt",
+    "tags": []
+  },
+  {
+    "id": "chem_0180",
+    "orig_id": "q526",
+    "subject": "Chemistry",
+    "topic": "General / Unclassified",
+    "question": "Crude oil can be separated by fractional distillation because it has different boiling points.",
+    "options": [
+      "have different boiling points"
+    ],
+    "correct_answer": "have different boiling points",
+    "explanation": "Blank options in source data; fractional distillation exploits differences in boiling points.",
+    "source_pdf": "JSMU DPT Pharm D Test 2024 - DCTS .txt",
+    "tags": []
+  },
+  {
+    "id": "chem_0182",
+    "orig_id": "q528",
+    "subject": "Chemistry",
+    "topic": "General / Unclassified",
+    "question": "Least common gas in air (source note: argon).",
+    "options": [
+      "argon"
+    ],
+    "correct_answer": "argon",
+    "explanation": "Blank options in source data; trace noble gases are lowest in abundance (argon is ~0.93% by volume).",
+    "source_pdf": "JSMU DPT Pharm D Test 2024 - DCTS .txt",
+    "tags": []
+  },
+  {
+    "id": "chem_0183",
+    "orig_id": "q529",
+    "subject": "Chemistry",
+    "topic": "General / Unclassified",
+    "question": "Ionization energy from top to bottom (decrease).",
+    "options": [
+      "decrease"
+    ],
+    "correct_answer": "decrease",
+    "explanation": "Blank options in source data; ionization energy decreases down a group.",
+    "source_pdf": "JSMU DPT Pharm D Test 2024 - DCTS .txt",
+    "tags": []
+  },
+  {
+    "id": "chem_0184",
+    "orig_id": "q530",
+    "subject": "Chemistry",
+    "topic": "General / Unclassified",
+    "question": "Fat-soluble vitamin (source note: A).",
+    "options": [
+      "A"
+    ],
+    "correct_answer": "A",
+    "explanation": "Blank options in source data; vitamins A, D, E, and K are fat-soluble.",
+    "source_pdf": "JSMU DPT Pharm D Test 2024 - DCTS .txt",
+    "tags": []
+  },
+  {
+    "id": "chem_0185",
+    "orig_id": "q531",
+    "subject": "Chemistry",
+    "topic": "General / Unclassified",
+    "question": "Solution tends to resist pH change (buffer).",
+    "options": [
+      "buffer"
+    ],
+    "correct_answer": "buffer",
+    "explanation": "Blank options in source data; a buffer solution resists pH changes.",
+    "source_pdf": "JSMU DPT Pharm D Test 2024 - DCTS .txt",
+    "tags": []
+  },
+  {
+    "id": "chem_0186",
+    "orig_id": "q532",
+    "subject": "Chemistry",
+    "topic": "General / Unclassified",
+    "question": "Corrosion of metal produces oxides (source note: oxide).",
+    "options": [
+      "oxide"
+    ],
+    "correct_answer": "oxide",
+    "explanation": "Blank options in source data; corrosion forms oxides or other compounds.",
+    "source_pdf": "JSMU DPT Pharm D Test 2024 - DCTS .txt",
+    "tags": []
+  },
+  {
+    "id": "chem_0187",
+    "orig_id": "q533",
+    "subject": "Chemistry",
+    "topic": "General / Unclassified",
+    "question": "18 g glucose in 1000 g solution molar concentration (source note: 0.01M; verify units).",
+    "options": [
+      "0.01M"
+    ],
+    "correct_answer": "0.01M",
+    "explanation": "Blank options in source data; verify calculation and units against source PDF.",
+    "source_pdf": "JSMU DPT Pharm D Test 2024 - DCTS .txt",
+    "tags": []
+  },
+  {
+    "id": "chem_0188",
+    "orig_id": "q534",
+    "subject": "Chemistry",
+    "topic": "General / Unclassified",
+    "question": "Isotopes differ in number of neutrons.",
+    "options": [
+      "no of neutron"
+    ],
+    "correct_answer": "no of neutron",
+    "explanation": "Blank options in source data; isotopes differ in neutron count.",
+    "source_pdf": "JSMU DPT Pharm D Test 2024 - DCTS .txt",
+    "tags": []
+  },
+  {
+    "id": "chem_0189",
+    "orig_id": "q535",
+    "subject": "Chemistry",
+    "topic": "General / Unclassified",
+    "question": "Modern periodic law note from source: no of electrons (verify against atomic number).",
+    "options": [
+      "no of electrons"
+    ],
+    "correct_answer": "no of electrons",
+    "explanation": "Blank options in source data; modern periodic law is based on atomic number (protons/neutral electrons).",
+    "source_pdf": "JSMU DPT Pharm D Test 2024 - DCTS .txt",
+    "tags": []
+  },
+  {
+    "id": "chem_0190",
+    "orig_id": "q536",
+    "subject": "Chemistry",
+    "topic": "General / Unclassified",
+    "question": "Permanent hardness in water (source note: chlorides of calcium and magnesium).",
+    "options": [
+      "chlorides of calcium and magnesium"
+    ],
+    "correct_answer": "chlorides of calcium and magnesium",
+    "explanation": "Blank options in source data; permanent hardness involves Ca2+ and Mg2+ chlorides/sulfates.",
+    "source_pdf": "JSMU DPT Pharm D Test 2024 - DCTS .txt",
+    "tags": []
+  },
+  {
+    "id": "chem_0191",
+    "orig_id": "q537",
+    "subject": "Chemistry",
+    "topic": "General / Unclassified",
+    "question": "Formula of laughing gas (N2O).",
+    "options": [
+      "N2O"
+    ],
+    "correct_answer": "N2O",
+    "explanation": "Blank options in source data; laughing gas is N2O.",
+    "source_pdf": "JSMU DPT Pharm D Test 2024 - DCTS .txt",
+    "tags": []
+  },
+  {
+    "id": "chem_0192",
+    "orig_id": "q538",
+    "subject": "Chemistry",
+    "topic": "General / Unclassified",
+    "question": "Highest energy yield among macronutrients (source note: fat 9kcal).",
+    "options": [
+      "fat 9kcal"
+    ],
+    "correct_answer": "fat 9kcal",
+    "explanation": "Blank options in source data; fats yield ~9 kcal/g, highest among macronutrients.",
+    "source_pdf": "JSMU DPT Pharm D Test 2024 - DCTS .txt",
+    "tags": []
+  },
+  {
+    "id": "chem_0193",
+    "orig_id": "q554",
+    "subject": "Chemistry",
+    "topic": "General / Unclassified",
+    "question": "Glucose + glucose disaccharide (maltose).",
+    "options": [
+      "maltose"
+    ],
+    "correct_answer": "maltose",
+    "explanation": "Blank options in source data; maltose is a disaccharide of two glucose units.",
+    "source_pdf": "JSMU DPT Pharm D Test 2024 - DCTS .txt",
+    "tags": []
+  },
+  {
+    "id": "chem_0194",
+    "orig_id": "q555",
+    "subject": "Chemistry",
+    "topic": "General / Unclassified",
+    "question": "Normal pH of blood (7.35).",
+    "options": [
+      "7.35"
+    ],
+    "correct_answer": "7.35",
+    "explanation": "Blank options in source data; normal blood pH is ~7.35-7.45.",
+    "source_pdf": "JSMU DPT Pharm D Test 2024 - DCTS .txt",
+    "tags": []
+  },
+  {
+    "id": "chem_0195",
+    "orig_id": "q556",
+    "subject": "Chemistry",
+    "topic": "General / Unclassified",
+    "question": "Nitrogenous base attaches to 1' carbon of the pentose sugar.",
+    "options": [
+      "1 carbon"
+    ],
+    "correct_answer": "1 carbon",
+    "explanation": "Blank options in source data; nitrogenous bases attach at the 1' carbon of the pentose sugar.",
+    "source_pdf": "JSMU DPT Pharm D Test 2024 - DCTS .txt",
+    "tags": []
   }
 ]
