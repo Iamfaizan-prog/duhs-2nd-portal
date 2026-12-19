@@ -4,212 +4,287 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>JSMU MCQ Bank — Study Portal</title>
+<script>
+/* apply saved theme before paint (no flash) */
+(function(){try{var p=localStorage.getItem('jsmu_theme_v3')||'auto';var d=p==='dark'||(p==='auto'&&matchMedia('(prefers-color-scheme: dark)').matches);document.documentElement.dataset.theme=d?'dark':'light';}catch(e){}})();
+</script>
 <style>
-  :root{
-    --bg:#f4f6fb; --card:#ffffff; --ink:#1a2332; --muted:#6b7a90;
-    --accent:#2563eb; --accent-2:#1d4ed8; --ok:#16a34a; --bad:#dc2626;
-    --warn:#d97706; --border:#e2e8f0; --chip:#eef2ff;
-  }
-  *{box-sizing:border-box}
-  body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.5}
-  header{background:linear-gradient(135deg,#1e3a8a,#2563eb);color:#fff;padding:18px 24px;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px}
-  header h1{margin:0;font-size:20px;letter-spacing:.3px}
-  header .sub{font-size:12px;opacity:.85;margin-top:2px}
-  .hdr-actions{display:flex;gap:8px;flex-wrap:wrap}
-  .hdr-actions button{background:rgba(255,255,255,.15);color:#fff;border:1px solid rgba(255,255,255,.3);padding:7px 12px;border-radius:8px;cursor:pointer;font-size:13px}
-  .hdr-actions button:hover{background:rgba(255,255,255,.25)}
+:root{
+  --bg:#f2f5f7; --surface:#fff; --surface-2:#f7f9fa; --ink:#12202e; --muted:#5f7183; --line:#dde4ea;
+  --accent:#0b8f7e; --accent-ink:#fff; --accent-soft:#e0f4f0;
+  --ok:#14804a; --ok-bg:#e6f6ec; --bad:#c62f3b; --bad-bg:#fdecee; --warn:#b7791f; --warn-bg:#fff6df;
+  --shadow:0 1px 2px rgba(18,32,46,.05),0 6px 20px -12px rgba(18,32,46,.18);
+  --sans:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  --serif:ui-serif,"Iowan Old Style","Palatino Linotype",Georgia,serif;
+}
+[data-theme=dark]{
+  --bg:#0d1319; --surface:#151d26; --surface-2:#1a242f; --ink:#e6edf3; --muted:#8c9db0; --line:#27333f;
+  --accent:#2dd4bf; --accent-ink:#06211d; --accent-soft:#12312e;
+  --ok:#4ade80; --ok-bg:#12301f; --bad:#f87171; --bad-bg:#3a1a1d; --warn:#fbbf24; --warn-bg:#35280d;
+  --shadow:0 1px 2px rgba(0,0,0,.3);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:var(--sans);background:var(--bg);color:var(--ink);line-height:1.55;-webkit-font-smoothing:antialiased;transition:background .2s,color .2s}
+button,input,select{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 
-  nav.tabs{display:flex;gap:4px;padding:10px 24px;background:#fff;border-bottom:1px solid var(--border);position:sticky;top:0;z-index:20;overflow-x:auto}
-  nav.tabs button{background:transparent;border:none;padding:9px 16px;border-radius:8px;cursor:pointer;font-size:14px;color:var(--muted);white-space:nowrap;font-weight:500}
-  nav.tabs button.active{background:var(--chip);color:var(--accent-2)}
-  nav.tabs button:hover:not(.active){background:#f1f5f9}
+/* header + nav */
+header{display:flex;align-items:center;gap:12px;padding:14px 20px;max-width:1040px;margin:0 auto}
+.logo{width:38px;height:38px;border-radius:10px;background:var(--accent);color:var(--accent-ink);display:grid;place-items:center;font-weight:800;font-size:15px;flex:none}
+header h1{margin:0;font-size:17px;font-weight:700;letter-spacing:-.2px}
+header .sub{font-size:12px;color:var(--muted)}
+.hdr-actions{margin-left:auto;display:flex;gap:6px}
+.icon-btn{border:1px solid var(--line);background:var(--surface);border-radius:10px;height:36px;min-width:36px;padding:0 10px;cursor:pointer;font-size:13px;color:var(--muted)}
+.icon-btn:hover{color:var(--ink);border-color:var(--muted)}
+nav.tabs{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav.tabs .in{max-width:1040px;margin:0 auto;padding:8px 20px;display:flex;gap:4px;overflow-x:auto}
+nav.tabs button{background:none;border:0;padding:8px 14px;border-radius:9px;cursor:pointer;color:var(--muted);font-weight:600;font-size:14px;white-space:nowrap}
+nav.tabs button:hover{color:var(--ink)}
+nav.tabs button.active{background:var(--accent-soft);color:var(--accent)}
+.pill{background:var(--accent);color:var(--accent-ink);border-radius:20px;font-size:11px;padding:1px 7px;margin-left:4px}
+main{max-width:1040px;margin:0 auto;padding:20px 20px 90px}
+.tab{display:none}.tab.active{display:block}
 
-  main{max-width:1100px;margin:0 auto;padding:20px 24px 80px}
-  .tab{display:none}
-  .tab.active{display:block}
+/* controls */
+.card{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:18px;box-shadow:var(--shadow)}
+.toolbar{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-bottom:12px}
+select,input[type=text],input[type=number]{padding:9px 12px;border:1px solid var(--line);border-radius:10px;background:var(--surface);font-size:14px;max-width:100%}
+input[type=text]{flex:1;min-width:180px}
+.chk{display:inline-flex;align-items:center;gap:6px;font-size:13px;color:var(--muted);cursor:pointer;user-select:none}
+.chk input{accent-color:var(--accent);width:16px;height:16px}
+.btn{background:var(--accent);color:var(--accent-ink);border:0;padding:9px 16px;border-radius:10px;cursor:pointer;font-weight:600;font-size:14px}
+.btn:hover{filter:brightness(1.08)}
+.btn.ghost{background:var(--surface);color:var(--ink);border:1px solid var(--line)}
+.btn.ghost:hover{background:var(--surface-2);filter:none}
+.btn.danger{color:var(--bad)}
+.btn:disabled{opacity:.45;cursor:not-allowed}
+.meta{font-size:13px;color:var(--muted);margin:0 0 12px}
 
-  .card{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:16px;margin-bottom:14px;box-shadow:0 1px 2px rgba(0,0,0,.03)}
+/* question card */
+.q-card{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:18px;margin-bottom:12px;box-shadow:var(--shadow)}
+.q-head{display:flex;align-items:center;gap:6px;flex-wrap:wrap;margin-bottom:12px}
+.badge{font-size:12px;padding:2px 9px;border-radius:20px;font-weight:600;background:var(--surface-2);border:1px solid var(--line);color:var(--muted)}
+.badge.subj{background:var(--accent-soft);border-color:transparent;color:var(--accent)}
+.q-id{font-size:11px;color:var(--muted);opacity:.7}
+.btn-flag{margin-left:auto;background:none;border:1px solid var(--line);border-radius:10px;width:34px;height:34px;font-size:17px;cursor:pointer;color:var(--muted)}
+.btn-flag.on{color:var(--warn);border-color:var(--warn);background:var(--warn-bg)}
+.q-text{font-family:var(--serif);font-size:18px;line-height:1.5;margin:0 0 14px;font-weight:600}
+.opt-list{list-style:none;padding:0;margin:0;display:grid;gap:8px}
+.opt{display:flex;gap:10px;align-items:center;padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:var(--surface-2);font-size:15px}
+.opt .letter{width:24px;height:24px;border-radius:7px;background:var(--surface);border:1px solid var(--line);display:grid;place-items:center;font-size:12px;font-weight:700;color:var(--muted);flex:none}
+.opt.clickable{cursor:pointer}
+.opt.clickable:hover{border-color:var(--accent)}
+.opt.selected{border-color:var(--accent);background:var(--accent-soft)}
+.opt.selected .letter{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}
+.opt.correct{border-color:var(--ok);background:var(--ok-bg)}
+.opt.correct .letter{background:var(--ok);color:var(--surface);border-color:var(--ok)}
+.opt.wrong{border-color:var(--bad);background:var(--bad-bg)}
+.opt.wrong .letter{background:var(--bad);color:var(--surface);border-color:var(--bad)}
+.opt .tick{margin-left:auto;font-weight:700}
+.opt.correct .tick{color:var(--ok)}.opt.wrong .tick{color:var(--bad)}
+.q-explain{margin-top:12px;padding:12px 14px;background:var(--surface-2);border-left:3px solid var(--accent);border-radius:8px;font-size:14px}
+.q-prev{font-size:12px;color:var(--muted);margin-top:10px}
+.empty{text-align:center;padding:48px 16px;color:var(--muted)}
 
-  .toolbar{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-bottom:14px}
-  .toolbar select,.toolbar input[type=text]{padding:8px 10px;border:1px solid var(--border);border-radius:8px;font-size:14px;background:#fff;color:var(--ink)}
-  .toolbar input[type=text]{flex:1;min-width:160px}
-  .toolbar label{font-size:13px;color:var(--muted);display:flex;align-items:center;gap:5px;cursor:pointer}
-  .btn{background:var(--accent);color:#fff;border:none;padding:9px 16px;border-radius:8px;cursor:pointer;font-size:14px;font-weight:500}
-  .btn:hover{background:var(--accent-2)}
-  .btn.ghost{background:#fff;color:var(--ink);border:1px solid var(--border)}
-  .btn.ghost:hover{background:#f8fafc}
-  .btn.danger{background:var(--bad)}
-  .btn:disabled{opacity:.5;cursor:not-allowed}
+/* test */
+.setup-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px;margin-bottom:14px}
+.setup-grid label{font-size:12px;color:var(--muted);display:grid;gap:4px}
+.setup-grid select,.setup-grid input[type=number]{width:100%}
+.banner{background:var(--warn-bg);border:1px solid var(--warn);color:var(--ink);padding:10px 14px;border-radius:10px;font-size:13px;margin-top:12px;display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.test-layout{display:grid;grid-template-columns:1fr 220px;gap:14px;align-items:start}
+.test-top{display:flex;justify-content:space-between;font-size:13px;color:var(--muted);margin-bottom:8px;gap:8px;flex-wrap:wrap}
+.progress{height:6px;background:var(--line);border-radius:4px;overflow:hidden;margin-bottom:16px}
+.progress>div{height:100%;background:var(--accent);transition:width .25s}
+.test-nav{display:flex;gap:8px;margin-top:16px;flex-wrap:wrap;align-items:center}
+.spacer{flex:1}
+.palette{position:sticky;top:64px}
+.palette h4{margin:0 0 10px;font-size:13px;color:var(--muted);font-weight:600}
+.pal-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:6px}
+.pal-grid button{aspect-ratio:1;border-radius:8px;border:1px solid var(--line);background:var(--surface-2);cursor:pointer;font-size:12px;font-weight:600;color:var(--muted);position:relative;padding:0}
+.pal-grid button.ans{background:var(--accent-soft);color:var(--accent);border-color:var(--accent)}
+.pal-grid button.ok{background:var(--ok-bg);color:var(--ok);border-color:var(--ok)}
+.pal-grid button.bad{background:var(--bad-bg);color:var(--bad);border-color:var(--bad)}
+.pal-grid button.cur{outline:2px solid var(--ink);outline-offset:1px}
+.pal-grid button.fl::after{content:"";position:absolute;top:3px;right:3px;width:6px;height:6px;border-radius:50%;background:var(--warn)}
+.kbd{font-size:11px;color:var(--muted);margin-top:12px;line-height:1.7}
+kbd{border:1px solid var(--line);border-bottom-width:2px;border-radius:5px;padding:0 5px;font-size:11px;background:var(--surface-2)}
+.result-hero{text-align:center;padding:12px 0 18px}
+.score{font-size:56px;font-weight:800;line-height:1;color:var(--accent);letter-spacing:-2px}
+.result-hero .label{color:var(--muted);margin-top:8px;font-size:14px}
+.review-item{border-top:1px solid var(--line);padding:14px 0}
+.review-item .rq{font-family:var(--serif);font-weight:600;margin-bottom:6px}
+.ra{font-size:14px;margin:2px 0}.ra.ok{color:var(--ok)}.ra.bad{color:var(--bad)}.ra.mu{color:var(--muted)}
 
-  .q-card{background:#fff;border:1px solid var(--border);border-radius:12px;padding:16px;margin-bottom:12px}
-  .q-head{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:10px}
-  .badge{font-size:11px;padding:3px 8px;border-radius:20px;font-weight:600}
-  .badge.subj{background:#dbeafe;color:#1e40af}
-  .badge.topic{background:#dcfce7;color:#166534}
-  .q-id{font-size:11px;color:var(--muted);font-family:monospace}
-  .q-actions{margin-left:auto;display:flex;gap:6px}
-  .btn-flag{background:transparent;border:1px solid var(--border);border-radius:8px;width:34px;height:34px;font-size:18px;cursor:pointer;color:#94a3b8;line-height:1}
-  .btn-flag.on{color:var(--warn);border-color:var(--warn);background:#fffbeb}
-  .btn-flag:hover{background:#f8fafc}
+/* stats */
+.stat-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin-bottom:14px}
+.stat{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+.stat .num{font-size:28px;font-weight:800;letter-spacing:-.5px;line-height:1.1}
+.stat .lbl{font-size:13px;color:var(--muted)}
+.srow{padding:10px 0;border-top:1px solid var(--line);font-size:14px}
+.srow:first-child{border-top:0}
+.srow .top{display:flex;justify-content:space-between;gap:8px;margin-bottom:6px}
+.bar{height:6px;background:var(--line);border-radius:4px;overflow:hidden}
+.bar>div{height:100%;background:var(--accent)}
 
-  .q-text{font-weight:600;margin:0 0 12px;font-size:15px}
-  .opt-list{list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:6px}
-  .opt{padding:8px 12px;border:1px solid var(--border);border-radius:8px;font-size:14px;display:flex;align-items:center;gap:8px;background:#fafbfc}
-  .opt .letter{font-weight:700;color:var(--muted);min-width:18px}
-  .opt.correct{background:#f0fdf4;border-color:var(--ok);color:#166534}
-  .opt.correct .tick{color:var(--ok);font-weight:700;margin-left:auto}
-  .opt.selected{background:#eff6ff;border-color:var(--accent)}
-  .opt.wrong{background:#fef2f2;border-color:var(--bad)}
-  .opt.clickable{cursor:pointer;transition:.12s}
-  .opt.clickable:hover{background:#f1f5f9;border-color:#cbd5e1}
-  .q-explain{margin-top:10px;padding:10px 12px;background:#f8fafc;border-left:3px solid var(--accent);border-radius:6px;font-size:13px;color:#334155}
-  .empty{text-align:center;padding:40px;color:var(--muted)}
+#toast{position:fixed;bottom:20px;left:50%;transform:translateX(-50%) translateY(20px);background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:10px;font-size:13px;opacity:0;pointer-events:none;transition:.2s;z-index:50}
+#toast.show{opacity:1;transform:translateX(-50%)}
 
-  /* Test mode */
-  #test-setup .row{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:12px}
-  #test-setup select,#test-setup input{padding:8px 10px;border:1px solid var(--border);border-radius:8px;font-size:14px}
-  .progress{height:8px;background:#e2e8f0;border-radius:4px;overflow:hidden;margin-bottom:14px}
-  .progress > div{height:100%;background:var(--accent);transition:width .25s}
-  .test-meta{display:flex;justify-content:space-between;font-size:13px;color:var(--muted);margin-bottom:8px;flex-wrap:wrap;gap:6px}
-  .test-nav{display:flex;gap:8px;margin-top:14px;flex-wrap:wrap;align-items:center}
-  .test-nav .spacer{flex:1}
-
-  .result-card{text-align:center;padding:28px}
-  .result-card .score{font-size:48px;font-weight:800;color:var(--accent-2);line-height:1}
-  .result-card .label{color:var(--muted);font-size:14px;margin-top:6px}
-  .review-item{border-bottom:1px solid var(--border);padding:12px 0}
-  .review-item:last-child{border-bottom:none}
-  .review-item .rq{font-weight:600;margin-bottom:6px}
-  .review-item .ra{font-size:13px;margin:3px 0}
-  .ra.bad{color:var(--bad)} .ra.ok{color:var(--ok)}
-
-  /* Stats */
-  .stat-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:12px;margin-bottom:16px}
-  .stat{background:#fff;border:1px solid var(--border);border-radius:12px;padding:16px}
-  .stat .num{font-size:28px;font-weight:800;color:var(--accent-2);line-height:1}
-  .stat .lbl{font-size:12px;color:var(--muted);margin-top:4px;text-transform:uppercase;letter-spacing:.5px}
-  .subj-row{display:flex;justify-content:space-between;padding:8px 0;border-bottom:1px solid var(--border);font-size:14px}
-  .subj-row:last-child{border-bottom:none}
-
-  .banner{background:#fffbeb;border:1px solid #fde68a;color:#92400e;padding:10px 14px;border-radius:8px;font-size:13px;margin-bottom:14px}
-
-  @media (max-width:600px){
-    main{padding:14px 12px 80px}
-    header{padding:14px 16px}
-    nav.tabs{padding:8px 12px}
-  }
-  @media print{
-    header,nav.tabs,.toolbar,.test-nav,.q-actions,.btn{display:none !important}
-    body{background:#fff}
-    .q-card{break-inside:avoid;box-shadow:none}
-  }
+@media (max-width:760px){
+  .test-layout{grid-template-columns:1fr}
+  .palette{position:static;order:-1}
+  .pal-grid{grid-template-columns:repeat(10,1fr)}
+  .kbd{display:none}
+  header,main{padding-left:14px;padding-right:14px}
+  header .sub{display:none}
+  .q-text{font-size:17px}
+}
+@media print{
+  header,nav.tabs,.toolbar,.test-nav,.btn,.btn-flag,#toast,.palette{display:none!important}
+  body{background:#fff;color:#000}.q-card,.card{box-shadow:none;break-inside:avoid}
+}
 </style>
 </head>
 <body>
 
 <header>
+  <div class="logo">MCQ</div>
   <div>
-    <h1>JSMU MCQ Bank — Study Portal</h1>
-    <div class="sub">HRQ Academy · Practice · Test · Flag · Print</div>
+    <h1>JSMU MCQ Bank</h1>
+    <div class="sub">HRQ Academy study portal</div>
   </div>
   <div class="hdr-actions">
-    <button id="btn-reset">Reset Progress</button>
+    <button class="icon-btn" id="btn-theme" title="Switch theme">Auto</button>
+    <button class="icon-btn" id="btn-reset" title="Clear flags, test progress and stats">Reset</button>
   </div>
 </header>
 
-<nav class="tabs">
-  <button data-tab="browse" class="active">📚 Browse</button>
-  <button data-tab="test">📝 Test Mode</button>
-  <button data-tab="flagged">★ Flagged (<span id="flag-count">0</span>)</button>
-  <button data-tab="stats">📊 Stats</button>
-</nav>
+<nav class="tabs"><div class="in">
+  <button data-tab="browse" class="active">Browse</button>
+  <button data-tab="test">Test</button>
+  <button data-tab="flagged">Flagged<span class="pill" id="flag-count">0</span></button>
+  <button data-tab="stats">Progress</button>
+</div></nav>
 
 <main>
 
-<!-- ===================== BROWSE ===================== -->
+<!-- BROWSE -->
 <section id="tab-browse" class="tab active">
   <div class="toolbar">
     <select id="browse-subject"></select>
     <select id="browse-topic"></select>
-    <input type="text" id="browse-search" placeholder="Search question, option, topic...">
-    <label><input type="checkbox" id="browse-reveal"> Reveal all answers</label>
-    <button class="btn ghost" id="browse-print-flagged">🖨️ Print flagged</button>
+    <input type="text" id="browse-search" placeholder="Search questions, options or topics" aria-label="Search">
   </div>
-  <div class="banner">Showing <b id="browse-count">0</b> questions. Click ☆ to flag a question for later review.</div>
+  <div class="toolbar">
+    <label class="chk"><input type="checkbox" id="browse-reveal"> Show all answers</label>
+    <label class="chk"><input type="checkbox" id="browse-unseen"> Hide answered</label>
+    <span class="spacer"></span>
+    <button class="btn ghost" id="browse-print-flagged">Print flagged</button>
+  </div>
+  <p class="meta"><b id="browse-count">0</b> questions. Tap an option to check yourself, or star a question to review later.</p>
   <div id="browse-list"></div>
+  <div style="text-align:center"><button class="btn ghost" id="browse-more" style="display:none">Show more</button></div>
 </section>
 
-<!-- ===================== TEST MODE ===================== -->
+<!-- TEST -->
 <section id="tab-test" class="tab">
   <div id="test-setup" class="card">
-    <h3 style="margin-top:0">Start a Test</h3>
-    <div class="row">
-      <select id="test-subject"><option value="">All Subjects</option></select>
-      <select id="test-topic"><option value="">All Topics</option></select>
-      <input type="number" id="test-count" min="1" value="20" style="width:110px" title="Number of questions">
-      <label style="display:flex;align-items:center;gap:6px;font-size:13px"><input type="checkbox" id="test-shuffle"> Shuffle questions</label>
-      <button class="btn" id="test-start">Start Test</button>
+    <h3 style="margin:0 0 14px">Start a test</h3>
+    <div class="setup-grid">
+      <label>Subject<select id="test-subject"><option value="">All subjects</option></select></label>
+      <label>Topic<select id="test-topic"><option value="">All topics</option></select></label>
+      <label>Questions from
+        <select id="test-source">
+          <option value="all">Whole bank</option>
+          <option value="flagged">Flagged only</option>
+          <option value="weak">Ones I got wrong</option>
+          <option value="new">Not attempted yet</option>
+        </select>
+      </label>
+      <label>How many<input type="number" id="test-count" min="1" value="20"></label>
+    </div>
+    <div class="toolbar" style="margin:0">
+      <label class="chk"><input type="checkbox" id="test-shuffle" checked> Shuffle questions</label>
+      <span class="spacer"></span>
+      <button class="btn" id="test-start">Start test</button>
     </div>
     <div id="test-resume" class="banner" style="display:none">
-      A previous test is in progress. <button class="btn ghost" id="test-resume-btn" style="padding:4px 10px;font-size:12px">Resume</button>
-      <button class="btn ghost" id="test-discard-btn" style="padding:4px 10px;font-size:12px">Discard</button>
+      <span>You have a test in progress.</span>
+      <button class="btn" id="test-resume-btn" style="padding:5px 12px;font-size:13px">Resume</button>
+      <button class="btn ghost" id="test-discard-btn" style="padding:5px 12px;font-size:13px">Discard</button>
     </div>
   </div>
 
-  <div id="test-run" class="card" style="display:none">
-    <div class="test-meta">
-      <span id="test-position">Q 1 / 20</span>
-      <span id="test-score-so-far"></span>
-    </div>
-    <div class="progress"><div id="test-progress-bar" style="width:0%"></div></div>
-    <div id="test-question"></div>
-    <div class="test-nav">
-      <button class="btn ghost" id="test-prev">← Previous</button>
-      <button class="btn ghost" id="test-check">Check answer</button>
-      <button class="btn ghost" id="test-next">Next →</button>
-      <button class="btn ghost" id="test-finish">Finish</button>
-      <div class="spacer"></div>
-      <button class="btn ghost" id="test-quit" style="color:var(--bad)">Quit test</button>
+  <div id="test-run" style="display:none">
+    <div class="test-layout">
+      <div class="card">
+        <div class="test-top"><span id="test-position"></span><span id="test-score-so-far"></span><span id="test-timer">0:00</span></div>
+        <div class="progress"><div id="test-progress-bar" style="width:0%"></div></div>
+        <div id="test-question"></div>
+        <div class="test-nav">
+          <button class="btn ghost" id="test-prev">Previous</button>
+          <button class="btn" id="test-check">Check answer</button>
+          <button class="btn ghost" id="test-next">Next</button>
+          <span class="spacer"></span>
+          <button class="btn ghost" id="test-finish">Finish</button>
+          <button class="btn ghost danger" id="test-quit">Quit</button>
+        </div>
+      </div>
+      <aside class="card palette">
+        <h4>Questions</h4>
+        <div class="pal-grid" id="test-palette"></div>
+        <div class="kbd"><kbd>A</kbd>–<kbd>D</kbd> or <kbd>1</kbd>–<kbd>4</kbd> choose<br><kbd>Enter</kbd> check, then next<br><kbd>←</kbd> <kbd>→</kbd> move · <kbd>F</kbd> flag</div>
+      </aside>
     </div>
   </div>
 
   <div id="test-result" class="card" style="display:none">
-    <div class="result-card">
+    <div class="result-hero">
       <div class="score" id="result-score">0%</div>
-      <div class="label" id="result-label">Your score</div>
+      <div class="label" id="result-label"></div>
     </div>
-    <div id="result-review" style="margin-top:16px"></div>
-    <div style="text-align:center;margin-top:16px">
-      <button class="btn" id="result-again">Take Another Test</button>
-      <button class="btn ghost" id="result-print">🖨️ Print results</button>
+    <div class="toolbar" style="justify-content:center">
+      <button class="btn" id="result-again">New test</button>
+      <button class="btn ghost" id="result-retry">Retry mistakes</button>
+      <button class="btn ghost" id="result-flagwrong">Flag mistakes</button>
+      <button class="btn ghost" id="result-print">Print</button>
+      <label class="chk"><input type="checkbox" id="result-wrongonly"> Mistakes only</label>
     </div>
+    <div id="result-review"></div>
   </div>
 </section>
 
-<!-- ===================== FLAGGED ===================== -->
+<!-- FLAGGED -->
 <section id="tab-flagged" class="tab">
   <div class="toolbar">
-    <button class="btn ghost" id="flagged-print">🖨️ Print flagged</button>
-    <button class="btn danger ghost" id="flagged-clear">Clear all flags</button>
+    <button class="btn ghost" id="flagged-test">Test me on these</button>
+    <button class="btn ghost" id="flagged-print">Print</button>
+    <button class="btn ghost danger" id="flagged-clear">Clear all flags</button>
   </div>
   <div id="flagged-list"></div>
 </section>
 
-<!-- ===================== STATS ===================== -->
+<!-- STATS -->
 <section id="tab-stats" class="tab">
   <div class="stat-grid">
-    <div class="stat"><div class="num" id="stat-total">0</div><div class="lbl">Total Questions</div></div>
+    <div class="stat"><div class="num" id="stat-total">0</div><div class="lbl">Questions in bank</div></div>
+    <div class="stat"><div class="num" id="stat-attempted">0</div><div class="lbl">Attempted</div></div>
+    <div class="stat"><div class="num" id="stat-acc">–</div><div class="lbl">Overall accuracy</div></div>
+    <div class="stat"><div class="num" id="stat-weak">0</div><div class="lbl">To revisit</div></div>
     <div class="stat"><div class="num" id="stat-flagged">0</div><div class="lbl">Flagged</div></div>
-    <div class="stat"><div class="num" id="stat-subjects">0</div><div class="lbl">Subjects</div></div>
-    <div class="stat"><div class="num" id="stat-topics">0</div><div class="lbl">Topics</div></div>
   </div>
   <div class="card">
-    <h3 style="margin-top:0">Questions by Subject</h3>
+    <div class="toolbar" style="margin-bottom:6px">
+      <h3 style="margin:0">By subject</h3><span class="spacer"></span>
+      <button class="btn" id="stats-weak-test">Practise my mistakes</button>
+    </div>
     <div id="stat-by-subject"></div>
   </div>
 </section>
 
 </main>
+<div id="toast" role="status"></div>
 
 <!-- =====================================================================
      ============ DB SECTION — EDIT THIS TO ADD/REMOVE MCQs ============
@@ -241,7 +316,7 @@
    NOTE: requires serving over http(s) — fetch() is blocked on file://.
    ===================================================================== */
 const DB_CONFIG = {
-  enableCrossFile: true,   // <-- OFF for now (per request)
+  enableCrossFile: true,
   folder: 'data/',
   manifest: 'manifest.json'
 };
@@ -250,20 +325,29 @@ const DB_CONFIG = {
 const LS = {
   flags: 'jsmu_flags_v3',
   test:  'jsmu_test_v3',
-  prefs: 'jsmu_prefs_v3'
+  prefs: 'jsmu_prefs_v3',
+  stats: 'jsmu_stats_v3',   // new: per-question attempts
+  theme: 'jsmu_theme_v3'    // new: auto | light | dark
 };
 let ALL_QUESTIONS = [];
+const PAGE = 30;
 const state = {
   flags: new Set(),
-  prefs: { revealAll: false },
+  prefs: { revealAll: false, hideAnswered: false },
+  stats: {},               // id -> {a:attempts, c:correct, l:lastCorrect(1/0)}
+  picked: {},              // browse practice picks (this session)
+  theme: 'auto',
   test: null,
+  limit: PAGE,
   browseFilter: { subject:'', topic:'', search:'' }
 };
 
 /* ============================ BOOT ============================ */
 async function boot() {
   loadPersisted();
-  const base = JSON.parse(document.getElementById('mcq-db').textContent);
+  applyTheme();
+  let base = [];
+  try { base = JSON.parse(document.getElementById('mcq-db').textContent); } catch(e){ console.warn('mcq-db parse error', e); }
   const extra = await loadExtraQuestions();
   ALL_QUESTIONS = base.concat(extra);
   wireUI();
@@ -271,8 +355,8 @@ async function boot() {
   renderBrowse();
   renderTestSetup();
   renderStats();
-  // if a test was in progress, offer resume
   if (state.test && state.test.active) showResumeBanner();
+  setInterval(tickTimer, 1000);
 }
 async function loadExtraQuestions() {
   if (!DB_CONFIG.enableCrossFile) return [];
@@ -293,27 +377,54 @@ async function loadExtraQuestions() {
 }
 
 /* ============================ PERSISTENCE ============================ */
+const jget=(k,d)=>{try{const v=JSON.parse(localStorage.getItem(k));return v==null?d:v}catch(e){return d}};
+const jset=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}};
 function loadPersisted() {
-  try { state.flags = new Set(JSON.parse(localStorage.getItem(LS.flags)||'[]')); } catch(e){}
-  try { state.prefs = Object.assign({revealAll:false}, JSON.parse(localStorage.getItem(LS.prefs)||'{}')); } catch(e){}
-  try { state.test  = JSON.parse(localStorage.getItem(LS.test)||'null'); } catch(e){}
+  state.flags = new Set(jget(LS.flags, []));
+  state.prefs = Object.assign({revealAll:false, hideAnswered:false}, jget(LS.prefs, {}));
+  state.stats = jget(LS.stats, {});
+  state.test  = jget(LS.test, null);
+  try { state.theme = localStorage.getItem(LS.theme) || 'auto'; } catch(e){}
 }
-function saveFlags(){ localStorage.setItem(LS.flags, JSON.stringify([...state.flags])); }
-function savePrefs(){ localStorage.setItem(LS.prefs, JSON.stringify(state.prefs)); }
-function saveTest(){ localStorage.setItem(LS.test, JSON.stringify(state.test)); }
-function clearTest(){ state.test = null; localStorage.removeItem(LS.test); }
+const saveFlags = ()=>jset(LS.flags,[...state.flags]);
+const savePrefs = ()=>jset(LS.prefs,state.prefs);
+const saveStats = ()=>jset(LS.stats,state.stats);
+const saveTest  = ()=>jset(LS.test,state.test);
+function clearTest(){ state.test = null; try{localStorage.removeItem(LS.test)}catch(e){} }
 
 /* ============================ HELPERS ============================ */
 const $  = (s,r=document)=>r.querySelector(s);
 const $$ = (s,r=document)=>[...r.querySelectorAll(s)];
 const esc = s => String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const subjects = ()=>[...new Set(ALL_QUESTIONS.map(q=>q.subject))];
-const topicsOf = subj => {
-  const arr = ALL_QUESTIONS.filter(q=>!subj || q.subject===subj).map(q=>q.topic);
-  return [...new Set(arr)];
-};
+const topicsOf = subj => [...new Set(ALL_QUESTIONS.filter(q=>!subj||q.subject===subj).map(q=>q.topic))];
 const findQ = id => ALL_QUESTIONS.find(q=>q.id===id);
+const activeTab = ()=>$('nav.tabs button.active').dataset.tab;
+const isRight = (q,i)=> i!==undefined && q.options[i]===q.correct_answer;
+const fmtTime = ms=>{const s=Math.floor(ms/1000);return Math.floor(s/60)+':'+String(s%60).padStart(2,'0')};
 function shuffle(a){ for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]];} return a; }
+let toastT;
+function toast(msg){ const t=$('#toast'); t.textContent=msg; t.classList.add('show'); clearTimeout(toastT); toastT=setTimeout(()=>t.classList.remove('show'),2200); }
+function record(id, ok){
+  const s = state.stats[id] || {a:0,c:0};
+  state.stats[id] = {a:s.a+1, c:s.c+(ok?1:0), l:ok?1:0};
+  saveStats();
+}
+const isWeak = id => state.stats[id] && state.stats[id].l===0;
+const isNew  = id => !state.stats[id];
+
+/* ============================ THEME ============================ */
+const THEME_LABEL = {auto:'Auto', light:'Light', dark:'Dark'};
+function applyTheme(){
+  const dark = state.theme==='dark' || (state.theme==='auto' && matchMedia('(prefers-color-scheme: dark)').matches);
+  document.documentElement.dataset.theme = dark ? 'dark' : 'light';
+  const b = $('#btn-theme'); if (b) b.textContent = THEME_LABEL[state.theme];
+}
+function cycleTheme(){
+  state.theme = {auto:'light', light:'dark', dark:'auto'}[state.theme];
+  try{localStorage.setItem(LS.theme, state.theme)}catch(e){}
+  applyTheme();
+}
 
 /* ============================ TABS ============================ */
 function switchTab(name){
@@ -323,295 +434,295 @@ function switchTab(name){
   if (name==='test')   renderTest();
   if (name==='flagged')renderFlagged();
   if (name==='stats')  renderStats();
+  window.scrollTo({top:0});
 }
 
 /* ============================ FLAGS ============================ */
 function toggleFlag(id){
-  if (state.flags.has(id)) state.flags.delete(id); else state.flags.add(id);
+  const on = !state.flags.has(id);
+  if (on) state.flags.add(id); else state.flags.delete(id);
   saveFlags();
   renderFlagCount();
-  // re-render whichever tab is active
-  const active = $('nav.tabs button.active').dataset.tab;
-  if (active==='browse')  renderBrowse();
-  if (active==='test')    renderTest();
-  if (active==='flagged') renderFlagged();
-  if (active==='stats')   renderStats();
+  toast(on ? 'Flagged for review' : 'Flag removed');
+  const tab = activeTab();
+  if (tab==='browse'){
+    const card = $(`.q-card[data-id="${CSS.escape(id)}"]`);
+    if (card) card.outerHTML = questionCard(findQ(id));
+  }
+  if (tab==='test')    renderTest();
+  if (tab==='flagged') renderFlagged();
+  if (tab==='stats')   renderStats();
 }
-function renderFlagCount(){ $('#flag-count').textContent = state.flags.size; }
+function renderFlagCount(){ const n=state.flags.size; const el=$('#flag-count'); el.textContent=n; el.style.display=n?'':'none'; }
 
-/* ============================ BROWSE ============================ */
-function renderBrowse(){
-  const f = state.browseFilter;
-  // populate selects
-  const subjSel = $('#browse-subject');
-  subjSel.innerHTML = '<option value="">All Subjects</option>' +
-    subjects().map(s=>`<option value="${esc(s)}">${esc(s)} (${ALL_QUESTIONS.filter(q=>q.subject===s).length})</option>`).join('');
-  subjSel.value = f.subject;
-  const topicSel = $('#browse-topic');
-  topicSel.innerHTML = '<option value="">All Topics</option>' +
-    topicsOf(f.subject).map(t=>`<option value="${esc(t)}">${esc(t)}</option>`).join('');
-  topicSel.value = f.topic;
-
-  const list = ALL_QUESTIONS.filter(q=>{
-    if (f.subject && q.subject!==f.subject) return false;
-    if (f.topic   && q.topic  !==f.topic)   return false;
-    if (f.search){
-      const s = f.search.toLowerCase();
-      const hay = (q.question+' '+q.options.join(' ')+' '+q.topic).toLowerCase();
-      if (!hay.includes(s)) return false;
-    }
-    return true;
-  });
-
-  $('#browse-count').textContent = list.length;
-  $('#browse-reveal').checked = state.prefs.revealAll;
-
-  const box = $('#browse-list');
-  if (!list.length){ box.innerHTML = '<div class="empty">No questions match your filters.</div>'; return; }
-  box.innerHTML = list.map(q=>questionCard(q, 'browse')).join('');
-}
-
-function questionCard(q, mode){
+/* ============================ QUESTION CARD ============================ */
+function questionCard(q){
   const flagged = state.flags.has(q.id);
-  const reveal  = state.prefs.revealAll;
-  const optsHtml = q.options.map((o,i)=>{
-    const letter = String.fromCharCode(65+i);
+  const picked  = state.picked[q.id];
+  const done    = picked !== undefined;
+  const reveal  = state.prefs.revealAll || done;
+  const opts = q.options.map((o,i)=>{
     const isC = o === q.correct_answer;
-    const cls = reveal && isC ? 'opt correct' : 'opt';
-    return `<li class="${cls}"><span class="letter">${letter}.</span> ${esc(o)}${reveal && isC ? ' <span class="tick">✓</span>' : ''}</li>`;
+    let cls = 'opt';
+    if (reveal){ if (isC) cls+=' correct'; else if (done && i===picked) cls+=' wrong'; }
+    else cls += ' clickable';
+    const mark = reveal && isC ? '<span class="tick">✓</span>' : (reveal && done && i===picked ? '<span class="tick">✗</span>' : '');
+    return `<li class="${cls}" ${reveal?'':`data-pick="${i}"`}><span class="letter">${String.fromCharCode(65+i)}</span><span>${esc(o)}</span>${mark}</li>`;
   }).join('');
+  const s = state.stats[q.id];
   return `<div class="q-card" data-id="${esc(q.id)}">
     <div class="q-head">
       <span class="badge subj">${esc(q.subject)}</span>
-      <span class="badge topic">${esc(q.topic)}</span>
+      <span class="badge">${esc(q.topic)}</span>
       <span class="q-id">${esc(q.id)}</span>
-      <div class="q-actions">
-        <button class="btn-flag ${flagged?'on':''}" data-flag="${esc(q.id)}" title="Flag for review">${flagged?'★':'☆'}</button>
-      </div>
+      <button class="btn-flag ${flagged?'on':''}" data-flag="${esc(q.id)}" title="Flag for review" aria-label="Flag question">${flagged?'★':'☆'}</button>
     </div>
     <p class="q-text">${esc(q.question)}</p>
-    <ol class="opt-list">${optsHtml}</ol>
+    <ol class="opt-list">${opts}</ol>
     ${reveal ? `<div class="q-explain"><b>Answer:</b> ${esc(q.correct_answer)}<br><b>Why:</b> ${esc(q.explanation)}</div>` : ''}
+    ${s ? `<div class="q-prev">Attempted ${s.a}× · ${s.c} correct</div>` : ''}
   </div>`;
+}
+function pickBrowse(card, i){
+  const id = card.dataset.id, q = findQ(id);
+  if (!q || state.picked[id]!==undefined || state.prefs.revealAll) return;
+  state.picked[id] = i;
+  record(id, isRight(q,i));
+  card.outerHTML = questionCard(q);
+}
+
+/* ============================ BROWSE ============================ */
+function filteredBrowse(){
+  const f = state.browseFilter, s = f.search.toLowerCase();
+  return ALL_QUESTIONS.filter(q=>{
+    if (f.subject && q.subject!==f.subject) return false;
+    if (f.topic   && q.topic  !==f.topic)   return false;
+    if (state.prefs.hideAnswered && state.stats[q.id]) return false;
+    if (s && !(q.question+' '+q.options.join(' ')+' '+q.topic).toLowerCase().includes(s)) return false;
+    return true;
+  });
+}
+function renderBrowse(){
+  const f = state.browseFilter;
+  const subjSel = $('#browse-subject');
+  subjSel.innerHTML = '<option value="">All subjects</option>' +
+    subjects().map(s=>`<option value="${esc(s)}">${esc(s)} (${ALL_QUESTIONS.filter(q=>q.subject===s).length})</option>`).join('');
+  subjSel.value = f.subject;
+  const topicSel = $('#browse-topic');
+  topicSel.innerHTML = '<option value="">All topics</option>' +
+    topicsOf(f.subject).map(t=>`<option value="${esc(t)}">${esc(t)}</option>`).join('');
+  topicSel.value = f.topic;
+  $('#browse-reveal').checked = state.prefs.revealAll;
+  $('#browse-unseen').checked = state.prefs.hideAnswered;
+
+  const list = filteredBrowse();
+  $('#browse-count').textContent = list.length;
+  const box = $('#browse-list');
+  if (!list.length){
+    box.innerHTML = `<div class="empty">${ALL_QUESTIONS.length ? 'No questions match these filters. Try clearing the search or topic.' : 'The bank is empty. Add questions to the DB section or the data folder.'}</div>`;
+    $('#browse-more').style.display='none'; return;
+  }
+  box.innerHTML = list.slice(0, state.limit).map(questionCard).join('');
+  $('#browse-more').style.display = list.length>state.limit ? '' : 'none';
+  $('#browse-more').textContent = `Show more (${list.length-state.limit} left)`;
 }
 
 /* ============================ TEST MODE ============================ */
 function renderTestSetup(){
   const subjSel = $('#test-subject');
-  subjSel.innerHTML = '<option value="">All Subjects</option>' +
+  subjSel.innerHTML = '<option value="">All subjects</option>' +
     subjects().map(s=>`<option value="${esc(s)}">${esc(s)}</option>`).join('');
   subjSel.onchange = ()=>{
-    const s = subjSel.value;
-    const tSel = $('#test-topic');
-    tSel.innerHTML = '<option value="">All Topics</option>' +
-      topicsOf(s).map(t=>`<option value="${esc(t)}">${esc(t)}</option>`).join('');
+    $('#test-topic').innerHTML = '<option value="">All topics</option>' +
+      topicsOf(subjSel.value).map(t=>`<option value="${esc(t)}">${esc(t)}</option>`).join('');
   };
-  $('#test-topic').innerHTML = '<option value="">All Topics</option>';
+  $('#test-topic').innerHTML = '<option value="">All topics</option>';
 }
 
+function buildTest(ids, config){
+  state.test = { active:true, config, pool:ids, index:0, answers:{}, checked:{}, startedAt:Date.now() };
+  saveTest();
+  $('#test-resume').style.display='none';
+  switchTab('test');
+}
 function startTest(){
-  const subject = $('#test-subject').value;
-  const topic   = $('#test-topic').value;
+  const subject = $('#test-subject').value, topic = $('#test-topic').value;
+  const source  = $('#test-source').value;
   const count   = Math.max(1, parseInt($('#test-count').value||'20',10));
   const doShuffle = $('#test-shuffle').checked;
-
   let pool = ALL_QUESTIONS.filter(q=>{
     if (subject && q.subject!==subject) return false;
     if (topic   && q.topic  !==topic)   return false;
+    if (source==='flagged' && !state.flags.has(q.id)) return false;
+    if (source==='weak'    && !isWeak(q.id)) return false;
+    if (source==='new'     && !isNew(q.id))  return false;
     return true;
   });
-  if (!pool.length){ alert('No questions match this selection.'); return; }
+  if (!pool.length){ toast(source==='all' ? 'No questions match this selection' : 'Nothing in that group yet'); return; }
   if (doShuffle) shuffle(pool);
   pool = pool.slice(0, Math.min(count, pool.length));
-
-  state.test = {
-    active: true,
-    config: { subject, topic, count, shuffle: doShuffle },
-    pool: pool.map(q=>q.id),
-    index: 0,
-    answers: {},   // qid -> optionIndex
-    checked: {},   // qid -> true
-    startedAt: Date.now()
-  };
-  saveTest();
-  renderTest();
+  buildTest(pool.map(q=>q.id), { subject, topic, count, shuffle:doShuffle, source });
 }
-
-function showResumeBanner(){ $('#test-resume').style.display = 'block'; }
+function testFromIds(ids, label){
+  if (!ids.length){ toast('Nothing to practise yet'); return; }
+  buildTest(shuffle(ids.slice()), { subject:'', topic:'', count:ids.length, shuffle:true, source:label });
+}
+function showResumeBanner(){ $('#test-resume').style.display = 'flex'; }
 
 function renderTest(){
   const t = state.test;
-  const setup = $('#test-setup');
-  const run   = $('#test-run');
-  const res   = $('#test-result');
+  const setup=$('#test-setup'), run=$('#test-run'), res=$('#test-result');
+  if (!t || !t.active){ setup.style.display='block'; run.style.display='none'; res.style.display='none'; return; }
+  if (t.finished){ setup.style.display='none'; run.style.display='none'; res.style.display='block'; renderResult(); return; }
+  setup.style.display='none'; run.style.display='block'; res.style.display='none';
 
-  if (!t || !t.active){
-    setup.style.display = 'block';
-    run.style.display   = 'none';
-    res.style.display   = 'none';
-    return;
-  }
-  if (t.finished){
-    setup.style.display = 'none';
-    run.style.display   = 'none';
-    res.style.display   = 'block';
-    renderResult();
-    return;
-  }
-  setup.style.display = 'none';
-  run.style.display   = 'block';
-  res.style.display   = 'none';
+  const qid = t.pool[t.index], q = findQ(qid);
+  if (!q){ t.pool.splice(t.index,1); if(!t.pool.length){clearTest();return renderTest();} t.index=Math.min(t.index,t.pool.length-1); saveTest(); return renderTest(); }
 
-  const qid = t.pool[t.index];
-  const q = findQ(qid);
-  if (!q){ t.index++; saveTest(); return renderTest(); }
+  $('#test-position').textContent = `Question ${t.index+1} of ${t.pool.length}`;
+  const checkedIds = Object.keys(t.checked);
+  const correct = checkedIds.filter(id=>{const qq=findQ(id);return qq&&isRight(qq,t.answers[id])}).length;
+  $('#test-score-so-far').textContent = checkedIds.length ? `${correct}/${checkedIds.length} correct` : '';
+  $('#test-progress-bar').style.width = (Object.keys(t.answers).length/t.pool.length*100)+'%';
+  tickTimer();
 
-  // meta
-  $('#test-position').textContent = `Q ${t.index+1} / ${t.pool.length}`;
-  const checkedCount = Object.keys(t.checked).length;
-  let correct = 0;
-  Object.keys(t.checked).forEach(id=>{
-    const qq = findQ(id); if (!qq) return;
-    const a = t.answers[id];
-    if (a !== undefined && qq.options[a] === qq.correct_answer) correct++;
-  });
-  $('#test-score-so-far').textContent = checkedCount ? `Score so far: ${correct}/${checkedCount}` : '';
-  $('#test-progress-bar').style.width = ((t.index+1)/t.pool.length*100)+'%';
-
-  // question
-  const flagged = state.flags.has(q.id);
-  const chosen  = t.answers[qid];
-  const isChecked = !!t.checked[qid];
-  const optsHtml = q.options.map((o,i)=>{
-    const letter = String.fromCharCode(65+i);
-    let cls = 'opt clickable';
+  const chosen = t.answers[qid], isChecked = !!t.checked[qid], flagged = state.flags.has(qid);
+  const opts = q.options.map((o,i)=>{
+    let cls='opt clickable', mark='';
     if (isChecked){
-      if (o === q.correct_answer) cls += ' correct';
-      else if (chosen === i) cls += ' wrong';
-    } else if (chosen === i) cls += ' selected';
-    return `<li class="${cls}" data-choose="${i}"><span class="letter">${letter}.</span> ${esc(o)}${isChecked && o===q.correct_answer?' <span class="tick">✓</span>':''}</li>`;
+      cls='opt';
+      if (o===q.correct_answer){ cls+=' correct'; mark='<span class="tick">✓</span>'; }
+      else if (chosen===i){ cls+=' wrong'; mark='<span class="tick">✗</span>'; }
+    } else if (chosen===i) cls+=' selected';
+    return `<li class="${cls}" data-choose="${i}"><span class="letter">${String.fromCharCode(65+i)}</span><span>${esc(o)}</span>${mark}</li>`;
   }).join('');
-
   $('#test-question').innerHTML = `
     <div class="q-head">
-      <span class="badge subj">${esc(q.subject)}</span>
-      <span class="badge topic">${esc(q.topic)}</span>
-      <div class="q-actions">
-        <button class="btn-flag ${flagged?'on':''}" data-flag="${esc(q.id)}">${flagged?'★':'☆'}</button>
-      </div>
+      <span class="badge subj">${esc(q.subject)}</span><span class="badge">${esc(q.topic)}</span>
+      <button class="btn-flag ${flagged?'on':''}" data-flag="${esc(q.id)}" aria-label="Flag question">${flagged?'★':'☆'}</button>
     </div>
     <p class="q-text">${esc(q.question)}</p>
-    <ol class="opt-list">${optsHtml}</ol>
-    ${isChecked ? `<div class="q-explain"><b>Answer:</b> ${esc(q.correct_answer)}<br><b>Why:</b> ${esc(q.explanation)}</div>` : ''}
-  `;
+    <ol class="opt-list">${opts}</ol>
+    ${isChecked ? `<div class="q-explain"><b>Answer:</b> ${esc(q.correct_answer)}<br><b>Why:</b> ${esc(q.explanation)}</div>` : ''}`;
 
-  // buttons state
-  $('#test-prev').disabled   = t.index === 0;
-  $('#test-next').disabled   = t.index === t.pool.length-1;
-  $('#test-check').disabled  = isChecked || chosen === undefined;
-  $('#test-check').textContent = isChecked ? 'Checked ✓' : 'Check answer';
+  $('#test-palette').innerHTML = t.pool.map((id,i)=>{
+    const qq=findQ(id); let c='';
+    if (t.checked[id]) c = qq && isRight(qq,t.answers[id]) ? 'ok' : 'bad';
+    else if (t.answers[id]!==undefined) c='ans';
+    if (i===t.index) c+=' cur';
+    if (state.flags.has(id)) c+=' fl';
+    return `<button class="${c}" data-goto="${i}" aria-label="Go to question ${i+1}">${i+1}</button>`;
+  }).join('');
+
+  $('#test-prev').disabled  = t.index===0;
+  $('#test-next').disabled  = t.index===t.pool.length-1;
+  $('#test-check').disabled = isChecked || chosen===undefined;
+  $('#test-check').textContent = isChecked ? 'Checked' : 'Check answer';
 }
-
-function chooseOption(optIdx){
-  const t = state.test; if (!t || !t.active || t.finished) return;
-  const qid = t.pool[t.index];
-  if (t.checked[qid]) return; // locked after check
-  t.answers[qid] = optIdx;
-  saveTest();
-  renderTest();
+function tickTimer(){
+  const t = state.test;
+  if (!t || !t.active || t.finished) return;
+  $('#test-timer').textContent = fmtTime(Date.now()-t.startedAt);
+}
+function chooseOption(i){
+  const t=state.test; if(!t||!t.active||t.finished) return;
+  const qid=t.pool[t.index]; if (t.checked[qid]) return;
+  t.answers[qid]=i; saveTest(); renderTest();
 }
 function checkCurrent(){
-  const t = state.test; if (!t || !t.active) return;
-  const qid = t.pool[t.index];
-  if (t.answers[qid] === undefined) return;
-  t.checked[qid] = true;
-  saveTest();
-  renderTest();
+  const t=state.test; if(!t||!t.active) return;
+  const qid=t.pool[t.index]; if (t.answers[qid]===undefined || t.checked[qid]) return;
+  t.checked[qid]=true;
+  record(qid, isRight(findQ(qid), t.answers[qid]));
+  saveTest(); renderTest();
 }
-function testNav(delta){
-  const t = state.test; if (!t || !t.active) return;
-  t.index = Math.max(0, Math.min(t.pool.length-1, t.index + delta));
-  saveTest();
-  renderTest();
+function testNav(d){
+  const t=state.test; if(!t||!t.active) return;
+  t.index=Math.max(0,Math.min(t.pool.length-1,t.index+d)); saveTest(); renderTest();
 }
 function finishTest(){
-  const t = state.test; if (!t || !t.active) return;
-  if (!confirm('Finish the test and see results?')) return;
-  t.finished = true;
-  saveTest();
-  renderTest();
+  const t=state.test; if(!t||!t.active) return;
+  const left = t.pool.length - Object.keys(t.answers).length;
+  if (!confirm(left ? `${left} question(s) unanswered. Finish anyway?` : 'Finish the test and see results?')) return;
+  // count answered-but-unchecked questions in stats
+  t.pool.forEach(id=>{ if (t.answers[id]!==undefined && !t.checked[id]){ record(id, isRight(findQ(id), t.answers[id])); t.checked[id]=true; } });
+  t.finished=true; t.finishedAt=Date.now(); saveTest(); renderTest();
 }
 function quitTest(){
   if (!confirm('Quit this test? Progress will be lost.')) return;
-  clearTest();
-  $('#test-resume').style.display = 'none';
-  renderTest();
+  clearTest(); $('#test-resume').style.display='none'; renderTest();
+}
+function wrongIds(){
+  const t=state.test; if(!t) return [];
+  return t.pool.filter(id=>{const q=findQ(id);return q && !isRight(q,t.answers[id])});
 }
 function renderResult(){
-  const t = state.test;
-  let correct = 0, answered = 0;
+  const t=state.test;
+  let correct=0, answered=0;
+  const wrongOnly = $('#result-wrongonly').checked;
   const review = t.pool.map(id=>{
-    const q = findQ(id); if (!q) return '';
-    const a = t.answers[id];
-    const isCorrect = a !== undefined && q.options[a] === q.correct_answer;
-    if (a !== undefined) answered++;
-    if (isCorrect) correct++;
+    const q=findQ(id); if(!q) return '';
+    const a=t.answers[id], ok=isRight(q,a);
+    if (a!==undefined) answered++;
+    if (ok) correct++;
+    if (wrongOnly && ok) return '';
     return `<div class="review-item">
       <div class="rq">${esc(q.question)}</div>
-      <div class="ra ${isCorrect?'ok':'bad'}">Your answer: ${a!==undefined?esc(q.options[a]):'<i>Not answered</i>'}</div>
-      <div class="ra ok">Correct answer: ${esc(q.correct_answer)}</div>
-      <div class="ra" style="color:var(--muted)">${esc(q.explanation)}</div>
+      <div class="ra ${ok?'ok':'bad'}">Your answer: ${a!==undefined?esc(q.options[a]):'<i>Not answered</i>'}</div>
+      ${ok?'':`<div class="ra ok">Correct answer: ${esc(q.correct_answer)}</div>`}
+      <div class="ra mu">${esc(q.explanation)}</div>
     </div>`;
   }).join('');
-
   const pct = t.pool.length ? Math.round(correct/t.pool.length*100) : 0;
-  $('#result-score').textContent = pct + '%';
-  $('#result-label').textContent = `${correct} correct out of ${t.pool.length} (${answered} answered)`;
-  $('#result-review').innerHTML = review;
+  $('#result-score').textContent = pct+'%';
+  const took = t.finishedAt ? ' · '+fmtTime(t.finishedAt-t.startedAt) : '';
+  $('#result-label').textContent = `${correct} of ${t.pool.length} correct (${answered} answered)${took}`;
+  $('#result-review').innerHTML = review || '<div class="empty">No mistakes. Nicely done.</div>';
+  $('#result-retry').disabled = $('#result-flagwrong').disabled = !wrongIds().length;
 }
 function resetResultView(){
-  clearTest();
-  $('#test-result').style.display = 'none';
-  $('#test-setup').style.display  = 'block';
-  renderTestSetup();
+  clearTest(); $('#test-result').style.display='none'; $('#test-setup').style.display='block'; renderTestSetup();
 }
 
 /* ============================ FLAGGED ============================ */
 function renderFlagged(){
   const list = ALL_QUESTIONS.filter(q=>state.flags.has(q.id));
-  const box = $('#flagged-list');
-  if (!list.length){ box.innerHTML = '<div class="empty">No flagged questions yet. Click ☆ on any question to add it here.</div>'; return; }
-  box.innerHTML = list.map(q=>questionCard(q, 'flagged')).join('');
+  $('#flagged-list').innerHTML = list.length ? list.map(questionCard).join('')
+    : '<div class="empty">No flagged questions yet. Tap the star on any question to save it here.</div>';
 }
 
 /* ============================ STATS ============================ */
 function renderStats(){
-  $('#stat-total').textContent   = ALL_QUESTIONS.length;
-  $('#stat-flagged').textContent = state.flags.size;
-  $('#stat-subjects').textContent= subjects().length;
-  $('#stat-topics').textContent  = new Set(ALL_QUESTIONS.map(q=>q.topic)).size;
-  const bySubj = subjects().map(s=>{
-    const n = ALL_QUESTIONS.filter(q=>q.subject===s).length;
-    return `<div class="subj-row"><span>${esc(s)}</span><b>${n}</b></div>`;
-  }).join('');
-  $('#stat-by-subject').innerHTML = bySubj || '<div class="empty">No data</div>';
+  const ids = new Set(ALL_QUESTIONS.map(q=>q.id));
+  const att = Object.entries(state.stats).filter(([id])=>ids.has(id));
+  const tA = att.reduce((n,[,s])=>n+s.a,0), tC = att.reduce((n,[,s])=>n+s.c,0);
+  $('#stat-total').textContent    = ALL_QUESTIONS.length;
+  $('#stat-attempted').textContent= att.length;
+  $('#stat-acc').textContent      = tA ? Math.round(tC/tA*100)+'%' : '–';
+  $('#stat-weak').textContent     = att.filter(([,s])=>s.l===0).length;
+  $('#stat-flagged').textContent  = state.flags.size;
+  $('#stat-by-subject').innerHTML = subjects().map(s=>{
+    const qs = ALL_QUESTIONS.filter(q=>q.subject===s);
+    const done = qs.filter(q=>state.stats[q.id]);
+    const a = done.reduce((n,q)=>n+state.stats[q.id].a,0), c = done.reduce((n,q)=>n+state.stats[q.id].c,0);
+    const pct = a ? Math.round(c/a*100) : 0;
+    return `<div class="srow"><div class="top"><span>${esc(s)}</span><span style="color:var(--muted)">${done.length}/${qs.length} attempted · ${a?pct+'% accuracy':'no attempts'}</span></div><div class="bar"><div style="width:${a?pct:0}%"></div></div></div>`;
+  }).join('') || '<div class="empty">No data yet</div>';
 }
 
 /* ============================ PRINT ============================ */
 function printQuestions(list, title){
-  if (!list.length){ alert('Nothing to print.'); return; }
+  if (!list.length){ toast('Nothing to print'); return; }
   const html = list.map((q,idx)=>`
     <div class="pq">
       <div class="pq-head"><b>${idx+1}.</b> <span class="pq-tag">${esc(q.subject)} · ${esc(q.topic)}</span></div>
       <div class="pq-text">${esc(q.question)}</div>
-      <ol type="A" class="pq-opts">
-        ${q.options.map(o=>`<li>${esc(o)}</li>`).join('')}
-      </ol>
+      <ol type="A" class="pq-opts">${q.options.map(o=>`<li>${esc(o)}</li>`).join('')}</ol>
       <div class="pq-ans"><b>Answer:</b> ${esc(q.correct_answer)}</div>
       <div class="pq-exp"><b>Explanation:</b> ${esc(q.explanation)}</div>
-    </div>
-  `).join('');
+    </div>`).join('');
   const win = window.open('', '_blank');
+  if (!win){ toast('Allow pop-ups to print'); return; }
   win.document.write(`<!DOCTYPE html><html><head><meta charset="utf-8"><title>${esc(title)}</title>
     <style>
       body{font-family:Georgia,serif;color:#111;max-width:800px;margin:20px auto;padding:0 16px;line-height:1.45}
@@ -634,96 +745,86 @@ function printQuestions(list, title){
 
 /* ============================ UI WIRING ============================ */
 function wireUI(){
-  // tabs
-  $$('nav.tabs button').forEach(b=>b.onclick = ()=>switchTab(b.dataset.tab));
+  $$('nav.tabs button').forEach(b=>b.onclick=()=>switchTab(b.dataset.tab));
+  $('#btn-theme').onclick = cycleTheme;
+  matchMedia('(prefers-color-scheme: dark)').addEventListener('change', ()=>{ if(state.theme==='auto') applyTheme(); });
 
-  // header reset
   $('#btn-reset').onclick = ()=>{
-    if (!confirm('Clear all flags, saved test progress, and preferences?')) return;
-    localStorage.removeItem(LS.flags);
-    localStorage.removeItem(LS.test);
-    localStorage.removeItem(LS.prefs);
-    state.flags.clear();
-    state.test = null;
-    state.prefs = { revealAll:false };
-    renderFlagCount();
-    switchTab('browse');
-    alert('Progress cleared.');
+    if (!confirm('Clear all flags, saved test progress, stats and preferences?')) return;
+    [LS.flags,LS.test,LS.prefs,LS.stats].forEach(k=>{try{localStorage.removeItem(k)}catch(e){}});
+    state.flags.clear(); state.stats={}; state.picked={}; state.test=null;
+    state.prefs={revealAll:false,hideAnswered:false};
+    renderFlagCount(); switchTab('browse'); toast('Progress cleared');
   };
 
-  // browse filters
-  $('#browse-subject').onchange = e=>{
-    state.browseFilter.subject = e.target.value;
-    state.browseFilter.topic = '';
-    renderBrowse();
-  };
-  $('#browse-topic').onchange = e=>{
-    state.browseFilter.topic = e.target.value;
-    renderBrowse();
-  };
-  $('#browse-search').oninput = e=>{
-    state.browseFilter.search = e.target.value;
-    renderBrowse();
-  };
-  $('#browse-reveal').onchange = e=>{
-    state.prefs.revealAll = e.target.checked;
-    savePrefs();
-    renderBrowse();
-  };
-  $('#browse-print-flagged').onclick = ()=>{
-    const list = ALL_QUESTIONS.filter(q=>state.flags.has(q.id));
-    printQuestions(list, 'JSMU Flagged Questions');
-  };
+  // browse
+  const resetLimit = ()=>{ state.limit=PAGE; renderBrowse(); };
+  $('#browse-subject').onchange = e=>{ state.browseFilter.subject=e.target.value; state.browseFilter.topic=''; resetLimit(); };
+  $('#browse-topic').onchange   = e=>{ state.browseFilter.topic=e.target.value; resetLimit(); };
+  let st; $('#browse-search').oninput = e=>{ clearTimeout(st); st=setTimeout(()=>{ state.browseFilter.search=e.target.value; resetLimit(); },150); };
+  $('#browse-reveal').onchange = e=>{ state.prefs.revealAll=e.target.checked; savePrefs(); renderBrowse(); };
+  $('#browse-unseen').onchange = e=>{ state.prefs.hideAnswered=e.target.checked; savePrefs(); resetLimit(); };
+  $('#browse-more').onclick = ()=>{ state.limit+=PAGE; renderBrowse(); };
+  $('#browse-print-flagged').onclick = ()=>printQuestions(ALL_QUESTIONS.filter(q=>state.flags.has(q.id)), 'JSMU Flagged Questions');
 
-  // global flag button delegation
+  // delegated clicks
   document.addEventListener('click', e=>{
-    const flagBtn = e.target.closest('[data-flag]');
-    if (flagBtn){ e.stopPropagation(); toggleFlag(flagBtn.dataset.flag); return; }
-
-    const choose = e.target.closest('[data-choose]');
-    if (choose){ chooseOption(parseInt(choose.dataset.choose,10)); return; }
+    const fb = e.target.closest('[data-flag]');
+    if (fb){ toggleFlag(fb.dataset.flag); return; }
+    const ch = e.target.closest('[data-choose]');
+    if (ch){ chooseOption(parseInt(ch.dataset.choose,10)); return; }
+    const pk = e.target.closest('[data-pick]');
+    if (pk){ pickBrowse(pk.closest('.q-card'), parseInt(pk.dataset.pick,10)); return; }
+    const gt = e.target.closest('[data-goto]');
+    if (gt && state.test){ state.test.index=parseInt(gt.dataset.goto,10); saveTest(); renderTest(); }
   });
 
-  // test setup
+  // test
   $('#test-start').onclick = startTest;
-  $('#test-resume-btn').onclick = ()=>{
-    $('#test-resume').style.display = 'none';
-    renderTest();
-  };
-  $('#test-discard-btn').onclick = ()=>{
-    clearTest();
-    $('#test-resume').style.display = 'none';
-    renderTest();
-  };
+  $('#test-resume-btn').onclick = ()=>{ $('#test-resume').style.display='none'; renderTest(); };
+  $('#test-discard-btn').onclick = ()=>{ clearTest(); $('#test-resume').style.display='none'; renderTest(); };
+  $('#test-prev').onclick=()=>testNav(-1);
+  $('#test-next').onclick=()=>testNav(1);
+  $('#test-check').onclick=checkCurrent;
+  $('#test-finish').onclick=finishTest;
+  $('#test-quit').onclick=quitTest;
 
-  // test run controls
-  $('#test-prev').onclick   = ()=>testNav(-1);
-  $('#test-next').onclick   = ()=>testNav(1);
-  $('#test-check').onclick  = checkCurrent;
-  $('#test-finish').onclick = finishTest;
-  $('#test-quit').onclick   = quitTest;
-
-  // result controls
+  // result
   $('#result-again').onclick = resetResultView;
-  $('#result-print').onclick = ()=>{
-    const t = state.test;
-    if (!t) return;
-    const list = t.pool.map(id=>findQ(id)).filter(Boolean);
-    printQuestions(list, 'JSMU Test Results');
+  $('#result-wrongonly').onchange = renderResult;
+  $('#result-retry').onclick = ()=>testFromIds(wrongIds(), 'mistakes');
+  $('#result-flagwrong').onclick = ()=>{ const w=wrongIds(); w.forEach(id=>state.flags.add(id)); saveFlags(); renderFlagCount(); toast(`${w.length} question(s) flagged`); };
+  $('#result-print').onclick = ()=>{ const t=state.test; if(t) printQuestions(t.pool.map(findQ).filter(Boolean), 'JSMU Test Results'); };
+
+  // flagged
+  $('#flagged-print').onclick = ()=>printQuestions(ALL_QUESTIONS.filter(q=>state.flags.has(q.id)), 'JSMU Flagged Questions');
+  $('#flagged-test').onclick  = ()=>testFromIds([...state.flags].filter(id=>findQ(id)), 'flagged');
+  $('#flagged-clear').onclick = ()=>{
+    if (!state.flags.size || !confirm('Clear all flags?')) return;
+    state.flags.clear(); saveFlags(); renderFlagCount(); renderFlagged();
   };
 
-  // flagged tab
-  $('#flagged-print').onclick = ()=>{
-    const list = ALL_QUESTIONS.filter(q=>state.flags.has(q.id));
-    printQuestions(list, 'JSMU Flagged Questions');
-  };
-  $('#flagged-clear').onclick = ()=>{
-    if (!confirm('Clear all flags?')) return;
-    state.flags.clear();
-    saveFlags();
-    renderFlagCount();
-    renderFlagged();
-  };
+  // stats
+  $('#stats-weak-test').onclick = ()=>testFromIds(ALL_QUESTIONS.filter(q=>isWeak(q.id)).map(q=>q.id), 'mistakes');
+
+  // keyboard (test only)
+  document.addEventListener('keydown', e=>{
+    if (e.target.matches('input,select,textarea') || e.ctrlKey || e.metaKey || e.altKey) return;
+    const t=state.test;
+    if (!t || !t.active || t.finished || activeTab()!=='test') return;
+    const q=findQ(t.pool[t.index]); if(!q) return;
+    const k=e.key.toLowerCase();
+    if ('1234abcd'.includes(k) && k.length===1){
+      const i = '1234'.includes(k) ? +k-1 : k.charCodeAt(0)-97;
+      if (i<q.options.length) chooseOption(i);
+    } else if (k==='enter'){
+      if (e.target.closest('button')) return;
+      const id=t.pool[t.index];
+      if (!t.checked[id] && t.answers[id]!==undefined) checkCurrent(); else testNav(1);
+    } else if (k==='arrowright') testNav(1);
+    else if (k==='arrowleft') testNav(-1);
+    else if (k==='f') toggleFlag(q.id);
+  });
 }
 
 /* ============================ GO ============================ */

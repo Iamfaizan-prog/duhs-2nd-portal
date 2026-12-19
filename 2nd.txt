@@ -1,0 +1,733 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>JSMU MCQ Bank — Study Portal</title>
+<style>
+  :root{
+    --bg:#f4f6fb; --card:#ffffff; --ink:#1a2332; --muted:#6b7a90;
+    --accent:#2563eb; --accent-2:#1d4ed8; --ok:#16a34a; --bad:#dc2626;
+    --warn:#d97706; --border:#e2e8f0; --chip:#eef2ff;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.5}
+  header{background:linear-gradient(135deg,#1e3a8a,#2563eb);color:#fff;padding:18px 24px;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px}
+  header h1{margin:0;font-size:20px;letter-spacing:.3px}
+  header .sub{font-size:12px;opacity:.85;margin-top:2px}
+  .hdr-actions{display:flex;gap:8px;flex-wrap:wrap}
+  .hdr-actions button{background:rgba(255,255,255,.15);color:#fff;border:1px solid rgba(255,255,255,.3);padding:7px 12px;border-radius:8px;cursor:pointer;font-size:13px}
+  .hdr-actions button:hover{background:rgba(255,255,255,.25)}
+
+  nav.tabs{display:flex;gap:4px;padding:10px 24px;background:#fff;border-bottom:1px solid var(--border);position:sticky;top:0;z-index:20;overflow-x:auto}
+  nav.tabs button{background:transparent;border:none;padding:9px 16px;border-radius:8px;cursor:pointer;font-size:14px;color:var(--muted);white-space:nowrap;font-weight:500}
+  nav.tabs button.active{background:var(--chip);color:var(--accent-2)}
+  nav.tabs button:hover:not(.active){background:#f1f5f9}
+
+  main{max-width:1100px;margin:0 auto;padding:20px 24px 80px}
+  .tab{display:none}
+  .tab.active{display:block}
+
+  .card{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:16px;margin-bottom:14px;box-shadow:0 1px 2px rgba(0,0,0,.03)}
+
+  .toolbar{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-bottom:14px}
+  .toolbar select,.toolbar input[type=text]{padding:8px 10px;border:1px solid var(--border);border-radius:8px;font-size:14px;background:#fff;color:var(--ink)}
+  .toolbar input[type=text]{flex:1;min-width:160px}
+  .toolbar label{font-size:13px;color:var(--muted);display:flex;align-items:center;gap:5px;cursor:pointer}
+  .btn{background:var(--accent);color:#fff;border:none;padding:9px 16px;border-radius:8px;cursor:pointer;font-size:14px;font-weight:500}
+  .btn:hover{background:var(--accent-2)}
+  .btn.ghost{background:#fff;color:var(--ink);border:1px solid var(--border)}
+  .btn.ghost:hover{background:#f8fafc}
+  .btn.danger{background:var(--bad)}
+  .btn:disabled{opacity:.5;cursor:not-allowed}
+
+  .q-card{background:#fff;border:1px solid var(--border);border-radius:12px;padding:16px;margin-bottom:12px}
+  .q-head{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:10px}
+  .badge{font-size:11px;padding:3px 8px;border-radius:20px;font-weight:600}
+  .badge.subj{background:#dbeafe;color:#1e40af}
+  .badge.topic{background:#dcfce7;color:#166534}
+  .q-id{font-size:11px;color:var(--muted);font-family:monospace}
+  .q-actions{margin-left:auto;display:flex;gap:6px}
+  .btn-flag{background:transparent;border:1px solid var(--border);border-radius:8px;width:34px;height:34px;font-size:18px;cursor:pointer;color:#94a3b8;line-height:1}
+  .btn-flag.on{color:var(--warn);border-color:var(--warn);background:#fffbeb}
+  .btn-flag:hover{background:#f8fafc}
+
+  .q-text{font-weight:600;margin:0 0 12px;font-size:15px}
+  .opt-list{list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:6px}
+  .opt{padding:8px 12px;border:1px solid var(--border);border-radius:8px;font-size:14px;display:flex;align-items:center;gap:8px;background:#fafbfc}
+  .opt .letter{font-weight:700;color:var(--muted);min-width:18px}
+  .opt.correct{background:#f0fdf4;border-color:var(--ok);color:#166534}
+  .opt.correct .tick{color:var(--ok);font-weight:700;margin-left:auto}
+  .opt.selected{background:#eff6ff;border-color:var(--accent)}
+  .opt.wrong{background:#fef2f2;border-color:var(--bad)}
+  .opt.clickable{cursor:pointer;transition:.12s}
+  .opt.clickable:hover{background:#f1f5f9;border-color:#cbd5e1}
+  .q-explain{margin-top:10px;padding:10px 12px;background:#f8fafc;border-left:3px solid var(--accent);border-radius:6px;font-size:13px;color:#334155}
+  .empty{text-align:center;padding:40px;color:var(--muted)}
+
+  /* Test mode */
+  #test-setup .row{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:12px}
+  #test-setup select,#test-setup input{padding:8px 10px;border:1px solid var(--border);border-radius:8px;font-size:14px}
+  .progress{height:8px;background:#e2e8f0;border-radius:4px;overflow:hidden;margin-bottom:14px}
+  .progress > div{height:100%;background:var(--accent);transition:width .25s}
+  .test-meta{display:flex;justify-content:space-between;font-size:13px;color:var(--muted);margin-bottom:8px;flex-wrap:wrap;gap:6px}
+  .test-nav{display:flex;gap:8px;margin-top:14px;flex-wrap:wrap;align-items:center}
+  .test-nav .spacer{flex:1}
+
+  .result-card{text-align:center;padding:28px}
+  .result-card .score{font-size:48px;font-weight:800;color:var(--accent-2);line-height:1}
+  .result-card .label{color:var(--muted);font-size:14px;margin-top:6px}
+  .review-item{border-bottom:1px solid var(--border);padding:12px 0}
+  .review-item:last-child{border-bottom:none}
+  .review-item .rq{font-weight:600;margin-bottom:6px}
+  .review-item .ra{font-size:13px;margin:3px 0}
+  .ra.bad{color:var(--bad)} .ra.ok{color:var(--ok)}
+
+  /* Stats */
+  .stat-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:12px;margin-bottom:16px}
+  .stat{background:#fff;border:1px solid var(--border);border-radius:12px;padding:16px}
+  .stat .num{font-size:28px;font-weight:800;color:var(--accent-2);line-height:1}
+  .stat .lbl{font-size:12px;color:var(--muted);margin-top:4px;text-transform:uppercase;letter-spacing:.5px}
+  .subj-row{display:flex;justify-content:space-between;padding:8px 0;border-bottom:1px solid var(--border);font-size:14px}
+  .subj-row:last-child{border-bottom:none}
+
+  .banner{background:#fffbeb;border:1px solid #fde68a;color:#92400e;padding:10px 14px;border-radius:8px;font-size:13px;margin-bottom:14px}
+
+  @media (max-width:600px){
+    main{padding:14px 12px 80px}
+    header{padding:14px 16px}
+    nav.tabs{padding:8px 12px}
+  }
+  @media print{
+    header,nav.tabs,.toolbar,.test-nav,.q-actions,.btn{display:none !important}
+    body{background:#fff}
+    .q-card{break-inside:avoid;box-shadow:none}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div>
+    <h1>JSMU MCQ Bank — Study Portal</h1>
+    <div class="sub">HRQ Academy · Practice · Test · Flag · Print</div>
+  </div>
+  <div class="hdr-actions">
+    <button id="btn-reset">Reset Progress</button>
+  </div>
+</header>
+
+<nav class="tabs">
+  <button data-tab="browse" class="active">📚 Browse</button>
+  <button data-tab="test">📝 Test Mode</button>
+  <button data-tab="flagged">★ Flagged (<span id="flag-count">0</span>)</button>
+  <button data-tab="stats">📊 Stats</button>
+</nav>
+
+<main>
+
+<!-- ===================== BROWSE ===================== -->
+<section id="tab-browse" class="tab active">
+  <div class="toolbar">
+    <select id="browse-subject"></select>
+    <select id="browse-topic"></select>
+    <input type="text" id="browse-search" placeholder="Search question, option, topic...">
+    <label><input type="checkbox" id="browse-reveal"> Reveal all answers</label>
+    <button class="btn ghost" id="browse-print-flagged">🖨️ Print flagged</button>
+  </div>
+  <div class="banner">Showing <b id="browse-count">0</b> questions. Click ☆ to flag a question for later review.</div>
+  <div id="browse-list"></div>
+</section>
+
+<!-- ===================== TEST MODE ===================== -->
+<section id="tab-test" class="tab">
+  <div id="test-setup" class="card">
+    <h3 style="margin-top:0">Start a Test</h3>
+    <div class="row">
+      <select id="test-subject"><option value="">All Subjects</option></select>
+      <select id="test-topic"><option value="">All Topics</option></select>
+      <input type="number" id="test-count" min="1" value="20" style="width:110px" title="Number of questions">
+      <label style="display:flex;align-items:center;gap:6px;font-size:13px"><input type="checkbox" id="test-shuffle"> Shuffle questions</label>
+      <button class="btn" id="test-start">Start Test</button>
+    </div>
+    <div id="test-resume" class="banner" style="display:none">
+      A previous test is in progress. <button class="btn ghost" id="test-resume-btn" style="padding:4px 10px;font-size:12px">Resume</button>
+      <button class="btn ghost" id="test-discard-btn" style="padding:4px 10px;font-size:12px">Discard</button>
+    </div>
+  </div>
+
+  <div id="test-run" class="card" style="display:none">
+    <div class="test-meta">
+      <span id="test-position">Q 1 / 20</span>
+      <span id="test-score-so-far"></span>
+    </div>
+    <div class="progress"><div id="test-progress-bar" style="width:0%"></div></div>
+    <div id="test-question"></div>
+    <div class="test-nav">
+      <button class="btn ghost" id="test-prev">← Previous</button>
+      <button class="btn ghost" id="test-check">Check answer</button>
+      <button class="btn ghost" id="test-next">Next →</button>
+      <button class="btn ghost" id="test-finish">Finish</button>
+      <div class="spacer"></div>
+      <button class="btn ghost" id="test-quit" style="color:var(--bad)">Quit test</button>
+    </div>
+  </div>
+
+  <div id="test-result" class="card" style="display:none">
+    <div class="result-card">
+      <div class="score" id="result-score">0%</div>
+      <div class="label" id="result-label">Your score</div>
+    </div>
+    <div id="result-review" style="margin-top:16px"></div>
+    <div style="text-align:center;margin-top:16px">
+      <button class="btn" id="result-again">Take Another Test</button>
+      <button class="btn ghost" id="result-print">🖨️ Print results</button>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== FLAGGED ===================== -->
+<section id="tab-flagged" class="tab">
+  <div class="toolbar">
+    <button class="btn ghost" id="flagged-print">🖨️ Print flagged</button>
+    <button class="btn danger ghost" id="flagged-clear">Clear all flags</button>
+  </div>
+  <div id="flagged-list"></div>
+</section>
+
+<!-- ===================== STATS ===================== -->
+<section id="tab-stats" class="tab">
+  <div class="stat-grid">
+    <div class="stat"><div class="num" id="stat-total">0</div><div class="lbl">Total Questions</div></div>
+    <div class="stat"><div class="num" id="stat-flagged">0</div><div class="lbl">Flagged</div></div>
+    <div class="stat"><div class="num" id="stat-subjects">0</div><div class="lbl">Subjects</div></div>
+    <div class="stat"><div class="num" id="stat-topics">0</div><div class="lbl">Topics</div></div>
+  </div>
+  <div class="card">
+    <h3 style="margin-top:0">Questions by Subject</h3>
+    <div id="stat-by-subject"></div>
+  </div>
+</section>
+
+</main>
+
+<!-- =====================================================================
+     ============ DB SECTION — EDIT THIS TO ADD/REMOVE MCQs ============
+     =====================================================================
+     Each question object MUST have:
+       id            (unique string)
+       subject       (e.g. "Biology", "Chemistry", "Physics", "English", "Miscellaneous")
+       topic         (free-text, e.g. "Human Physiology: Muscular System")
+       question      (string)
+       options       (array of 4 strings)
+       correct_answer(string — must exactly match one option)
+       explanation   (string)
+       source_pdf    (string)
+
+     To add:    copy an existing block, change id, paste.
+     To remove: delete the block (keep commas valid).
+     ===================================================================== -->
+<script type="application/json" id="mcq-db">[]</script>
+
+<script>
+/* =====================================================================
+   CROSS-FILE LINKAGE CONFIG
+   ---------------------------------------------------------------------
+   Set enableCrossFile: true and create a folder named `data` next to
+   this file. Inside it place a `manifest.json` like:
+       { "files": ["extra1.json", "extra2.json"] }
+   Each listed file must be a JSON array of MCQ objects (same schema as
+   the hardcoded DB above). They will be merged into the bank on load.
+   NOTE: requires serving over http(s) — fetch() is blocked on file://.
+   ===================================================================== */
+const DB_CONFIG = {
+  enableCrossFile: true,   // <-- OFF for now (per request)
+  folder: 'data/',
+  manifest: 'manifest.json'
+};
+
+/* ============================ STATE ============================ */
+const LS = {
+  flags: 'jsmu_flags_v3',
+  test:  'jsmu_test_v3',
+  prefs: 'jsmu_prefs_v3'
+};
+let ALL_QUESTIONS = [];
+const state = {
+  flags: new Set(),
+  prefs: { revealAll: false },
+  test: null,
+  browseFilter: { subject:'', topic:'', search:'' }
+};
+
+/* ============================ BOOT ============================ */
+async function boot() {
+  loadPersisted();
+  const base = JSON.parse(document.getElementById('mcq-db').textContent);
+  const extra = await loadExtraQuestions();
+  ALL_QUESTIONS = base.concat(extra);
+  wireUI();
+  renderFlagCount();
+  renderBrowse();
+  renderTestSetup();
+  renderStats();
+  // if a test was in progress, offer resume
+  if (state.test && state.test.active) showResumeBanner();
+}
+async function loadExtraQuestions() {
+  if (!DB_CONFIG.enableCrossFile) return [];
+  try {
+    const manifest = await fetch(DB_CONFIG.folder + DB_CONFIG.manifest).then(r=>r.json());
+    const files = manifest.files || [];
+    const extra = [];
+    for (const f of files) {
+      const data = await fetch(DB_CONFIG.folder + f).then(r=>r.json());
+      if (Array.isArray(data)) extra.push(...data);
+    }
+    console.info(`[cross-file] loaded ${extra.length} extra questions`);
+    return extra;
+  } catch (e) {
+    console.warn('[cross-file] failed:', e);
+    return [];
+  }
+}
+
+/* ============================ PERSISTENCE ============================ */
+function loadPersisted() {
+  try { state.flags = new Set(JSON.parse(localStorage.getItem(LS.flags)||'[]')); } catch(e){}
+  try { state.prefs = Object.assign({revealAll:false}, JSON.parse(localStorage.getItem(LS.prefs)||'{}')); } catch(e){}
+  try { state.test  = JSON.parse(localStorage.getItem(LS.test)||'null'); } catch(e){}
+}
+function saveFlags(){ localStorage.setItem(LS.flags, JSON.stringify([...state.flags])); }
+function savePrefs(){ localStorage.setItem(LS.prefs, JSON.stringify(state.prefs)); }
+function saveTest(){ localStorage.setItem(LS.test, JSON.stringify(state.test)); }
+function clearTest(){ state.test = null; localStorage.removeItem(LS.test); }
+
+/* ============================ HELPERS ============================ */
+const $  = (s,r=document)=>r.querySelector(s);
+const $$ = (s,r=document)=>[...r.querySelectorAll(s)];
+const esc = s => String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const subjects = ()=>[...new Set(ALL_QUESTIONS.map(q=>q.subject))];
+const topicsOf = subj => {
+  const arr = ALL_QUESTIONS.filter(q=>!subj || q.subject===subj).map(q=>q.topic);
+  return [...new Set(arr)];
+};
+const findQ = id => ALL_QUESTIONS.find(q=>q.id===id);
+function shuffle(a){ for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]];} return a; }
+
+/* ============================ TABS ============================ */
+function switchTab(name){
+  $$('nav.tabs button').forEach(b=>b.classList.toggle('active', b.dataset.tab===name));
+  $$('.tab').forEach(s=>s.classList.toggle('active', s.id==='tab-'+name));
+  if (name==='browse') renderBrowse();
+  if (name==='test')   renderTest();
+  if (name==='flagged')renderFlagged();
+  if (name==='stats')  renderStats();
+}
+
+/* ============================ FLAGS ============================ */
+function toggleFlag(id){
+  if (state.flags.has(id)) state.flags.delete(id); else state.flags.add(id);
+  saveFlags();
+  renderFlagCount();
+  // re-render whichever tab is active
+  const active = $('nav.tabs button.active').dataset.tab;
+  if (active==='browse')  renderBrowse();
+  if (active==='test')    renderTest();
+  if (active==='flagged') renderFlagged();
+  if (active==='stats')   renderStats();
+}
+function renderFlagCount(){ $('#flag-count').textContent = state.flags.size; }
+
+/* ============================ BROWSE ============================ */
+function renderBrowse(){
+  const f = state.browseFilter;
+  // populate selects
+  const subjSel = $('#browse-subject');
+  subjSel.innerHTML = '<option value="">All Subjects</option>' +
+    subjects().map(s=>`<option value="${esc(s)}">${esc(s)} (${ALL_QUESTIONS.filter(q=>q.subject===s).length})</option>`).join('');
+  subjSel.value = f.subject;
+  const topicSel = $('#browse-topic');
+  topicSel.innerHTML = '<option value="">All Topics</option>' +
+    topicsOf(f.subject).map(t=>`<option value="${esc(t)}">${esc(t)}</option>`).join('');
+  topicSel.value = f.topic;
+
+  const list = ALL_QUESTIONS.filter(q=>{
+    if (f.subject && q.subject!==f.subject) return false;
+    if (f.topic   && q.topic  !==f.topic)   return false;
+    if (f.search){
+      const s = f.search.toLowerCase();
+      const hay = (q.question+' '+q.options.join(' ')+' '+q.topic).toLowerCase();
+      if (!hay.includes(s)) return false;
+    }
+    return true;
+  });
+
+  $('#browse-count').textContent = list.length;
+  $('#browse-reveal').checked = state.prefs.revealAll;
+
+  const box = $('#browse-list');
+  if (!list.length){ box.innerHTML = '<div class="empty">No questions match your filters.</div>'; return; }
+  box.innerHTML = list.map(q=>questionCard(q, 'browse')).join('');
+}
+
+function questionCard(q, mode){
+  const flagged = state.flags.has(q.id);
+  const reveal  = state.prefs.revealAll;
+  const optsHtml = q.options.map((o,i)=>{
+    const letter = String.fromCharCode(65+i);
+    const isC = o === q.correct_answer;
+    const cls = reveal && isC ? 'opt correct' : 'opt';
+    return `<li class="${cls}"><span class="letter">${letter}.</span> ${esc(o)}${reveal && isC ? ' <span class="tick">✓</span>' : ''}</li>`;
+  }).join('');
+  return `<div class="q-card" data-id="${esc(q.id)}">
+    <div class="q-head">
+      <span class="badge subj">${esc(q.subject)}</span>
+      <span class="badge topic">${esc(q.topic)}</span>
+      <span class="q-id">${esc(q.id)}</span>
+      <div class="q-actions">
+        <button class="btn-flag ${flagged?'on':''}" data-flag="${esc(q.id)}" title="Flag for review">${flagged?'★':'☆'}</button>
+      </div>
+    </div>
+    <p class="q-text">${esc(q.question)}</p>
+    <ol class="opt-list">${optsHtml}</ol>
+    ${reveal ? `<div class="q-explain"><b>Answer:</b> ${esc(q.correct_answer)}<br><b>Why:</b> ${esc(q.explanation)}</div>` : ''}
+  </div>`;
+}
+
+/* ============================ TEST MODE ============================ */
+function renderTestSetup(){
+  const subjSel = $('#test-subject');
+  subjSel.innerHTML = '<option value="">All Subjects</option>' +
+    subjects().map(s=>`<option value="${esc(s)}">${esc(s)}</option>`).join('');
+  subjSel.onchange = ()=>{
+    const s = subjSel.value;
+    const tSel = $('#test-topic');
+    tSel.innerHTML = '<option value="">All Topics</option>' +
+      topicsOf(s).map(t=>`<option value="${esc(t)}">${esc(t)}</option>`).join('');
+  };
+  $('#test-topic').innerHTML = '<option value="">All Topics</option>';
+}
+
+function startTest(){
+  const subject = $('#test-subject').value;
+  const topic   = $('#test-topic').value;
+  const count   = Math.max(1, parseInt($('#test-count').value||'20',10));
+  const doShuffle = $('#test-shuffle').checked;
+
+  let pool = ALL_QUESTIONS.filter(q=>{
+    if (subject && q.subject!==subject) return false;
+    if (topic   && q.topic  !==topic)   return false;
+    return true;
+  });
+  if (!pool.length){ alert('No questions match this selection.'); return; }
+  if (doShuffle) shuffle(pool);
+  pool = pool.slice(0, Math.min(count, pool.length));
+
+  state.test = {
+    active: true,
+    config: { subject, topic, count, shuffle: doShuffle },
+    pool: pool.map(q=>q.id),
+    index: 0,
+    answers: {},   // qid -> optionIndex
+    checked: {},   // qid -> true
+    startedAt: Date.now()
+  };
+  saveTest();
+  renderTest();
+}
+
+function showResumeBanner(){ $('#test-resume').style.display = 'block'; }
+
+function renderTest(){
+  const t = state.test;
+  const setup = $('#test-setup');
+  const run   = $('#test-run');
+  const res   = $('#test-result');
+
+  if (!t || !t.active){
+    setup.style.display = 'block';
+    run.style.display   = 'none';
+    res.style.display   = 'none';
+    return;
+  }
+  if (t.finished){
+    setup.style.display = 'none';
+    run.style.display   = 'none';
+    res.style.display   = 'block';
+    renderResult();
+    return;
+  }
+  setup.style.display = 'none';
+  run.style.display   = 'block';
+  res.style.display   = 'none';
+
+  const qid = t.pool[t.index];
+  const q = findQ(qid);
+  if (!q){ t.index++; saveTest(); return renderTest(); }
+
+  // meta
+  $('#test-position').textContent = `Q ${t.index+1} / ${t.pool.length}`;
+  const checkedCount = Object.keys(t.checked).length;
+  let correct = 0;
+  Object.keys(t.checked).forEach(id=>{
+    const qq = findQ(id); if (!qq) return;
+    const a = t.answers[id];
+    if (a !== undefined && qq.options[a] === qq.correct_answer) correct++;
+  });
+  $('#test-score-so-far').textContent = checkedCount ? `Score so far: ${correct}/${checkedCount}` : '';
+  $('#test-progress-bar').style.width = ((t.index+1)/t.pool.length*100)+'%';
+
+  // question
+  const flagged = state.flags.has(q.id);
+  const chosen  = t.answers[qid];
+  const isChecked = !!t.checked[qid];
+  const optsHtml = q.options.map((o,i)=>{
+    const letter = String.fromCharCode(65+i);
+    let cls = 'opt clickable';
+    if (isChecked){
+      if (o === q.correct_answer) cls += ' correct';
+      else if (chosen === i) cls += ' wrong';
+    } else if (chosen === i) cls += ' selected';
+    return `<li class="${cls}" data-choose="${i}"><span class="letter">${letter}.</span> ${esc(o)}${isChecked && o===q.correct_answer?' <span class="tick">✓</span>':''}</li>`;
+  }).join('');
+
+  $('#test-question').innerHTML = `
+    <div class="q-head">
+      <span class="badge subj">${esc(q.subject)}</span>
+      <span class="badge topic">${esc(q.topic)}</span>
+      <div class="q-actions">
+        <button class="btn-flag ${flagged?'on':''}" data-flag="${esc(q.id)}">${flagged?'★':'☆'}</button>
+      </div>
+    </div>
+    <p class="q-text">${esc(q.question)}</p>
+    <ol class="opt-list">${optsHtml}</ol>
+    ${isChecked ? `<div class="q-explain"><b>Answer:</b> ${esc(q.correct_answer)}<br><b>Why:</b> ${esc(q.explanation)}</div>` : ''}
+  `;
+
+  // buttons state
+  $('#test-prev').disabled   = t.index === 0;
+  $('#test-next').disabled   = t.index === t.pool.length-1;
+  $('#test-check').disabled  = isChecked || chosen === undefined;
+  $('#test-check').textContent = isChecked ? 'Checked ✓' : 'Check answer';
+}
+
+function chooseOption(optIdx){
+  const t = state.test; if (!t || !t.active || t.finished) return;
+  const qid = t.pool[t.index];
+  if (t.checked[qid]) return; // locked after check
+  t.answers[qid] = optIdx;
+  saveTest();
+  renderTest();
+}
+function checkCurrent(){
+  const t = state.test; if (!t || !t.active) return;
+  const qid = t.pool[t.index];
+  if (t.answers[qid] === undefined) return;
+  t.checked[qid] = true;
+  saveTest();
+  renderTest();
+}
+function testNav(delta){
+  const t = state.test; if (!t || !t.active) return;
+  t.index = Math.max(0, Math.min(t.pool.length-1, t.index + delta));
+  saveTest();
+  renderTest();
+}
+function finishTest(){
+  const t = state.test; if (!t || !t.active) return;
+  if (!confirm('Finish the test and see results?')) return;
+  t.finished = true;
+  saveTest();
+  renderTest();
+}
+function quitTest(){
+  if (!confirm('Quit this test? Progress will be lost.')) return;
+  clearTest();
+  $('#test-resume').style.display = 'none';
+  renderTest();
+}
+function renderResult(){
+  const t = state.test;
+  let correct = 0, answered = 0;
+  const review = t.pool.map(id=>{
+    const q = findQ(id); if (!q) return '';
+    const a = t.answers[id];
+    const isCorrect = a !== undefined && q.options[a] === q.correct_answer;
+    if (a !== undefined) answered++;
+    if (isCorrect) correct++;
+    return `<div class="review-item">
+      <div class="rq">${esc(q.question)}</div>
+      <div class="ra ${isCorrect?'ok':'bad'}">Your answer: ${a!==undefined?esc(q.options[a]):'<i>Not answered</i>'}</div>
+      <div class="ra ok">Correct answer: ${esc(q.correct_answer)}</div>
+      <div class="ra" style="color:var(--muted)">${esc(q.explanation)}</div>
+    </div>`;
+  }).join('');
+
+  const pct = t.pool.length ? Math.round(correct/t.pool.length*100) : 0;
+  $('#result-score').textContent = pct + '%';
+  $('#result-label').textContent = `${correct} correct out of ${t.pool.length} (${answered} answered)`;
+  $('#result-review').innerHTML = review;
+}
+function resetResultView(){
+  clearTest();
+  $('#test-result').style.display = 'none';
+  $('#test-setup').style.display  = 'block';
+  renderTestSetup();
+}
+
+/* ============================ FLAGGED ============================ */
+function renderFlagged(){
+  const list = ALL_QUESTIONS.filter(q=>state.flags.has(q.id));
+  const box = $('#flagged-list');
+  if (!list.length){ box.innerHTML = '<div class="empty">No flagged questions yet. Click ☆ on any question to add it here.</div>'; return; }
+  box.innerHTML = list.map(q=>questionCard(q, 'flagged')).join('');
+}
+
+/* ============================ STATS ============================ */
+function renderStats(){
+  $('#stat-total').textContent   = ALL_QUESTIONS.length;
+  $('#stat-flagged').textContent = state.flags.size;
+  $('#stat-subjects').textContent= subjects().length;
+  $('#stat-topics').textContent  = new Set(ALL_QUESTIONS.map(q=>q.topic)).size;
+  const bySubj = subjects().map(s=>{
+    const n = ALL_QUESTIONS.filter(q=>q.subject===s).length;
+    return `<div class="subj-row"><span>${esc(s)}</span><b>${n}</b></div>`;
+  }).join('');
+  $('#stat-by-subject').innerHTML = bySubj || '<div class="empty">No data</div>';
+}
+
+/* ============================ PRINT ============================ */
+function printQuestions(list, title){
+  if (!list.length){ alert('Nothing to print.'); return; }
+  const html = list.map((q,idx)=>`
+    <div class="pq">
+      <div class="pq-head"><b>${idx+1}.</b> <span class="pq-tag">${esc(q.subject)} · ${esc(q.topic)}</span></div>
+      <div class="pq-text">${esc(q.question)}</div>
+      <ol type="A" class="pq-opts">
+        ${q.options.map(o=>`<li>${esc(o)}</li>`).join('')}
+      </ol>
+      <div class="pq-ans"><b>Answer:</b> ${esc(q.correct_answer)}</div>
+      <div class="pq-exp"><b>Explanation:</b> ${esc(q.explanation)}</div>
+    </div>
+  `).join('');
+  const win = window.open('', '_blank');
+  win.document.write(`<!DOCTYPE html><html><head><meta charset="utf-8"><title>${esc(title)}</title>
+    <style>
+      body{font-family:Georgia,serif;color:#111;max-width:800px;margin:20px auto;padding:0 16px;line-height:1.45}
+      h1{font-size:20px;border-bottom:2px solid #222;padding-bottom:8px}
+      .pq{break-inside:avoid;margin-bottom:18px;page-break-inside:avoid}
+      .pq-head{font-size:13px;color:#555;margin-bottom:4px}
+      .pq-tag{font-size:11px;background:#eee;padding:1px 6px;border-radius:8px}
+      .pq-text{font-weight:bold;margin-bottom:6px}
+      .pq-opts{margin:4px 0 6px 20px;padding:0}
+      .pq-ans{color:#166534;font-size:13px}
+      .pq-exp{color:#555;font-size:12px;font-style:italic;margin-top:2px}
+      @media print{ body{margin:10mm} }
+    </style></head><body>
+    <h1>${esc(title)} — ${list.length} question(s)</h1>
+    ${html}
+    <script>window.onload=()=>window.print()<\/script>
+    </body></html>`);
+  win.document.close();
+}
+
+/* ============================ UI WIRING ============================ */
+function wireUI(){
+  // tabs
+  $$('nav.tabs button').forEach(b=>b.onclick = ()=>switchTab(b.dataset.tab));
+
+  // header reset
+  $('#btn-reset').onclick = ()=>{
+    if (!confirm('Clear all flags, saved test progress, and preferences?')) return;
+    localStorage.removeItem(LS.flags);
+    localStorage.removeItem(LS.test);
+    localStorage.removeItem(LS.prefs);
+    state.flags.clear();
+    state.test = null;
+    state.prefs = { revealAll:false };
+    renderFlagCount();
+    switchTab('browse');
+    alert('Progress cleared.');
+  };
+
+  // browse filters
+  $('#browse-subject').onchange = e=>{
+    state.browseFilter.subject = e.target.value;
+    state.browseFilter.topic = '';
+    renderBrowse();
+  };
+  $('#browse-topic').onchange = e=>{
+    state.browseFilter.topic = e.target.value;
+    renderBrowse();
+  };
+  $('#browse-search').oninput = e=>{
+    state.browseFilter.search = e.target.value;
+    renderBrowse();
+  };
+  $('#browse-reveal').onchange = e=>{
+    state.prefs.revealAll = e.target.checked;
+    savePrefs();
+    renderBrowse();
+  };
+  $('#browse-print-flagged').onclick = ()=>{
+    const list = ALL_QUESTIONS.filter(q=>state.flags.has(q.id));
+    printQuestions(list, 'JSMU Flagged Questions');
+  };
+
+  // global flag button delegation
+  document.addEventListener('click', e=>{
+    const flagBtn = e.target.closest('[data-flag]');
+    if (flagBtn){ e.stopPropagation(); toggleFlag(flagBtn.dataset.flag); return; }
+
+    const choose = e.target.closest('[data-choose]');
+    if (choose){ chooseOption(parseInt(choose.dataset.choose,10)); return; }
+  });
+
+  // test setup
+  $('#test-start').onclick = startTest;
+  $('#test-resume-btn').onclick = ()=>{
+    $('#test-resume').style.display = 'none';
+    renderTest();
+  };
+  $('#test-discard-btn').onclick = ()=>{
+    clearTest();
+    $('#test-resume').style.display = 'none';
+    renderTest();
+  };
+
+  // test run controls
+  $('#test-prev').onclick   = ()=>testNav(-1);
+  $('#test-next').onclick   = ()=>testNav(1);
+  $('#test-check').onclick  = checkCurrent;
+  $('#test-finish').onclick = finishTest;
+  $('#test-quit').onclick   = quitTest;
+
+  // result controls
+  $('#result-again').onclick = resetResultView;
+  $('#result-print').onclick = ()=>{
+    const t = state.test;
+    if (!t) return;
+    const list = t.pool.map(id=>findQ(id)).filter(Boolean);
+    printQuestions(list, 'JSMU Test Results');
+  };
+
+  // flagged tab
+  $('#flagged-print').onclick = ()=>{
+    const list = ALL_QUESTIONS.filter(q=>state.flags.has(q.id));
+    printQuestions(list, 'JSMU Flagged Questions');
+  };
+  $('#flagged-clear').onclick = ()=>{
+    if (!confirm('Clear all flags?')) return;
+    state.flags.clear();
+    saveFlags();
+    renderFlagCount();
+    renderFlagged();
+  };
+}
+
+/* ============================ GO ============================ */
+boot();
+</script>
+</body>
+</html>
