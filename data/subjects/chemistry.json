@@ -1121,10 +1121,9 @@
       "Hydrogen bonds"
     ],
     "correct_answer": "Hydrogen bonds",
-    "explanation": "[CONFLICT: Hydrogen bonds vs 4 hydrogen bonds] ",
+    "explanation": "Water has an unusually high boiling point because of intermolecular hydrogen bonding (not because each molecule always forms 4 H-bonds at boiling).",
     "source_pdf": "JSMU BSN DPT PHARM D PAST PAPER.txt",
     "tags": [
-      "key_conflict",
       "merged_duplicate"
     ]
   },
@@ -1463,10 +1462,9 @@
       "80%"
     ],
     "correct_answer": "95%",
-    "explanation": "[CONFLICT: 95% vs 85%] ",
+    "explanation": "Duralumin is typically ~93–95% aluminum (with ~4% Cu and small amounts of Mg/Mn), making 95% the closest option.",
     "source_pdf": "JSMU BSN DPT PHARM D PAST PAPER.txt",
     "tags": [
-      "key_conflict",
       "merged_duplicate"
     ]
   },
@@ -1483,10 +1481,9 @@
       "Red"
     ],
     "correct_answer": "Red",
-    "explanation": "[CONFLICT: Red vs Orange] ",
+    "explanation": "Methyl orange turns red/pink-red in strongly acidic solutions and yellow in basic solutions (orange is its transition tint).",
     "source_pdf": "JSMU BSN DPT PHARM D PAST PAPER.txt",
     "tags": [
-      "key_conflict",
       "merged_duplicate"
     ]
   },
@@ -2317,11 +2314,10 @@
       "C₄H₁₂",
       "C₃H₈"
     ],
-    "correct_answer": "C₃H₈",
-    "explanation": "[CONFLICT: C₃H₈ vs C₄H₁₂] ",
+    "correct_answer": "CH₄",
+    "explanation": "75% C / 25% H -> 75/12 = 6.25 mol C and 25/1 = 25 mol H (1:4 ratio), which gives CH4.",
     "source_pdf": "JSMU PHARM D Entry Test Held on 3 January 2025.txt",
     "tags": [
-      "key_conflict",
       "merged_duplicate"
     ]
   },
@@ -2338,10 +2334,9 @@
       "12"
     ],
     "correct_answer": "10",
-    "explanation": "[CONFLICT: 10 vs 8] ",
+    "explanation": "A d-subshell has 5 orbitals and holds up to 10 electrons.",
     "source_pdf": "JSMU PHARM D Entry Test Held on 3 January 2025.txt",
     "tags": [
-      "key_conflict",
       "merged_duplicate"
     ]
   },
@@ -2434,10 +2429,9 @@
       "HBO₂"
     ],
     "correct_answer": "H₃BO₃",
-    "explanation": "[CONFLICT: H₃BO₃ vs \\text{H}_3\\text{BO}_3] ",
+    "explanation": "Boric acid (orthoboric acid) has the molecular formula H3BO3; the conflict was just plain text vs. LaTeX formatting.",
     "source_pdf": "JSMU PHARM D Entry Test Held on 3 January 2025.txt",
     "tags": [
-      "key_conflict",
       "merged_duplicate"
     ]
   },
@@ -2454,10 +2448,9 @@
       "60"
     ],
     "correct_answer": "55",
-    "explanation": "[CONFLICT: 55 vs 52] ",
+    "explanation": "Cesium (Cs) has atomic number 55.",
     "source_pdf": "JSMU PHARM D Entry Test Held on 3 January 2025.txt",
     "tags": [
-      "key_conflict",
       "merged_duplicate"
     ]
   },
@@ -2588,10 +2581,9 @@
       "2000°C"
     ],
     "correct_answer": "1769°C",
-    "explanation": "[CONFLICT: 1769°C vs 1500°C] ",
+    "explanation": "Platinum melts around 1768–1769°C.",
     "source_pdf": "JSMU PHARM D Entry Test Held on 3 January 2025.txt",
     "tags": [
-      "key_conflict",
       "merged_duplicate"
     ]
   },
@@ -2608,10 +2600,9 @@
       "1200°C"
     ],
     "correct_answer": "840°C",
-    "explanation": "[CONFLICT: 840°C vs 450°C] ",
+    "explanation": "Calcium melts around 842°C (closest to 840°C).",
     "source_pdf": "JSMU PHARM D Entry Test Held on 3 January 2025.txt",
     "tags": [
-      "key_conflict",
       "merged_duplicate"
     ]
   },
