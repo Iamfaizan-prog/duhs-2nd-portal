@@ -1,0 +1,178 @@
+[
+  {
+    "q": "Formula for work done is:",
+    "answers": [
+      "C",
+      "B"
+    ],
+    "files": [
+      "aistudio.json",
+      "aistudio.json"
+    ]
+  },
+  {
+    "q": "A substance with 75% carbon and 25% hydrogen likely represents:",
+    "answers": [
+      "D",
+      "C"
+    ],
+    "files": [
+      "aistudio.json",
+      "aistudio.json"
+    ]
+  },
+  {
+    "q": "Displacement is a ______ quantity.",
+    "answers": [
+      "C",
+      "B"
+    ],
+    "files": [
+      "aistudio.json",
+      "aistudio.json"
+    ]
+  },
+  {
+    "q": "Number of electrons in d-subshell is:",
+    "answers": [
+      "C",
+      "B"
+    ],
+    "files": [
+      "aistudio.json",
+      "aistudio.json"
+    ]
+  },
+  {
+    "q": "Atomic number of Cesium is:",
+    "answers": [
+      "B",
+      "A"
+    ],
+    "files": [
+      "aistudio.json",
+      "aistudio.json"
+    ]
+  },
+  {
+    "q": "Melting point of platinum is approximately:",
+    "answers": [
+      "C",
+      "B"
+    ],
+    "files": [
+      "aistudio.json",
+      "aistudio.json"
+    ]
+  },
+  {
+    "q": "Calcium has melting point near:",
+    "answers": [
+      "C",
+      "B"
+    ],
+    "files": [
+      "aistudio.json",
+      "aistudio.json"
+    ]
+  },
+  {
+    "q": "Viscosity of glycerin at 20°C is approximately:",
+    "answers": [
+      "D",
+      "C"
+    ],
+    "files": [
+      "aistudio.json",
+      "aistudio.json"
+    ]
+  },
+  {
+    "q": "SI unit of temperature is:",
+    "answers": [
+      "B",
+      "C"
+    ],
+    "files": [
+      "aistudio.json",
+      "deepseeek.json"
+    ]
+  },
+  {
+    "q": "Radian is unit of?",
+    "answers": [
+      "C",
+      "B"
+    ],
+    "files": [
+      "deepseeek.json",
+      "deepseeek.json"
+    ]
+  },
+  {
+    "q": "1 kg = ?",
+    "answers": [
+      "B",
+      "C"
+    ],
+    "files": [
+      "deepseeek.json",
+      "deepseeek.json"
+    ]
+  },
+  {
+    "q": "Time for Earth’s rotation about axis:",
+    "answers": [
+      "D",
+      "B"
+    ],
+    "files": [
+      "aistudio.json",
+      "deepseeek.json"
+    ]
+  },
+  {
+    "q": "Photocell electron emission increases with:",
+    "answers": [
+      "B",
+      "A"
+    ],
+    "files": [
+      "aistudio.json",
+      "deepseeek.json"
+    ]
+  },
+  {
+    "q": "Water has high boiling point due to:",
+    "answers": [
+      "D",
+      "A"
+    ],
+    "files": [
+      "aistudio.json",
+      "deepseeek.json"
+    ]
+  },
+  {
+    "q": "Duralumin composition of Al:",
+    "answers": [
+      "A",
+      "C"
+    ],
+    "files": [
+      "aistudio.json",
+      "deepseeek.json"
+    ]
+  },
+  {
+    "q": "Methyl orange in acidic solutions is:",
+    "answers": [
+      "D",
+      "C"
+    ],
+    "files": [
+      "aistudio.json",
+      "deepseeek.json"
+    ]
+  }
+]

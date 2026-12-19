@@ -1,0 +1,566 @@
+bank_id,section,topic,subtopic,answer,key_status,dup_count,source_file,question
+JSMU-0001,Chemistry,Stoichiometry & Mole,"Moles, Formulas & Gas Laws",,missing,1,aistudio.json,"According to Boyle's law, at constant temperature, the volume of a fixed mass of gas is inversely proportional to its:"
+JSMU-0002,Chemistry,Stoichiometry & Mole,"Moles, Formulas & Gas Laws",,missing,1,aistudio.json,"The number of moles in 44 g of CO2 is (C=12, O=16):"
+JSMU-0003,Chemistry,Thermodynamics & Equilibria,"Energetics, Phase & Acids/Bases",,missing,1,aistudio.json,Which of the following is the strongest acid?
+JSMU-0004,Chemistry,Atomic Structure,"Subshells, Quantum & Periodicity",,missing,1,aistudio.json,The atomic number of an element represents the number of:
+JSMU-0005,Chemistry,Chemical Bonding,Bonds & Geometry,,missing,1,aistudio.json,Which type of intermolecular force is present between water (H2O) molecules?
+JSMU-0006,Chemistry,General / Unclassified,Needs Review,,missing,1,aistudio.json,The general formula for alkanes is:
+JSMU-0007,Chemistry,Inorganic & Metallurgy,"Salts, Reactions & Ores",,missing,1,aistudio.json,Which metal is extracted from bauxite ore?
+JSMU-0008,Chemistry,Atomic Structure,"Subshells, Quantum & Periodicity",,missing,1,aistudio.json,"In the periodic table, atomic radius generally ________ as you move from left to right across a period."
+JSMU-0009,Chemistry,Thermodynamics & Equilibria,"Energetics, Phase & Acids/Bases",,missing,1,aistudio.json,What is the oxidation number of sulfur in H2SO4?
+JSMU-0010,Chemistry,Thermodynamics & Equilibria,"Energetics, Phase & Acids/Bases",,missing,1,aistudio.json,"Which gas is known as ""laughing gas""?"
+JSMU-0011,Chemistry,Stoichiometry & Mole,"Moles, Formulas & Gas Laws",,missing,1,aistudio.json,The bond angle in a linear molecule (like BeCl2 or CO2) is:
+JSMU-0012,Chemistry,Inorganic & Metallurgy,"Salts, Reactions & Ores",,missing,1,aistudio.json,Which of the following is a transition element?
+JSMU-0013,Chemistry,Thermodynamics & Equilibria,"Energetics, Phase & Acids/Bases",,missing,1,aistudio.json,The conversion of a solid directly into a gas without passing through the liquid state is called:
+JSMU-0014,Chemistry,Thermodynamics & Equilibria,"Energetics, Phase & Acids/Bases",,missing,1,aistudio.json,Which indicator turns pink in a basic solution?
+JSMU-0015,Chemistry,Organic Chemistry,Hydrocarbons & Functional Groups,,missing,1,aistudio.json,Markovnikov's rule applies to the addition of hydrogen halides to:
+JSMU-0016,Chemistry,Thermodynamics & Equilibria,"Energetics, Phase & Acids/Bases",,missing,1,aistudio.json,The pH of pure water at 25°C is:
+JSMU-0017,Chemistry,Thermodynamics & Equilibria,"Energetics, Phase & Acids/Bases",,missing,1,aistudio.json,Which of the following is an endothermic process?
+JSMU-0018,Chemistry,Organic Chemistry,Hydrocarbons & Functional Groups,,missing,1,aistudio.json,Which reagent is used to distinguish between alkenes and alkanes?
+JSMU-0019,Chemistry,Stoichiometry & Mole,"Moles, Formulas & Gas Laws",,missing,1,aistudio.json,The mass of one mole of any substance in grams is equal to its:
+JSMU-0020,Chemistry,Chemical Bonding,Bonds & Geometry,,missing,1,aistudio.json,Which bond is formed by the complete transfer of electrons from one atom to another?
+JSMU-0021,Chemistry,Organic Chemistry,Hydrocarbons & Functional Groups,,missing,1,aistudio.json,Which of the following is a primary alcohol?
+JSMU-0022,Chemistry,Stoichiometry & Mole,"Moles, Formulas & Gas Laws",,missing,1,aistudio.json,"According to Graham's law, the rate of diffusion of a gas is inversely proportional to the square root of its:"
+JSMU-0023,Chemistry,Inorganic & Metallurgy,"Salts, Reactions & Ores",,missing,1,aistudio.json,The ore of iron commonly known as haematite has the formula:
+JSMU-0024,Chemistry,Atomic Structure,"Subshells, Quantum & Periodicity",,missing,1,aistudio.json,Which quantum number describes the orientation of an orbital in space?
+JSMU-0025,Chemistry,Thermodynamics & Equilibria,"Energetics, Phase & Acids/Bases",,missing,1,aistudio.json,What is the conjugate base of HCl?
+JSMU-0026,Physics,Measurement & Units,SI Units & Instruments,,missing,1,aistudio.json,The SI unit of electric charge is:
+JSMU-0027,Physics,Mechanics,"Kinematics, Forces & Energy",,missing,1,aistudio.json,The rate of change of momentum of a body is directly proportional to the applied:
+JSMU-0028,Physics,Mechanics,"Kinematics, Forces & Energy",,missing,1,aistudio.json,Which of the following is a scalar quantity?
+JSMU-0029,Physics,Mechanics,"Kinematics, Forces & Energy",,missing,1,aistudio.json,"If the distance between two point charges is doubled, the electrostatic force between them becomes:"
+JSMU-0030,Physics,Mechanics,"Kinematics, Forces & Energy",,missing,1,aistudio.json,A device that converts mechanical energy into electrical energy is a/an:
+JSMU-0031,Physics,Mechanics,"Kinematics, Forces & Energy",,missing,1,aistudio.json,The speed of light in vacuum is approximately:
+JSMU-0032,Physics,Mechanics,"Kinematics, Forces & Energy",,missing,1,aistudio.json,"In a parallel combination of resistors, the quantity that remains the same across each resistor is:"
+JSMU-0033,Physics,Mechanics,"Kinematics, Forces & Energy",,missing,1,aistudio.json,The energy stored in a stretched spring is called:
+JSMU-0034,Physics,Electricity & Magnetism,Circuits & Fields,,missing,1,aistudio.json,Which law states that the induced EMF opposes the change in magnetic flux that produces it?
+JSMU-0035,Physics,Waves & Optics,"Sound, Light & Lenses",,missing,1,aistudio.json,The frequency of alternating current (AC) commonly supplied in Pakistan is:
+JSMU-0036,Physics,Waves & Optics,"Sound, Light & Lenses",,missing,1,aistudio.json,"A concave mirror forms a real, inverted, and same-size image when the object is placed at:"
+JSMU-0037,Physics,Mechanics,"Kinematics, Forces & Energy",,missing,1,aistudio.json,The slope of a velocity-time graph gives:
+JSMU-0038,Physics,Waves & Optics,"Sound, Light & Lenses",,missing,1,aistudio.json,Which of the following waves cannot travel through a vacuum?
+JSMU-0039,Physics,Mechanics,"Kinematics, Forces & Energy",,missing,1,aistudio.json,Power of an electric appliance operating at 220 V and drawing 2 A of current is:
+JSMU-0040,Physics,Measurement & Units,SI Units & Instruments,,missing,1,aistudio.json,The SI unit of power is:
+JSMU-0041,Physics,General / Unclassified,Needs Review,,missing,1,aistudio.json,Isotopes of an element have the same:
+JSMU-0042,Physics,Mechanics,"Kinematics, Forces & Energy",,missing,1,aistudio.json,A step-up transformer increases:
+JSMU-0043,Physics,Waves & Optics,"Sound, Light & Lenses",,missing,1,aistudio.json,The critical angle is the angle of incidence for which the angle of refraction is:
+JSMU-0044,Physics,Mechanics,"Kinematics, Forces & Energy",,missing,1,aistudio.json,The value of acceleration due to gravity (g) at the surface of the Earth is approximately:
+JSMU-0045,Physics,Electricity & Magnetism,Circuits & Fields,,missing,1,aistudio.json,Which particle has no electric charge?
+JSMU-0046,Chemistry,Thermodynamics & Equilibria,"Energetics, Phase & Acids/Bases",C,verified,1,aistudio.json,Reaction of alcohol with acid yields:
+JSMU-0047,Chemistry,Inorganic & Metallurgy,"Salts, Reactions & Ores",A,verified,1,aistudio.json,Reaction between NH₃ and HCl produces:
+JSMU-0048,Physics,Measurement & Units,SI Units & Instruments,B,verified,1,aistudio.json,Which of the following is not a fundamental quantity?
+JSMU-0049,Physics,Mechanics,"Kinematics, Forces & Energy",B,verified,1,aistudio.json,Speed is the magnitude of:
+JSMU-0050,Physics,Modern Physics,Atomic & Nuclear,C,verified,1,aistudio.json,Branch of physics dealing with subatomic particles is called:
+JSMU-0051,Physics,Mechanics,"Kinematics, Forces & Energy",C,verified,1,aistudio.json,A body covering equal distances in equal time intervals shows:
+JSMU-0052,Physics,Waves & Optics,"Sound, Light & Lenses",B,verified,1,aistudio.json,The wavelength 0.33 nm corresponds to:
+JSMU-0053,Physics,Waves & Optics,"Sound, Light & Lenses",A,verified,1,aistudio.json,The lowest frequency is observed in:
+JSMU-0054,Physics,Mechanics,"Kinematics, Forces & Energy",C,verified,1,aistudio.json,The dimensional formula of force is:
+JSMU-0055,Physics,Measurement & Units,SI Units & Instruments,D,verified,1,aistudio.json,SI unit of torque is:
+JSMU-0056,Chemistry,Stoichiometry & Mole,"Moles, Formulas & Gas Laws",B,verified,0,aistudio.json,"According to Charles’ law, for a given mass of gas:"
+JSMU-0057,Chemistry,Atomic Structure,"Subshells, Quantum & Periodicity",B,verified,1,aistudio.json,Isotopes differ in:
+JSMU-0058,Chemistry,Atomic Structure,"Subshells, Quantum & Periodicity",B,verified,1,aistudio.json,A substance existing in more than one crystalline form is called:
+JSMU-0059,Chemistry,Atomic Structure,"Subshells, Quantum & Periodicity",B,verified,1,aistudio.json,"Down the group, ionization energy:"
+JSMU-0060,Chemistry,General / Unclassified,Needs Review,C,verified,1,aistudio.json,Al³⁺ represents a:
+JSMU-0061,Chemistry,General / Unclassified,Needs Review,B,verified,1,aistudio.json,Filter paper is used to separate:
+JSMU-0062,Chemistry,General / Unclassified,Needs Review,B,verified,1,aistudio.json,The chemical name of washing soda is:
+JSMU-0063,Physics,Measurement & Units,SI Units & Instruments,C,verified,1,aistudio.json,The SI unit of temperature is:
+JSMU-0064,Chemistry,Thermodynamics & Equilibria,"Energetics, Phase & Acids/Bases",B,verified,0,aistudio.json,Which process converts sugar into alcohol?
+JSMU-0065,Chemistry,General / Unclassified,Needs Review,B,verified,1,aistudio.json,Which of the following is a homogeneous mixture?
+JSMU-0066,Chemistry,Atomic Structure,"Subshells, Quantum & Periodicity",B,verified,1,aistudio.json,Element having atomic number 8 is:
+JSMU-0067,Physics,General / Unclassified,Needs Review,A,verified,1,aistudio.json,Water freezes at:
+JSMU-0068,Physics,Electricity & Magnetism,Circuits & Fields,B,verified,1,aistudio.json,Which particle has a negative charge?
+JSMU-0069,Chemistry,Stoichiometry & Mole,"Moles, Formulas & Gas Laws",C,verified,1,aistudio.json,The main component of air is:
+JSMU-0070,Chemistry,Atomic Structure,"Subshells, Quantum & Periodicity",B,verified,1,aistudio.json,The atomic number represents the number of:
+JSMU-0071,Physics,Mechanics,"Kinematics, Forces & Energy",A,verified,1,aistudio.json,The velocity of light is approximately:
+JSMU-0072,Chemistry,Stoichiometry & Mole,"Moles, Formulas & Gas Laws",B,verified,0,aistudio.json,Gas showing least density is:
+JSMU-0073,Physics,Measurement & Units,SI Units & Instruments,B,verified,1,aistudio.json,The SI unit of pressure is:
+JSMU-0074,Physics,Modern Physics,Atomic & Nuclear,B,verified,0,aistudio.json,The center of an atom is called:
+JSMU-0075,Chemistry,General / Unclassified,Needs Review,B,verified,1,aistudio.json,The most abundant element in the universe is:
+JSMU-0076,Chemistry,General / Unclassified,Needs Review,C,verified,1,aistudio.json,Chemical symbol of Sodium is:
+JSMU-0077,Physics,Measurement & Units,SI Units & Instruments,B,verified,1,aistudio.json,The device used to measure electric current is:
+JSMU-0078,Physics,Mechanics,"Kinematics, Forces & Energy",A,verified,1,aistudio.json,The energy possessed by a moving body is:
+JSMU-0079,Chemistry,General / Unclassified,Needs Review,B,verified,1,aistudio.json,A neutral atom becomes an ion by:
+JSMU-0080,Physics,Mechanics,"Kinematics, Forces & Energy",B,verified,1,aistudio.json,The force opposing motion is called:
+JSMU-0081,Chemistry,General / Unclassified,Needs Review,B,verified,1,aistudio.json,The atomic mass of carbon is:
+JSMU-0082,Chemistry,General / Unclassified,Needs Review,B,verified,1,aistudio.json,Example of chemical change:
+JSMU-0083,Physics,General / Unclassified,Needs Review,B,verified,1,aistudio.json,The law stating V/T = constant is:
+JSMU-0084,Physics,Electricity & Magnetism,Circuits & Fields,C,verified,1,aistudio.json,Which particle has no charge?
+JSMU-0085,Chemistry,General / Unclassified,Needs Review,B,verified,1,aistudio.json,Element with symbol “O” is:
+JSMU-0086,Chemistry,Thermodynamics & Equilibria,"Energetics, Phase & Acids/Bases",A,verified,1,aistudio.json,Acid + Base reaction produces:
+JSMU-0087,Chemistry,General / Unclassified,Needs Review,A,verified,1,aistudio.json,The nucleus of an atom contains:
+JSMU-0088,Chemistry,Thermodynamics & Equilibria,"Energetics, Phase & Acids/Bases",A,verified,1,aistudio.json,Which gas turns lime water milky?
+JSMU-0089,Physics,Measurement & Units,SI Units & Instruments,C,verified,1,aistudio.json,Device used to measure temperature:
+JSMU-0090,Chemistry,Thermodynamics & Equilibria,"Energetics, Phase & Acids/Bases",B,verified,1,aistudio.json,Acid present in lemon is:
+JSMU-0091,Physics,Measurement & Units,SI Units & Instruments,A,verified,1,aistudio.json,SI unit of electric charge is:
+JSMU-0092,Physics,Mechanics,"Kinematics, Forces & Energy",B,verified,1,aistudio.json,The ratio of mass to volume of a substance is:
+JSMU-0093,Chemistry,Atomic Structure,"Subshells, Quantum & Periodicity",B,verified,0,aistudio.json,The first element in the periodic table is:
+JSMU-0094,Physics,Electricity & Magnetism,Circuits & Fields,B,verified,1,aistudio.json,Dielectric material between capacitor plates:
+JSMU-0095,Physics,General / Unclassified,Needs Review,C,verified,1,aistudio.json,Time for radioactive element to decay to half:
+JSMU-0096,Physics,Modern Physics,Atomic & Nuclear,C,verified,1,aistudio.json,Electron and positron converting to photons:
+JSMU-0097,Physics,Waves & Optics,"Sound, Light & Lenses",C,verified,1,aistudio.json,Phenomenon showing wave nature of light:
+JSMU-0098,Physics,General / Unclassified,Needs Review,,missing,1,aistudio.json,Process shown in P-V graph: (Details missing)
+JSMU-0099,Physics,Mechanics,"Kinematics, Forces & Energy",D,verified,1,aistudio.json,Kinetic equations valid when acceleration is:
+JSMU-0100,Physics,Mechanics,"Kinematics, Forces & Energy",B,verified,1,aistudio.json,Potential energy at extreme positions in SHM:
+JSMU-0101,Physics,Electricity & Magnetism,Circuits & Fields,B,verified,1,aistudio.json,"Constant current through coil, induced emf:"
+JSMU-0102,Physics,General / Unclassified,Needs Review,D,verified,1,aistudio.json,Law of heat exchange determines:
+JSMU-0103,Physics,Mechanics,"Kinematics, Forces & Energy",C,verified,1,aistudio.json,Force on housefly when hit by car:
+JSMU-0104,Physics,Waves & Optics,"Sound, Light & Lenses",B,verified,1,aistudio.json,Visible light wavelength range:
+JSMU-0105,Physics,General / Unclassified,Needs Review,A,verified,1,aistudio.json,Efficiency of Carnot engine (177°C to 77°C):
+JSMU-0106,Physics,Waves & Optics,"Sound, Light & Lenses",A,verified,1,aistudio.json,Light bending around obstacle:
+JSMU-0107,Physics,Modern Physics,Atomic & Nuclear,C,verified,1,aistudio.json,Mass of nucleus in free state:
+JSMU-0108,Physics,Mechanics,"Kinematics, Forces & Energy",B,verified,1,aistudio.json,Couple moment is:
+JSMU-0109,Physics,Waves & Optics,"Sound, Light & Lenses",C,verified,1,aistudio.json,Wave not needing material medium:
+JSMU-0110,Physics,General / Unclassified,Needs Review,D,verified,1,aistudio.json,Natural decay of heavy nuclides:
+JSMU-0111,Physics,Electricity & Magnetism,Circuits & Fields,A,verified,1,aistudio.json,PN junction converts AC to DC:
+JSMU-0112,Physics,General / Unclassified,Needs Review,A,verified,1,aistudio.json,Beta emission effect on mass number:
+JSMU-0113,Physics,General / Unclassified,Needs Review,D,verified,1,aistudio.json,Atomic number Z represents:
+JSMU-0114,Physics,General / Unclassified,Needs Review,,missing,1,aistudio.json,Bimetallic thermostat is example of: (Question unclear)
+JSMU-0115,Physics,Electricity & Magnetism,Circuits & Fields,D,verified,1,aistudio.json,"Increasing cross-sectional area of conductor, resistance:"
+JSMU-0116,Physics,Mechanics,"Kinematics, Forces & Energy",C,verified,1,aistudio.json,Cyclist position at t=2s (given motion eq):
+JSMU-0117,Physics,Mechanics,"Kinematics, Forces & Energy",D,verified,1,aistudio.json,Energy to eject electron in photoelectric effect:
+JSMU-0118,Physics,Mechanics,"Kinematics, Forces & Energy",A,verified,1,aistudio.json,Gas volume increases by:
+JSMU-0119,Physics,General / Unclassified,Needs Review,D,conflict,1,aistudio.json,Time for Earth’s rotation about axis:
+JSMU-0120,Physics,General / Unclassified,Needs Review,D,verified,1,aistudio.json,Adding impurities to semiconductors:
+JSMU-0121,Physics,Electricity & Magnetism,Circuits & Fields,C,verified,1,aistudio.json,Potential difference across conductor moved in magnetic field:
+JSMU-0122,Physics,Waves & Optics,"Sound, Light & Lenses",B,conflict,1,aistudio.json,Photocell electron emission increases with:
+JSMU-0123,Physics,Electricity & Magnetism,Circuits & Fields,A,verified,1,aistudio.json,Charge flow in 10 min with 2A current:
+JSMU-0124,Physics,General / Unclassified,Needs Review,B,verified,1,aistudio.json,Elements emitting invisible radiations:
+JSMU-0125,Chemistry,General / Unclassified,Needs Review,,missing,1,aistudio.json,Chain isomers of C5H12: (Not answered in text)
+JSMU-0126,Chemistry,Thermodynamics & Equilibria,"Energetics, Phase & Acids/Bases",D,verified,1,aistudio.json,Pure carbon compound used as reducing agent:
+JSMU-0127,Chemistry,Thermodynamics & Equilibria,"Energetics, Phase & Acids/Bases",D,verified,1,aistudio.json,Electricity through water + acid produces:
+JSMU-0128,Chemistry,General / Unclassified,Needs Review,B,verified,1,aistudio.json,Rate ∝ product of active masses:
+JSMU-0129,Chemistry,Inorganic & Metallurgy,"Salts, Reactions & Ores",B,verified,1,aistudio.json,Reaction NOT shown by ketones:
+JSMU-0130,Chemistry,General / Unclassified,Needs Review,D,conflict,1,aistudio.json,Water has high boiling point due to:
+JSMU-0131,Chemistry,Atomic Structure,"Subshells, Quantum & Periodicity",D,verified,1,aistudio.json,Neutron discovered by:
+JSMU-0132,Chemistry,General / Unclassified,Needs Review,B,verified,1,aistudio.json,Lowest reactivity alkyl halide for a given alkyl group:
+JSMU-0133,Chemistry,Thermodynamics & Equilibria,"Energetics, Phase & Acids/Bases",B,verified,1,aistudio.json,Normal pH of blood:
+JSMU-0134,Chemistry,Thermodynamics & Equilibria,"Energetics, Phase & Acids/Bases",B,verified,1,aistudio.json,Decrease in temp for exothermic 2NO + O₂ → 2NO₂ shifts equilibrium:
+JSMU-0135,Chemistry,Thermodynamics & Equilibria,"Energetics, Phase & Acids/Bases",C,verified,1,aistudio.json,Highest oxidation state of N:
+JSMU-0136,Chemistry,General / Unclassified,Needs Review,C,verified,1,aistudio.json,Real gases behave ideally at:
+JSMU-0137,Chemistry,General / Unclassified,Needs Review,,missing,1,aistudio.json,Figure mentioned is: (Not specified)
+JSMU-0138,Chemistry,General / Unclassified,Needs Review,C,verified,1,aistudio.json,Correct decreasing reactivity order for metals:
+JSMU-0139,Chemistry,General / Unclassified,Needs Review,B,verified,1,aistudio.json,Significant figures in 00.4793:
+JSMU-0140,Chemistry,General / Unclassified,Needs Review,A,verified,1,aistudio.json,Property depending on amount of matter:
+JSMU-0141,Chemistry,General / Unclassified,Needs Review,D,verified,1,aistudio.json,Bonds between C and N in nitrile:
+JSMU-0142,Chemistry,General / Unclassified,Needs Review,C,verified,1,aistudio.json,Lithium and beryllium have high charge density due to:
+JSMU-0143,Chemistry,General / Unclassified,Needs Review,,missing,1,aistudio.json,Transparent plastic for combs/brushes: (Not answered)
+JSMU-0144,Chemistry,Atomic Structure,"Subshells, Quantum & Periodicity",B,verified,1,aistudio.json,Zwitter ion forms when proton goes from:
+JSMU-0145,Chemistry,General / Unclassified,Needs Review,A,verified,1,aistudio.json,NaCl melting point reduced by adding in Down’s process:
+JSMU-0146,Chemistry,Thermodynamics & Equilibria,"Energetics, Phase & Acids/Bases",D,verified,1,aistudio.json,Reaction 2CO + O₂ → 2CO₂ slow due to activation energy of CO:
+JSMU-0147,Chemistry,Atomic Structure,"Subshells, Quantum & Periodicity",A,verified,1,aistudio.json,Henry Moseley used X-rays to determine:
+JSMU-0148,Chemistry,General / Unclassified,Needs Review,A,verified,1,aistudio.json,Does NOT give iodoform test:
+JSMU-0149,Chemistry,General / Unclassified,Needs Review,D,verified,1,aistudio.json,NOT a meta-directing group:
+JSMU-0150,Chemistry,General / Unclassified,Needs Review,A,conflict,1,aistudio.json,Duralumin composition of Al:
+JSMU-0151,Chemistry,General / Unclassified,Needs Review,D,conflict,1,aistudio.json,Methyl orange in acidic solutions is:
+JSMU-0152,Chemistry,General / Unclassified,Needs Review,C,verified,1,aistudio.json,Concentration of 106 g Na₂CO₃ per dm³:
+JSMU-0153,Physics,Mechanics,"Kinematics, Forces & Energy",,missing,1,aistudio.json,angular acceleration is produced by?
+JSMU-0154,Chemistry,General / Unclassified,Needs Review,water,verified,1,aistudio.json,which of the following has the highest boiling point?
+JSMU-0155,Chemistry,General / Unclassified,Needs Review,,missing,1,aistudio.json,which is more acidic.
+JSMU-0156,Physics,Mechanics,"Kinematics, Forces & Energy",,missing,1,aistudio.json,Motion of molecules in gaseous state is called?
+JSMU-0157,Chemistry,General / Unclassified,Needs Review,,missing,0,aistudio.json,which of the following elements are most abundant in the human body?
+JSMU-0158,Chemistry,General / Unclassified,Needs Review,evaporation ( not confirm),verified,1,aistudio.json,filtration of water and ink phenomena is called?
+JSMU-0159,Chemistry,Stoichiometry & Mole,"Moles, Formulas & Gas Laws",,missing,1,aistudio.json,which has highest percentage of hydrogen?
+JSMU-0160,Physics,Electricity & Magnetism,Circuits & Fields,,missing,1,aistudio.json,if reistance is 0.5 ohm then conductance will be?
+JSMU-0161,Chemistry,Atomic Structure,"Subshells, Quantum & Periodicity",,missing,1,aistudio.json,if neutron is add in hydrogen than it is called as?
+JSMU-0162,Chemistry,Stoichiometry & Mole,"Moles, Formulas & Gas Laws",,missing,1,aistudio.json,what is the moleof CO2 in 8.0 grams of oxygen?
+JSMU-0163,Physics,General / Unclassified,Needs Review,,missing,1,aistudio.json,enistein equation?
+JSMU-0164,Physics,Measurement & Units,SI Units & Instruments,,missing,1,aistudio.json,unit of current
+JSMU-0165,Physics,General / Unclassified,Needs Review,,missing,1,aistudio.json,microsecond is equal to?
+JSMU-0166,Physics,General / Unclassified,Needs Review,,missing,1,aistudio.json,radioactive hydrogen is?
+JSMU-0167,Chemistry,General / Unclassified,Needs Review,its polarity and specific heat,verified,1,aistudio.json,water is best solvent due to?
+JSMU-0168,Physics,General / Unclassified,Needs Review,subatomic particles,verified,1,aistudio.json,"proton, electron and neutron are?"
+JSMU-0169,Chemistry,Atomic Structure,"Subshells, Quantum & Periodicity",B,verified,0,aistudio.json,The radioactive isotope of hydrogen is:
+JSMU-0170,Chemistry,General / Unclassified,Needs Review,B,verified,1,aistudio.json,The chemical symbol of Gold is:
+JSMU-0171,Chemistry,General / Unclassified,Needs Review,B,verified,1,aistudio.json,The chemical symbol of Silver is:
+JSMU-0172,Chemistry,Organic Chemistry,Hydrocarbons & Functional Groups,B,verified,1,aistudio.json,Formula of Methane is:
+JSMU-0173,Chemistry,General / Unclassified,Needs Review,A,verified,1,aistudio.json,Formula of Hydrogen Peroxide is:
+JSMU-0174,Chemistry,General / Unclassified,Needs Review,A,verified,1,aistudio.json,Formula of water is:
+JSMU-0175,Chemistry,General / Unclassified,Needs Review,A,verified,1,aistudio.json,Formula of Amines is:
+JSMU-0176,Chemistry,General / Unclassified,Needs Review,B,verified,1,aistudio.json,Formula of ammonia is:
+JSMU-0177,Chemistry,Atomic Structure,"Subshells, Quantum & Periodicity",B,verified,1,aistudio.json,The atomic number of Sodium is:
+JSMU-0178,Physics,Measurement & Units,SI Units & Instruments,A,verified,0,aistudio.json,Unit of energy/work is:
+JSMU-0179,Physics,Measurement & Units,SI Units & Instruments,C,verified,0,aistudio.json,Unit of electric current is:
+JSMU-0180,Physics,General / Unclassified,Needs Review,A,verified,0,aistudio.json,One microsecond is equal to:
+JSMU-0181,Chemistry,Atomic Structure,"Subshells, Quantum & Periodicity",A,verified,1,aistudio.json,Tritium is an isotope of:
+JSMU-0182,Chemistry,General / Unclassified,Needs Review,A,verified,1,aistudio.json,The basic unit of chemical elements is:
+JSMU-0183,Chemistry,Thermodynamics & Equilibria,"Energetics, Phase & Acids/Bases",B,verified,1,aistudio.json,Chemical formula of oxygen gas is:
+JSMU-0184,Chemistry,Atomic Structure,"Subshells, Quantum & Periodicity",A,verified,1,aistudio.json,Atomic number represents number of:
+JSMU-0185,Chemistry,Organic Chemistry,Hydrocarbons & Functional Groups,B,verified,1,aistudio.json,Common element in all organic compounds is:
+JSMU-0186,Chemistry,General / Unclassified,Needs Review,A,verified,1,aistudio.json,H₂O₂ is used as:
+JSMU-0187,Chemistry,General / Unclassified,Needs Review,B,verified,1,aistudio.json,The element symbol ‘C’ represents:
+JSMU-0188,Chemistry,General / Unclassified,Needs Review,A,verified,1,aistudio.json,CNOP represents:
+JSMU-0189,Physics,Measurement & Units,SI Units & Instruments,B,verified,1,aistudio.json,The SI unit of current is:
+JSMU-0190,Physics,Measurement & Units,SI Units & Instruments,A,verified,1,aistudio.json,Unit of work or energy is:
+JSMU-0191,Physics,General / Unclassified,Needs Review,A,verified,1,aistudio.json,One microsecond equals:
+JSMU-0192,Physics,Measurement & Units,SI Units & Instruments,B,verified,1,aistudio.json,Speed is a:
+JSMU-0193,Physics,Mechanics,"Kinematics, Forces & Energy",B,verified,1,aistudio.json,Force is measured in:
+JSMU-0194,Physics,Measurement & Units,SI Units & Instruments,A,verified,1,aistudio.json,Unit of power is:
+JSMU-0195,Physics,Mechanics,"Kinematics, Forces & Energy",A,verified,1,aistudio.json,Work is equal to:
+JSMU-0196,Physics,Measurement & Units,SI Units & Instruments,A,verified,1,aistudio.json,The instrument to measure electric current is:
+JSMU-0197,Physics,General / Unclassified,Needs Review,A,verified,1,aistudio.json,The formula for potential difference is:
+JSMU-0198,Physics,Mechanics,"Kinematics, Forces & Energy",B,verified,1,aistudio.json,The rate of doing work is called:
+JSMU-0199,Physics,Measurement & Units,SI Units & Instruments,B,verified,2,aistudio.json,SI unit of frequency is:
+JSMU-0200,Physics,Waves & Optics,"Sound, Light & Lenses",C,verified,1,aistudio.json,Sound travels fastest in:
+JSMU-0201,Physics,Measurement & Units,SI Units & Instruments,B,verified,1,aistudio.json,Light year is the unit of:
+JSMU-0202,Physics,Modern Physics,Atomic & Nuclear,B,verified,1,aistudio.json,The center of the atom is called:
+JSMU-0203,Physics,Measurement & Units,SI Units & Instruments,A,verified,1,aistudio.json,Electric resistance unit is:
+JSMU-0204,Physics,Electricity & Magnetism,Circuits & Fields,B,verified,1,aistudio.json,Charge of an electron is:
+JSMU-0205,Physics,Mechanics,"Kinematics, Forces & Energy",A,verified,1,aistudio.json,The energy stored in a moving object is:
+JSMU-0206,Physics,Waves & Optics,"Sound, Light & Lenses",A,verified,1,aistudio.json,Reflection of sound is called:
+JSMU-0207,Physics,Measurement & Units,SI Units & Instruments,B,verified,1,aistudio.json,The device used to measure voltage is:
+JSMU-0208,Physics,General / Unclassified,Needs Review,A,verified,1,aistudio.json,1 horsepower is equal to:
+JSMU-0209,Chemistry,Thermodynamics & Equilibria,"Energetics, Phase & Acids/Bases",,missing,1,aistudio.json,the gas atom responsible for depletion of ozone layer is?
+JSMU-0210,Chemistry,Stoichiometry & Mole,"Moles, Formulas & Gas Laws",,missing,1,aistudio.json,which of the following is responsible for acid rain.
+JSMU-0211,Chemistry,General / Unclassified,Needs Review,,missing,1,aistudio.json,isomers of compound must have same?
+JSMU-0212,Chemistry,General / Unclassified,Needs Review,,missing,1,aistudio.json,indicators are complex molecules that themselves are?
+JSMU-0213,Chemistry,Chemical Bonding,Bonds & Geometry,,missing,1,aistudio.json,"when the product of the ionic concentration is equal to the solubility product , the solution Is said to exist in?"
+JSMU-0214,Chemistry,General / Unclassified,Needs Review,,missing,1,aistudio.json,total number of possible isomers of hexane is?
+JSMU-0215,Chemistry,General / Unclassified,Needs Review,,missing,1,aistudio.json,position isomerism is not possible in?
+JSMU-0216,Chemistry,Thermodynamics & Equilibria,"Energetics, Phase & Acids/Bases",,missing,1,aistudio.json,methane is commonly known as?
+JSMU-0217,Chemistry,Organic Chemistry,Hydrocarbons & Functional Groups,,missing,1,aistudio.json,reaction of alkyl halide with sodium metal in anhydrous ether solvent to produce alkane is known as?
+JSMU-0218,Chemistry,Inorganic & Metallurgy,"Salts, Reactions & Ores",,missing,1,aistudio.json,the rate at which a substance reacts is proportional to its active massand rate of chemical reaction is proportional to the product of active mass of reaction is:
+JSMU-0219,Chemistry,Stoichiometry & Mole,"Moles, Formulas & Gas Laws",,missing,1,aistudio.json,percentage of ethene in coal is?
+JSMU-0220,Chemistry,Organic Chemistry,Hydrocarbons & Functional Groups,,missing,1,aistudio.json,which of the following can be used as test of unsaturation?
+JSMU-0221,Chemistry,General / Unclassified,Needs Review,,missing,1,aistudio.json,which of the following compound can decolorize potassium per magnate?
+JSMU-0222,Chemistry,General / Unclassified,Needs Review,,missing,1,aistudio.json,raney nickel is an active form of nickel used as catalyst in:
+JSMU-0223,Chemistry,General / Unclassified,Needs Review,,missing,1,aistudio.json,structure of benzene was given by?
+JSMU-0224,Chemistry,Organic Chemistry,Hydrocarbons & Functional Groups,,missing,1,aistudio.json,which compound is used in antipolio vaccine?
+JSMU-0225,Chemistry,Inorganic & Metallurgy,"Salts, Reactions & Ores",,missing,1,aistudio.json,canizaro reaction is?
+JSMU-0226,Chemistry,General / Unclassified,Needs Review,,missing,1,aistudio.json,tollen’s test is also known as?
+JSMU-0227,Chemistry,Thermodynamics & Equilibria,"Energetics, Phase & Acids/Bases",,missing,1,aistudio.json,glacial acidic acid is?
+JSMU-0228,Chemistry,Thermodynamics & Equilibria,"Energetics, Phase & Acids/Bases",,missing,1,aistudio.json,decarbo-oxylation of sodium acetate produce?
+JSMU-0229,Chemistry,General / Unclassified,Needs Review,,missing,1,aistudio.json,ethyl acetate can be used to produce flavor of?
+JSMU-0230,Physics,General / Unclassified,Needs Review,,missing,1,aistudio.json,minimum exctitation potential of bohr’s first orbit in hydrogen atom is?
+JSMU-0231,Physics,General / Unclassified,Needs Review,,missing,1,aistudio.json,which of the following cannot be emitted by radioactive substances during their decay?
+JSMU-0232,Physics,General / Unclassified,Needs Review,,missing,1,aistudio.json,radioactivity can be affected by /
+JSMU-0233,Physics,Electricity & Magnetism,Circuits & Fields,,missing,1,aistudio.json,coulemb’s law is applicapable to?
+JSMU-0234,Physics,Measurement & Units,SI Units & Instruments,,missing,0,aistudio.json,the angular arrangement of space position of the atom in a crystal is called?
+JSMU-0235,Chemistry,General / Unclassified,Needs Review,C6H12,verified,0,aistudio.json,Cyclo hexane formula
+JSMU-0236,Chemistry,General / Unclassified,Needs Review,have different boiling points,verified,0,aistudio.json,Crude oil can be separated by fractional distillation because it
+JSMU-0237,Chemistry,General / Unclassified,Needs Review,carbon monoxide,verified,0,aistudio.json,A sample of air bubbled in pure water gh changes from 7 to 6 due to
+JSMU-0238,Chemistry,Thermodynamics & Equilibria,"Energetics, Phase & Acids/Bases",argon,verified,0,aistudio.json,Least common gas in air
+JSMU-0239,Chemistry,Atomic Structure,"Subshells, Quantum & Periodicity",decrease,verified,0,aistudio.json,Ionization energy from top to bottom
+JSMU-0240,Chemistry,Thermodynamics & Equilibria,"Energetics, Phase & Acids/Bases",buffer,verified,0,aistudio.json,Solution tend to resist ph change
+JSMU-0241,Chemistry,General / Unclassified,Needs Review,oxide,verified,0,aistudio.json,Corrosion of metal produce
+JSMU-0242,Chemistry,Stoichiometry & Mole,"Moles, Formulas & Gas Laws",0.01M,verified,0,aistudio.json,18gm of glucose in 1000gm of solution of glucose the molar concentration of glucose
+JSMU-0243,Chemistry,Atomic Structure,"Subshells, Quantum & Periodicity",no of neutron,verified,0,aistudio.json,Isotope differ in
+JSMU-0244,Chemistry,Atomic Structure,"Subshells, Quantum & Periodicity",no of electrons,verified,0,aistudio.json,Modern periodic law is based on
+JSMU-0245,Chemistry,General / Unclassified,Needs Review,chlorides of calcium and magnisum,verified,0,aistudio.json,Water said to be permentilly hard when it contain
+JSMU-0246,Chemistry,Thermodynamics & Equilibria,"Energetics, Phase & Acids/Bases",N2O,verified,0,aistudio.json,Formula of laughing gas
+JSMU-0247,Physics,General / Unclassified,Needs Review,randomly in all direction,verified,0,aistudio.json,Gas partciles direction
+JSMU-0248,Physics,Electricity & Magnetism,Circuits & Fields,zero,verified,0,aistudio.json,Strength of Magnetic field at center
+JSMU-0249,Physics,General / Unclassified,Needs Review,kepler,verified,0,aistudio.json,First of all G was measured in lab by
+JSMU-0250,Physics,Mechanics,"Kinematics, Forces & Energy",diapter,verified,0,aistudio.json,Power of lens measured in
+JSMU-0251,Physics,General / Unclassified,Needs Review,rectifier,verified,0,aistudio.json,Device convertac to dc is
+JSMU-0252,Physics,General / Unclassified,Needs Review,6.667*10 NM/KG,verified,0,aistudio.json,Value of gis
+JSMU-0253,Physics,Mechanics,"Kinematics, Forces & Energy",25m/s,verified,0,aistudio.json,Car starts from restand acceleration at 5m/s final velocity after 5 secs
+JSMU-0254,Physics,Waves & Optics,"Sound, Light & Lenses",no sound will hear,verified,0,aistudio.json,A bomb blast on earth sound will heard on earth after
+JSMU-0255,Physics,General / Unclassified,Needs Review,reflectred light,verified,0,aistudio.json,Red cloth seems red because
+JSMU-0256,Physics,General / Unclassified,Needs Review,balmer series,verified,0,aistudio.json,Visible spectrum lies in
+JSMU-0257,Physics,Electricity & Magnetism,Circuits & Fields,30V,verified,0,aistudio.json,A battery whose emt is 40V has a internal resistance of Sohm if this battery is connected to 15ohm resistor R what will be voltage drop across R
+JSMU-0258,Physics,Mechanics,"Kinematics, Forces & Energy",25m,verified,0,aistudio.json,A body start sliding on rough horizontal surface with a speed of 10m/s if the coefficient of frication is 0.2 find distance travelled by body before coming to rest
+JSMU-0259,Physics,Mechanics,"Kinematics, Forces & Energy",480 W,verified,0,aistudio.json,120 volt electrical source and uses 4 amperes of current what is the power generated by motor
+JSMU-0260,Physics,General / Unclassified,Needs Review,10*9,verified,0,aistudio.json,I giga is equal to
+JSMU-0261,Physics,General / Unclassified,Needs Review,Destructive interference,verified,0,aistudio.json,Beats are result of
+JSMU-0262,Physics,Measurement & Units,SI Units & Instruments,B,verified,2,aistudio.json,Unit of work is:
+JSMU-0263,Physics,General / Unclassified,Needs Review,B,verified,2,aistudio.json,"In F = ma, ‘m’ represents:"
+JSMU-0264,Chemistry,Stoichiometry & Mole,"Moles, Formulas & Gas Laws",A,verified,2,aistudio.json,The high boiling point of water is due to its:
+JSMU-0265,Chemistry,Thermodynamics & Equilibria,"Energetics, Phase & Acids/Bases",C,verified,2,aistudio.json,The process where a solid changes directly into gas is called:
+JSMU-0266,Physics,Measurement & Units,SI Units & Instruments,B,verified,2,aistudio.json,The unit of acceleration is:
+JSMU-0267,Physics,Mechanics,"Kinematics, Forces & Energy",C,conflict,2,aistudio.json,Formula for work done is:
+JSMU-0268,Chemistry,General / Unclassified,Needs Review,C,verified,2,aistudio.json,Chromatography is used for:
+JSMU-0269,Chemistry,General / Unclassified,Needs Review,D,conflict,2,aistudio.json,A substance with 75% carbon and 25% hydrogen likely represents:
+JSMU-0270,Physics,Mechanics,"Kinematics, Forces & Energy",C,conflict,2,aistudio.json,Displacement is a ______ quantity.
+JSMU-0271,Physics,Mechanics,"Kinematics, Forces & Energy",B,verified,2,aistudio.json,"When two vectors combine to form a scalar, it is called:"
+JSMU-0272,Chemistry,Atomic Structure,"Subshells, Quantum & Periodicity",C,conflict,2,aistudio.json,Number of electrons in d-subshell is:
+JSMU-0273,Physics,General / Unclassified,Needs Review,D,verified,1,aistudio.json,10⁶ dyne/cm² equals:
+JSMU-0274,Chemistry,Atomic Structure,"Subshells, Quantum & Periodicity",C,verified,2,aistudio.json,Elements of the same group have similar:
+JSMU-0275,Chemistry,Atomic Structure,"Subshells, Quantum & Periodicity",A,verified,2,aistudio.json,The basic unit of an element is:
+JSMU-0276,Physics,Measurement & Units,SI Units & Instruments,A,verified,2,aistudio.json,Joule is the SI unit of:
+JSMU-0277,Physics,Measurement & Units,SI Units & Instruments,B,conflict,3,aistudio.json,SI unit of temperature is:
+JSMU-0278,Physics,Measurement & Units,SI Units & Instruments,B,verified,2,aistudio.json,SI unit of magnetic flux is:
+JSMU-0279,Chemistry,Atomic Structure,"Subshells, Quantum & Periodicity",A,verified,2,aistudio.json,Definition of isotopes:
+JSMU-0280,Physics,Mechanics,"Kinematics, Forces & Energy",B,verified,2,aistudio.json,Speedometer measures:
+JSMU-0281,Chemistry,General / Unclassified,Needs Review,A,verified,2,aistudio.json,The symbol of Mercury is:
+JSMU-0282,Chemistry,Thermodynamics & Equilibria,"Energetics, Phase & Acids/Bases",B,verified,2,aistudio.json,Formula of boric acid is:
+JSMU-0283,Chemistry,Atomic Structure,"Subshells, Quantum & Periodicity",B,conflict,2,aistudio.json,Atomic number of Cesium is:
+JSMU-0284,Chemistry,Atomic Structure,"Subshells, Quantum & Periodicity",B,verified,2,aistudio.json,Horizontal rows in the periodic table are called:
+JSMU-0285,Physics,Mechanics,"Kinematics, Forces & Energy",C,verified,1,aistudio.json,Speed of sound at 100°C is approximately:
+JSMU-0286,Physics,General / Unclassified,Needs Review,B,verified,2,aistudio.json,Pressure is given by the formula:
+JSMU-0287,Physics,Measurement & Units,SI Units & Instruments,A,verified,2,aistudio.json,Pascal is the SI unit of:
+JSMU-0288,Chemistry,Stoichiometry & Mole,"Moles, Formulas & Gas Laws",B,verified,2,aistudio.json,Volume and mole relationship is given by:
+JSMU-0289,Physics,Mechanics,"Kinematics, Forces & Energy",A,verified,2,aistudio.json,Diffraction grating is used for:
+JSMU-0290,Physics,Mechanics,"Kinematics, Forces & Energy",A,verified,2,aistudio.json,Thermodynamics mainly deals with:
+JSMU-0291,Physics,General / Unclassified,Needs Review,B,verified,2,aistudio.json,Resolution of electron microscope is about:
+JSMU-0292,Physics,Mechanics,"Kinematics, Forces & Energy",A,verified,2,aistudio.json,The mass in Newton’s second law refers to:
+JSMU-0293,Physics,Mechanics,"Kinematics, Forces & Energy",B,verified,2,aistudio.json,Momentum is a ______ quantity.
+JSMU-0294,Chemistry,Thermodynamics & Equilibria,"Energetics, Phase & Acids/Bases",B,verified,2,aistudio.json,Combustion reaction involves:
+JSMU-0295,Chemistry,Organic Chemistry,Hydrocarbons & Functional Groups,B,verified,2,aistudio.json,Chemical formula of methane is:
+JSMU-0296,Chemistry,General / Unclassified,Needs Review,B,verified,2,aistudio.json,Formula of baking soda is:
+JSMU-0297,Chemistry,General / Unclassified,Needs Review,C,verified,2,aistudio.json,Symbol of iron is:
+JSMU-0298,Chemistry,General / Unclassified,Needs Review,C,conflict,2,aistudio.json,Melting point of platinum is approximately:
+JSMU-0299,Chemistry,General / Unclassified,Needs Review,C,conflict,2,aistudio.json,Calcium has melting point near:
+JSMU-0300,Physics,Mechanics,"Kinematics, Forces & Energy",B,verified,2,aistudio.json,The only vector quantity in the given options is:
+JSMU-0301,Physics,Mechanics,"Kinematics, Forces & Energy",A,verified,2,aistudio.json,"When a body falls with constant speed, acceleration is:"
+JSMU-0302,Physics,Mechanics,"Kinematics, Forces & Energy",B,verified,2,aistudio.json,Earth’s atmosphere is held by:
+JSMU-0303,Chemistry,Thermodynamics & Equilibria,"Energetics, Phase & Acids/Bases",C,verified,1,aistudio.json,Find pH if H⁺ = 1 × 10⁻⁴ M:
+JSMU-0304,Physics,General / Unclassified,Needs Review,A,verified,2,aistudio.json,Torque formula is:
+JSMU-0305,Physics,Electricity & Magnetism,Circuits & Fields,A,verified,2,aistudio.json,Resistance is given by:
+JSMU-0306,Chemistry,General / Unclassified,Needs Review,C,verified,2,aistudio.json,Definition of chemistry:
+JSMU-0307,Chemistry,Organic Chemistry,Hydrocarbons & Functional Groups,B,verified,2,aistudio.json,Organic chemistry deals with compounds of:
+JSMU-0308,Chemistry,General / Unclassified,Needs Review,A,verified,2,aistudio.json,A solution is a ______ mixture.
+JSMU-0309,Physics,General / Unclassified,Needs Review,D,conflict,2,aistudio.json,Viscosity of glycerin at 20°C is approximately:
+JSMU-0310,Physics,General / Unclassified,Needs Review,C,verified,1,aistudio.json,Heat of vaporization of water is:
+JSMU-0311,Physics,General / Unclassified,Needs Review,D,verified,0,aistudio.json,"10^6 \, \text{dync/cm}^2 equals:"
+JSMU-0312,Physics,Mechanics,"Kinematics, Forces & Energy",B,verified,0,aistudio.json,Speed of sound at 100^\circ \text{C} is approximately:
+JSMU-0313,Chemistry,Thermodynamics & Equilibria,"Energetics, Phase & Acids/Bases",C,verified,0,aistudio.json,"Find pH if H^+ = 1 \times 10^{-4} \, \text{M} :"
+JSMU-0314,Physics,General / Unclassified,Needs Review,A,verified,0,deepseeek.json,What is a Physical Quantity?
+JSMU-0315,Physics,General / Unclassified,Needs Review,C,verified,0,deepseeek.json,Which of the following is a Physical Quantity?
+JSMU-0316,Physics,General / Unclassified,Needs Review,C,verified,0,deepseeek.json,How many Base Quantities are there?
+JSMU-0317,Physics,Measurement & Units,SI Units & Instruments,C,verified,0,deepseeek.json,SI unit of Length is?
+JSMU-0318,Physics,Measurement & Units,SI Units & Instruments,B,verified,0,deepseeek.json,SI unit of Mass is?
+JSMU-0319,Physics,Measurement & Units,SI Units & Instruments,C,verified,0,deepseeek.json,SI unit of Time is?
+JSMU-0320,Physics,Measurement & Units,SI Units & Instruments,C,verified,0,deepseeek.json,SI unit of Electric Current is?
+JSMU-0321,Physics,Measurement & Units,SI Units & Instruments,A,verified,0,deepseeek.json,SI unit of Amount of Substance is?
+JSMU-0322,Physics,Measurement & Units,SI Units & Instruments,B,verified,0,deepseeek.json,SI unit of Luminous Intensity is?
+JSMU-0323,Physics,Measurement & Units,SI Units & Instruments,A,verified,0,deepseeek.json,Symbol of Metre is?
+JSMU-0324,Physics,Measurement & Units,SI Units & Instruments,C,verified,0,deepseeek.json,Symbol of Kilogram is?
+JSMU-0325,Physics,Measurement & Units,SI Units & Instruments,A,verified,0,deepseeek.json,Symbol of Second is?
+JSMU-0326,Physics,Measurement & Units,SI Units & Instruments,A,verified,0,deepseeek.json,Symbol of Kelvin is?
+JSMU-0327,Physics,Measurement & Units,SI Units & Instruments,B,verified,0,deepseeek.json,Symbol of Ampere is?
+JSMU-0328,Physics,Measurement & Units,SI Units & Instruments,B,verified,0,deepseeek.json,Symbol of Mole is?
+JSMU-0329,Physics,Measurement & Units,SI Units & Instruments,B,verified,0,deepseeek.json,Symbol of Candela is?
+JSMU-0330,Physics,Mechanics,"Kinematics, Forces & Energy",C,verified,0,deepseeek.json,Which is NOT a Base Quantity?
+JSMU-0331,Physics,Mechanics,"Kinematics, Forces & Energy",C,verified,0,deepseeek.json,Which is a Base Quantity?
+JSMU-0332,Physics,Measurement & Units,SI Units & Instruments,C,verified,0,deepseeek.json,SI system stands for?
+JSMU-0333,Physics,Measurement & Units,SI Units & Instruments,C,verified,0,deepseeek.json,How many Base Units in SI?
+JSMU-0334,Physics,Measurement & Units,SI Units & Instruments,C,verified,0,deepseeek.json,Thermometer is used to measure?
+JSMU-0335,Physics,Measurement & Units,SI Units & Instruments,B,verified,0,deepseeek.json,Ammeter is used to measure?
+JSMU-0336,Physics,Measurement & Units,SI Units & Instruments,C,verified,0,deepseeek.json,Stopwatch is used to measure?
+JSMU-0337,Physics,Measurement & Units,SI Units & Instruments,B,verified,0,deepseeek.json,Balance is used to measure?
+JSMU-0338,Physics,Measurement & Units,SI Units & Instruments,A,verified,0,deepseeek.json,Metre rule is used to measure?
+JSMU-0339,Physics,Measurement & Units,SI Units & Instruments,C,verified,0,deepseeek.json,Which base quantity has unit Kelvin?
+JSMU-0340,Physics,Measurement & Units,SI Units & Instruments,A,verified,0,deepseeek.json,Which base quantity has unit Ampere?
+JSMU-0341,Physics,Measurement & Units,SI Units & Instruments,B,verified,0,deepseeek.json,Which base quantity has unit Mole?
+JSMU-0342,Physics,Measurement & Units,SI Units & Instruments,B,verified,0,deepseeek.json,Which base quantity has unit Candela?
+JSMU-0343,Physics,General / Unclassified,Needs Review,B,verified,0,deepseeek.json,"Length, Mass, Time are?"
+JSMU-0344,Physics,General / Unclassified,Needs Review,A,verified,0,deepseeek.json,A quantity that can be expressed in numbers is called?
+JSMU-0345,Physics,General / Unclassified,Needs Review,A,verified,0,deepseeek.json,Which of the following is NOT a Physical Quantity?
+JSMU-0346,Physics,Measurement & Units,SI Units & Instruments,B,verified,0,deepseeek.json,SI unit of Length in CGS is?
+JSMU-0347,Physics,Measurement & Units,SI Units & Instruments,B,verified,0,deepseeek.json,SI unit of Mass in CGS is?
+JSMU-0348,Physics,Measurement & Units,SI Units & Instruments,B,verified,0,deepseeek.json,1 metre = ?
+JSMU-0349,Physics,General / Unclassified,Needs Review,B,conflict,1,deepseeek.json,1 kg = ?
+JSMU-0350,Physics,General / Unclassified,Needs Review,B,verified,0,deepseeek.json,1 minute = ?
+JSMU-0351,Physics,General / Unclassified,Needs Review,C,verified,0,deepseeek.json,1 hour = ?
+JSMU-0352,Physics,Measurement & Units,SI Units & Instruments,B,verified,0,deepseeek.json,Which instrument measures small length most accurately?
+JSMU-0353,Physics,General / Unclassified,Needs Review,B,verified,0,deepseeek.json,Derived Units are?
+JSMU-0354,Physics,General / Unclassified,Needs Review,B,verified,0,deepseeek.json,Area is a?
+JSMU-0355,Physics,Measurement & Units,SI Units & Instruments,B,verified,0,deepseeek.json,SI unit of Area is?
+JSMU-0356,Physics,General / Unclassified,Needs Review,A,verified,0,deepseeek.json,Area = ?
+JSMU-0357,Physics,Measurement & Units,SI Units & Instruments,C,verified,0,deepseeek.json,SI unit of Volume is?
+JSMU-0358,Physics,General / Unclassified,Needs Review,A,verified,0,deepseeek.json,Volume = ?
+JSMU-0359,Physics,Measurement & Units,SI Units & Instruments,B,verified,0,deepseeek.json,SI unit of Speed is?
+JSMU-0360,Physics,Mechanics,"Kinematics, Forces & Energy",A,verified,0,deepseeek.json,Speed = ?
+JSMU-0361,Physics,Measurement & Units,SI Units & Instruments,B,verified,0,deepseeek.json,SI unit of Velocity is?
+JSMU-0362,Physics,Measurement & Units,SI Units & Instruments,B,verified,0,deepseeek.json,SI unit of Acceleration is?
+JSMU-0363,Physics,Mechanics,"Kinematics, Forces & Energy",A,verified,0,deepseeek.json,Acceleration = ?
+JSMU-0364,Physics,Measurement & Units,SI Units & Instruments,C,verified,0,deepseeek.json,SI unit of Force is?
+JSMU-0365,Physics,Mechanics,"Kinematics, Forces & Energy",B,verified,0,deepseeek.json,1 Newton = ?
+JSMU-0366,Physics,Mechanics,"Kinematics, Forces & Energy",A,verified,0,deepseeek.json,Force = ?
+JSMU-0367,Physics,Measurement & Units,SI Units & Instruments,B,verified,0,deepseeek.json,SI unit of Work is?
+JSMU-0368,Physics,Mechanics,"Kinematics, Forces & Energy",A,verified,0,deepseeek.json,Work = ?
+JSMU-0369,Physics,Measurement & Units,SI Units & Instruments,B,verified,0,deepseeek.json,SI unit of Energy is?
+JSMU-0370,Physics,Measurement & Units,SI Units & Instruments,C,verified,0,deepseeek.json,SI unit of Power is?
+JSMU-0371,Physics,Mechanics,"Kinematics, Forces & Energy",A,verified,0,deepseeek.json,Power = ?
+JSMU-0372,Physics,Measurement & Units,SI Units & Instruments,B,verified,0,deepseeek.json,SI unit of Pressure is?
+JSMU-0373,Physics,Mechanics,"Kinematics, Forces & Energy",A,verified,0,deepseeek.json,Pressure = ?
+JSMU-0374,Physics,Measurement & Units,SI Units & Instruments,B,verified,0,deepseeek.json,SI unit of Density is?
+JSMU-0375,Physics,General / Unclassified,Needs Review,A,verified,0,deepseeek.json,Density = ?
+JSMU-0376,Physics,Measurement & Units,SI Units & Instruments,A,verified,0,deepseeek.json,SI unit of Momentum is?
+JSMU-0377,Physics,Mechanics,"Kinematics, Forces & Energy",A,verified,0,deepseeek.json,Momentum = ?
+JSMU-0378,Physics,Waves & Optics,"Sound, Light & Lenses",A,verified,0,deepseeek.json,Frequency = ?
+JSMU-0379,Physics,Measurement & Units,SI Units & Instruments,C,verified,0,deepseeek.json,SI unit of Charge is?
+JSMU-0380,Physics,Measurement & Units,SI Units & Instruments,B,verified,0,deepseeek.json,SI unit of Potential Difference is?
+JSMU-0381,Physics,Measurement & Units,SI Units & Instruments,C,verified,0,deepseeek.json,SI unit of Resistance is?
+JSMU-0382,Physics,Measurement & Units,SI Units & Instruments,C,verified,0,deepseeek.json,Which is a Derived Unit?
+JSMU-0383,Physics,Measurement & Units,SI Units & Instruments,D,verified,0,deepseeek.json,Which is NOT a Derived Unit?
+JSMU-0384,Physics,Measurement & Units,SI Units & Instruments,B,verified,0,deepseeek.json,Joule is unit of?
+JSMU-0385,Physics,Measurement & Units,SI Units & Instruments,B,verified,0,deepseeek.json,Watt is unit of?
+JSMU-0386,Physics,Measurement & Units,SI Units & Instruments,B,verified,0,deepseeek.json,Pascal is unit of?
+JSMU-0387,Physics,Measurement & Units,SI Units & Instruments,B,verified,0,deepseeek.json,Newton is unit of?
+JSMU-0388,Physics,General / Unclassified,Needs Review,A,verified,0,deepseeek.json,1 Joule = ?
+JSMU-0389,Physics,General / Unclassified,Needs Review,A,verified,0,deepseeek.json,1 Watt = ?
+JSMU-0390,Physics,General / Unclassified,Needs Review,A,verified,0,deepseeek.json,1 Pascal = ?
+JSMU-0391,Physics,Measurement & Units,SI Units & Instruments,B,verified,0,deepseeek.json,Unit of Torque is?
+JSMU-0392,Physics,Measurement & Units,SI Units & Instruments,A,verified,0,deepseeek.json,Unit of Impulse is?
+JSMU-0393,Physics,Measurement & Units,SI Units & Instruments,B,verified,0,deepseeek.json,Which quantity has unit kg m/s2?
+JSMU-0394,Physics,Measurement & Units,SI Units & Instruments,B,verified,0,deepseeek.json,Which quantity has unit kg m2/s2?
+JSMU-0395,Physics,Measurement & Units,SI Units & Instruments,A,verified,0,deepseeek.json,Which quantity has unit kg / m3?
+JSMU-0396,Physics,Measurement & Units,SI Units & Instruments,B,verified,0,deepseeek.json,Which quantity has unit m/s2?
+JSMU-0397,Physics,Measurement & Units,SI Units & Instruments,C,conflict,1,deepseeek.json,Radian is unit of?
+JSMU-0398,Physics,General / Unclassified,Needs Review,B,verified,0,deepseeek.json,Formula of Radian is?
+JSMU-0399,Physics,General / Unclassified,Needs Review,B,verified,0,deepseeek.json,"In θ = S / r, S is?"
+JSMU-0400,Physics,General / Unclassified,Needs Review,B,verified,0,deepseeek.json,"In θ = S / r, r is?"
+JSMU-0401,Physics,General / Unclassified,Needs Review,B,verified,0,deepseeek.json,"If S = r, then θ = ?"
+JSMU-0402,Physics,General / Unclassified,Needs Review,B,verified,0,deepseeek.json,1 Radian = ?
+JSMU-0403,Physics,General / Unclassified,Needs Review,B,verified,0,deepseeek.json,Full Circle = ?
+JSMU-0404,Physics,General / Unclassified,Needs Review,D,verified,0,deepseeek.json,Full Circle in degrees = ?
+JSMU-0405,Physics,General / Unclassified,Needs Review,A,verified,0,deepseeek.json,Half Circle = ?
+JSMU-0406,Physics,General / Unclassified,Needs Review,C,verified,0,deepseeek.json,Quarter Circle = ?
+JSMU-0407,Physics,General / Unclassified,Needs Review,B,verified,0,deepseeek.json,90° = ?
+JSMU-0408,Physics,General / Unclassified,Needs Review,A,verified,0,deepseeek.json,180° = ?
+JSMU-0409,Physics,General / Unclassified,Needs Review,B,verified,0,deepseeek.json,360° = ?
+JSMU-0410,Physics,Measurement & Units,SI Units & Instruments,D,verified,0,deepseeek.json,Dimension of Radian is?
+JSMU-0411,Physics,General / Unclassified,Needs Review,A,verified,0,deepseeek.json,Why Radian is dimensionless?
+JSMU-0412,Physics,General / Unclassified,Needs Review,B,verified,0,deepseeek.json,Radian is used for?
+JSMU-0413,Physics,General / Unclassified,Needs Review,B,verified,0,deepseeek.json,"If r = 2 m and S = 2 m, θ = ?"
+JSMU-0414,Physics,General / Unclassified,Needs Review,B,verified,0,deepseeek.json,"If r = 2 m and S = 4 m, θ = ?"
+JSMU-0415,Physics,General / Unclassified,Needs Review,B,verified,0,deepseeek.json,"If r = 3 m and S = 6 m, θ = ?"
+JSMU-0416,Physics,General / Unclassified,Needs Review,B,verified,0,deepseeek.json,"If r = 4 m and S = 2 m, θ = ?"
+JSMU-0417,Physics,General / Unclassified,Needs Review,A,verified,0,deepseeek.json,Which is larger?
+JSMU-0418,Physics,General / Unclassified,Needs Review,B,verified,0,deepseeek.json,π value is?
+JSMU-0419,Physics,General / Unclassified,Needs Review,B,verified,0,deepseeek.json,2π Radian in degrees = ?
+JSMU-0420,Physics,Measurement & Units,SI Units & Instruments,B,verified,0,deepseeek.json,Steradian is unit of?
+JSMU-0421,Physics,Measurement & Units,SI Units & Instruments,C,verified,0,deepseeek.json,θ is symbol of?
+JSMU-0422,Physics,General / Unclassified,Needs Review,A,verified,0,deepseeek.json,Arc length formula is?
+JSMU-0423,Physics,General / Unclassified,Needs Review,A,verified,0,deepseeek.json,Radius formula from θ is?
+JSMU-0424,Physics,General / Unclassified,Needs Review,B,verified,0,deepseeek.json,"If θ = 2 Radian and r = 5 m, S = ?"
+JSMU-0425,Physics,General / Unclassified,Needs Review,A,verified,0,deepseeek.json,1 Degree = how many Radians?
+JSMU-0426,Physics,General / Unclassified,Needs Review,A,verified,0,deepseeek.json,1 Radian = how many Degrees?
+JSMU-0427,Physics,Measurement & Units,SI Units & Instruments,B,verified,0,deepseeek.json,Supplementary unit for plane angle is?
+JSMU-0428,Physics,Measurement & Units,SI Units & Instruments,B,verified,0,deepseeek.json,Supplementary unit for solid angle is?
+JSMU-0429,Physics,General / Unclassified,Needs Review,B,verified,0,deepseeek.json,Angle at centre when arc = radius is called?
+JSMU-0430,Physics,General / Unclassified,Needs Review,B,verified,0,deepseeek.json,270° = ?
+JSMU-0431,Physics,Measurement & Units,SI Units & Instruments,B,verified,0,deepseeek.json,What is a Prefix?
+JSMU-0432,Physics,Measurement & Units,SI Units & Instruments,A,verified,0,deepseeek.json,Prefix is added?
+JSMU-0433,Physics,General / Unclassified,Needs Review,B,verified,0,deepseeek.json,Kilo means?
+JSMU-0434,Physics,General / Unclassified,Needs Review,C,verified,0,deepseeek.json,1 km = ?
+JSMU-0435,Physics,Measurement & Units,SI Units & Instruments,B,verified,0,deepseeek.json,Symbol of Kilo is?
+JSMU-0436,Physics,General / Unclassified,Needs Review,B,verified,0,deepseeek.json,Mega = ?
+JSMU-0437,Physics,Measurement & Units,SI Units & Instruments,B,verified,0,deepseeek.json,Symbol of Mega is?
+JSMU-0438,Physics,General / Unclassified,Needs Review,C,verified,0,deepseeek.json,Giga = ?
+JSMU-0439,Physics,Measurement & Units,SI Units & Instruments,B,verified,0,deepseeek.json,Symbol of Giga is?
+JSMU-0440,Physics,General / Unclassified,Needs Review,B,verified,0,deepseeek.json,Tera = ?
+JSMU-0441,Physics,General / Unclassified,Needs Review,B,verified,0,deepseeek.json,Milli = ?
+JSMU-0442,Physics,Measurement & Units,SI Units & Instruments,B,verified,0,deepseeek.json,Symbol of Milli is?
+JSMU-0443,Physics,General / Unclassified,Needs Review,B,verified,0,deepseeek.json,Micro = ?
+JSMU-0444,Physics,Measurement & Units,SI Units & Instruments,C,verified,0,deepseeek.json,Symbol of Micro is?
+JSMU-0445,Physics,General / Unclassified,Needs Review,C,verified,0,deepseeek.json,Nano = ?
+JSMU-0446,Physics,Measurement & Units,SI Units & Instruments,B,verified,0,deepseeek.json,Symbol of Nano is?
+JSMU-0447,Physics,General / Unclassified,Needs Review,B,verified,0,deepseeek.json,Pico = ?
+JSMU-0448,Physics,General / Unclassified,Needs Review,C,verified,0,deepseeek.json,1 mm = ?
+JSMU-0449,Physics,General / Unclassified,Needs Review,B,verified,0,deepseeek.json,1 Micrometre = ?
+JSMU-0450,Physics,General / Unclassified,Needs Review,C,verified,1,deepseeek.json,1 Nanometre = ?
+JSMU-0451,Physics,General / Unclassified,Needs Review,B,verified,0,deepseeek.json,1 Megametre = ?
+JSMU-0452,Physics,General / Unclassified,Needs Review,B,verified,0,deepseeek.json,1 Gigametre = ?
+JSMU-0453,Physics,General / Unclassified,Needs Review,A,verified,0,deepseeek.json,1 mg = ?
+JSMU-0454,Physics,General / Unclassified,Needs Review,B,verified,0,deepseeek.json,1 µg = ?
+JSMU-0455,Physics,General / Unclassified,Needs Review,C,verified,0,deepseeek.json,Which prefix is largest?
+JSMU-0456,Physics,General / Unclassified,Needs Review,C,verified,0,deepseeek.json,Which prefix is smallest?
+JSMU-0457,Physics,General / Unclassified,Needs Review,A,verified,0,deepseeek.json,Deci = ?
+JSMU-0458,Physics,General / Unclassified,Needs Review,B,verified,0,deepseeek.json,Centi = ?
+JSMU-0459,Physics,General / Unclassified,Needs Review,A,verified,0,deepseeek.json,Deca = ?
+JSMU-0460,Physics,General / Unclassified,Needs Review,B,verified,0,deepseeek.json,Hecto = ?
+JSMU-0461,Physics,General / Unclassified,Needs Review,B,verified,0,deepseeek.json,1 cm = ?
+JSMU-0462,Physics,General / Unclassified,Needs Review,A,verified,0,deepseeek.json,1 dm = ?
+JSMU-0463,Physics,Measurement & Units,SI Units & Instruments,C,verified,0,deepseeek.json,Prefix makes unit?
+JSMU-0464,Physics,Mechanics,"Kinematics, Forces & Energy",A,verified,0,deepseeek.json,Why we use Prefix?
+JSMU-0465,Physics,General / Unclassified,Needs Review,C,verified,0,deepseeek.json,2 km = ?
+JSMU-0466,Physics,General / Unclassified,Needs Review,C,verified,0,deepseeek.json,3 mm = ?
+JSMU-0467,Physics,General / Unclassified,Needs Review,B,verified,0,deepseeek.json,5 µm = ?
+JSMU-0468,Physics,General / Unclassified,Needs Review,B,verified,0,deepseeek.json,1 Gigabyte = ?
+JSMU-0469,Physics,General / Unclassified,Needs Review,B,verified,0,deepseeek.json,1 Megabyte = ?
+JSMU-0470,Physics,General / Unclassified,Needs Review,A,verified,0,deepseeek.json,Which is correct order from large to small?
+JSMU-0471,Physics,Measurement & Units,SI Units & Instruments,B,verified,0,deepseeek.json,Kilo + Metre = ?
+JSMU-0472,Physics,Measurement & Units,SI Units & Instruments,B,verified,0,deepseeek.json,Milli + Metre = ?
+JSMU-0473,Physics,Measurement & Units,SI Units & Instruments,A,verified,0,deepseeek.json,Nano + Metre = ?
+JSMU-0474,Physics,General / Unclassified,Needs Review,B,verified,0,deepseeek.json,Micro + Second = ?
+JSMU-0475,Physics,General / Unclassified,Needs Review,B,verified,0,deepseeek.json,Scientific Notation formula is?
+JSMU-0476,Physics,General / Unclassified,Needs Review,B,verified,0,deepseeek.json,"In Scientific Notation, N must be between?"
+JSMU-0477,Physics,General / Unclassified,Needs Review,B,verified,0,deepseeek.json,2500 in Scientific Notation is?
+JSMU-0478,Physics,General / Unclassified,Needs Review,B,verified,0,deepseeek.json,0.001 in Scientific Notation is?
+JSMU-0479,Physics,General / Unclassified,Needs Review,B,verified,0,deepseeek.json,1000 = ?
+JSMU-0480,Physics,General / Unclassified,Needs Review,B,verified,0,deepseeek.json,50000 = ?
+JSMU-0481,Physics,General / Unclassified,Needs Review,B,verified,1,deepseeek.json,"In 6.02 × 1023, N is?"
+JSMU-0482,Physics,Mechanics,"Kinematics, Forces & Energy",B,verified,0,deepseeek.json,Why do we use Scientific Notation?
+JSMU-0483,Physics,Mechanics,"Kinematics, Forces & Energy",B,verified,0,deepseeek.json,Power of a large number is?
+JSMU-0484,Physics,Mechanics,"Kinematics, Forces & Energy",B,verified,0,deepseeek.json,Power of a small number is?
+JSMU-0485,Physics,General / Unclassified,Needs Review,B,verified,0,deepseeek.json,100 = ?
+JSMU-0486,Physics,General / Unclassified,Needs Review,B,verified,0,deepseeek.json,10 = ?
+JSMU-0487,Physics,General / Unclassified,Needs Review,B,verified,0,deepseeek.json,1 = ?
+JSMU-0488,Physics,General / Unclassified,Needs Review,B,verified,0,deepseeek.json,0.1 = ?
+JSMU-0489,Physics,General / Unclassified,Needs Review,B,verified,0,deepseeek.json,0.01 = ?
+JSMU-0490,Physics,General / Unclassified,Needs Review,B,verified,0,deepseeek.json,3000 = ?
+JSMU-0491,Physics,General / Unclassified,Needs Review,B,verified,0,deepseeek.json,45000 = ?
+JSMU-0492,Physics,General / Unclassified,Needs Review,B,verified,0,deepseeek.json,0.0005 = ?
+JSMU-0493,Physics,General / Unclassified,Needs Review,B,verified,0,deepseeek.json,0.0000001 = ?
+JSMU-0494,Physics,General / Unclassified,Needs Review,B,verified,0,deepseeek.json,6000000 = ?
+JSMU-0495,Physics,General / Unclassified,Needs Review,B,verified,0,deepseeek.json,0.002 = ?
+JSMU-0496,Physics,General / Unclassified,Needs Review,B,verified,0,deepseeek.json,Which is NOT in Scientific Notation?
+JSMU-0497,Physics,General / Unclassified,Needs Review,B,verified,0,deepseeek.json,Which is in Scientific Notation?
+JSMU-0498,Physics,General / Unclassified,Needs Review,C,verified,0,deepseeek.json,2.5 × 103 = ?
+JSMU-0499,Physics,General / Unclassified,Needs Review,C,verified,0,deepseeek.json,1.2 × 10−3 = ?
+JSMU-0500,Physics,General / Unclassified,Needs Review,A,verified,0,deepseeek.json,Avogadro number in Scientific Notation is?
+JSMU-0501,Physics,Mechanics,"Kinematics, Forces & Energy",B,verified,0,deepseeek.json,Speed of light = 300000000 m/s in Scientific Notation is?
+JSMU-0502,Physics,General / Unclassified,Needs Review,A,verified,0,deepseeek.json,Mass of electron = 0.000000000000000000000000000000911 kg is?
+JSMU-0503,Physics,Mechanics,"Kinematics, Forces & Energy",B,verified,0,deepseeek.json,"If decimal moves to left, power becomes?"
+JSMU-0504,Physics,Mechanics,"Kinematics, Forces & Energy",B,verified,0,deepseeek.json,"If decimal moves to right, power becomes?"
+JSMU-0505,Physics,General / Unclassified,Needs Review,B,verified,0,deepseeek.json,7500 = ?
+JSMU-0506,Physics,General / Unclassified,Needs Review,B,verified,0,deepseeek.json,0.00025 = ?
+JSMU-0507,Physics,General / Unclassified,Needs Review,A,verified,0,deepseeek.json,120000 = ?
+JSMU-0508,Physics,General / Unclassified,Needs Review,B,verified,0,deepseeek.json,"According to Charles’ law, for a given mass of gas:"
+JSMU-0509,Physics,Mechanics,"Kinematics, Forces & Energy",C,verified,0,deepseeek.json,Energy stored in food is:
+JSMU-0510,Physics,General / Unclassified,Needs Review,B,verified,0,deepseeek.json,Gas showing least density is:
+JSMU-0511,Chemistry,General / Unclassified,Needs Review,B,verified,0,deepseeek.json,Which one is not a lipid?
+JSMU-0512,Chemistry,General / Unclassified,Needs Review,A,verified,0,deepseeek.json,Carbohydrates are composed of:
+JSMU-0513,Chemistry,Atomic Structure,"Subshells, Quantum & Periodicity",B,verified,0,deepseeek.json,The center of an atom is called:
+JSMU-0514,Chemistry,General / Unclassified,Needs Review,B,verified,0,deepseeek.json,Enzymes are chemically:
+JSMU-0515,Chemistry,Thermodynamics & Equilibria,"Energetics, Phase & Acids/Bases",A,verified,0,deepseeek.json,The backbone of DNA molecule is made of:
+JSMU-0516,Chemistry,General / Unclassified,Needs Review,C,verified,0,deepseeek.json,"Vitamin for growth, vision, skin health:"
+JSMU-0517,Chemistry,General / Unclassified,Needs Review,,missing,0,deepseeek.json,which is reducing sugar
+JSMU-0518,Chemistry,General / Unclassified,Needs Review,,missing,1,deepseeek.json,radioactive hydrogen is?
+JSMU-0519,Chemistry,General / Unclassified,Needs Review,,missing,0,deepseeek.json,hemoglobin is a?
+JSMU-0520,Chemistry,Thermodynamics & Equilibria,"Energetics, Phase & Acids/Bases",A,verified,0,deepseeek.json,DNA is composed of:
+JSMU-0521,Chemistry,General / Unclassified,Needs Review,A,verified,0,deepseeek.json,Unit of energy/work is:
+JSMU-0522,Chemistry,General / Unclassified,Needs Review,C,verified,0,deepseeek.json,Unit of electric current is:
+JSMU-0523,Chemistry,General / Unclassified,Needs Review,A,verified,0,deepseeek.json,One microsecond is equal to:
+JSMU-0524,Chemistry,General / Unclassified,Needs Review,,missing,0,deepseeek.json,the angular arrangement of space position of the atom in a crystal is called?
+JSMU-0525,Chemistry,General / Unclassified,Needs Review,,missing,0,deepseeek.json,Cyclo hexane formula (C6H12)
+JSMU-0526,Chemistry,General / Unclassified,Needs Review,,missing,0,deepseeek.json,Crude oil can be separated by fractional distillation because it (have different boiling points)
+JSMU-0527,Chemistry,General / Unclassified,Needs Review,,missing,0,deepseeek.json,A sample of air bubbled in pure water gh changes from 7 to 6 due to (carbon monoxide)
+JSMU-0528,Chemistry,Thermodynamics & Equilibria,"Energetics, Phase & Acids/Bases",,missing,0,deepseeek.json,Least common gas in air (argon)
+JSMU-0529,Chemistry,Atomic Structure,"Subshells, Quantum & Periodicity",,missing,0,deepseeek.json,Ionization energy from top to bottom (decrease)
+JSMU-0530,Chemistry,General / Unclassified,Needs Review,,missing,0,deepseeek.json,Fat soluble vitamin (A )
+JSMU-0531,Chemistry,Thermodynamics & Equilibria,"Energetics, Phase & Acids/Bases",,missing,0,deepseeek.json,Solution tend to resist ph change (buffer)
+JSMU-0532,Chemistry,General / Unclassified,Needs Review,,missing,0,deepseeek.json,Corrosion of metal produce (oxide)
+JSMU-0533,Chemistry,Stoichiometry & Mole,"Moles, Formulas & Gas Laws",,missing,0,deepseeek.json,18gm of glucose in 1000gm of solution of glucose the molar concentration of glucose (0.01M)
+JSMU-0534,Chemistry,Atomic Structure,"Subshells, Quantum & Periodicity",,missing,0,deepseeek.json,Isotope differ in (no of neutron 11.)
+JSMU-0535,Chemistry,Atomic Structure,"Subshells, Quantum & Periodicity",,missing,0,deepseeek.json,Modern periodic law is based on (no of electrons )
+JSMU-0536,Chemistry,General / Unclassified,Needs Review,,missing,0,deepseeek.json,Water said to be permentilly hard when it contain (chlorides of calcium and magnisum
+JSMU-0537,Chemistry,Thermodynamics & Equilibria,"Energetics, Phase & Acids/Bases",,missing,0,deepseeek.json,Formula of laughing gas (N2O )
+JSMU-0538,Chemistry,General / Unclassified,Needs Review,,missing,0,deepseeek.json,Which of the following have more yield of energy (fat 9kcl )
+JSMU-0539,Physics,General / Unclassified,Needs Review,,missing,0,deepseeek.json,Gas partciles direction (randomly in all direction 16. )
+JSMU-0540,Physics,Electricity & Magnetism,Circuits & Fields,,missing,0,deepseeek.json,Strength of Magnetic field at center (zero )
+JSMU-0541,Physics,General / Unclassified,Needs Review,,missing,0,deepseeek.json,First of all G was measured in lab by (kepler )
+JSMU-0542,Physics,Mechanics,"Kinematics, Forces & Energy",,missing,0,deepseeek.json,Power of lens measured in (diapter )
+JSMU-0543,Physics,General / Unclassified,Needs Review,,missing,0,deepseeek.json,Device convertac to dc is (rectifier)
+JSMU-0544,Physics,General / Unclassified,Needs Review,,missing,0,deepseeek.json,Value of gis (6.667*10 NM/KG)
+JSMU-0545,Physics,Mechanics,"Kinematics, Forces & Energy",,missing,0,deepseeek.json,Car starts from restand acceleration at 5m/s final velocity after 5 secs (25m/s)
+JSMU-0546,Physics,Waves & Optics,"Sound, Light & Lenses",,missing,0,deepseeek.json,A bomb blast on earth sound will heard on earth after (no sound will hear 23. Red cloth seems red because (reflectred light)
+JSMU-0547,Physics,Waves & Optics,"Sound, Light & Lenses",,missing,0,deepseeek.json,Red cloth seems red because (reflectred light)
+JSMU-0548,Physics,General / Unclassified,Needs Review,,missing,0,deepseeek.json,Visible spectrum lies in (balmer series)
+JSMU-0549,Physics,Electricity & Magnetism,Circuits & Fields,,missing,0,deepseeek.json,A battery whose emt is 40V has a internal resistance of Sohm if this battery is connected to 15ohm resistor R what will be voltage drop across R (30V)
+JSMU-0550,Physics,Mechanics,"Kinematics, Forces & Energy",,missing,0,deepseeek.json,A body start sliding on rough horizontal surface with a speed of 10m/s if the coefficient of frication is 0.2 find distance travelled by body before coming to rest (25m)
+JSMU-0551,Physics,Mechanics,"Kinematics, Forces & Energy",,missing,0,deepseeek.json,120 volt electrical source and uses 4 amperes of current what is the power generated by motor (480 W)
+JSMU-0552,Physics,General / Unclassified,Needs Review,,missing,0,deepseeek.json,I giga is equal to (10*9 )
+JSMU-0553,Physics,General / Unclassified,Needs Review,,missing,0,deepseeek.json,Beats are result of (Destructive interference)
+JSMU-0554,Chemistry,General / Unclassified,Needs Review,,missing,0,deepseeek.json,Glucose glucose (maltose)
+JSMU-0555,Chemistry,Thermodynamics & Equilibria,"Energetics, Phase & Acids/Bases",,missing,0,deepseeek.json,Ph of blood (7.35)
+JSMU-0556,Chemistry,Thermodynamics & Equilibria,"Energetics, Phase & Acids/Bases",,missing,0,deepseeek.json,Typical nitrogenous base attach to (1 carbon)
+JSMU-0557,Chemistry,Thermodynamics & Equilibria,"Energetics, Phase & Acids/Bases",C,verified,0,deepseeek.json,Enzymes are ______ in nature.
+JSMU-0558,Chemistry,General / Unclassified,Needs Review,B,verified,0,deepseeek.json,Enzymes work best at temperature:
+JSMU-0559,Chemistry,General / Unclassified,Needs Review,,missing,0,deepseeek.json,The main source of energy in living organisms is:
+JSMU-0560,Chemistry,General / Unclassified,Needs Review,,missing,0,deepseeek.json,"On the basis of monomer units, carbohydrates are divided into:"
+JSMU-0561,Chemistry,General / Unclassified,Needs Review,,missing,0,deepseeek.json,Proteins are made of:
+JSMU-0562,Chemistry,General / Unclassified,Needs Review,,missing,0,deepseeek.json,There are hundreds of ______ in an enzyme.
+JSMU-0563,Chemistry,Thermodynamics & Equilibria,"Energetics, Phase & Acids/Bases",,missing,0,deepseeek.json,The basic unit of nucleic acid is:
+JSMU-0564,Chemistry,Thermodynamics & Equilibria,"Energetics, Phase & Acids/Bases",,missing,0,deepseeek.json,Waxes are highly resistant to:
+JSMU-0565,Chemistry,General / Unclassified,Needs Review,,missing,0,deepseeek.json,Heat of vaporization of water is:
