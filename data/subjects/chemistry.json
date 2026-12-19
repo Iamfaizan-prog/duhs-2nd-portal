@@ -1,6 +1,6 @@
 [
   {
-    "id": "q11",
+    "id": "chem_0001",
     "orig_id": "q86",
     "subject": "Chemistry",
     "topic": "Organic Chemistry Basics & Hydrocarbons",
@@ -19,7 +19,7 @@
     ]
   },
   {
-    "id": "q12",
+    "id": "chem_0002",
     "orig_id": "q87",
     "subject": "Chemistry",
     "topic": "Solutions, Concentrations, Acids, Bases & pH",
@@ -36,7 +36,7 @@
     "tags": []
   },
   {
-    "id": "q13",
+    "id": "chem_0003",
     "orig_id": "q88",
     "subject": "Chemistry",
     "topic": "Chemical Bonding & States of Matter",
@@ -53,7 +53,7 @@
     "tags": []
   },
   {
-    "id": "q14",
+    "id": "chem_0004",
     "orig_id": "q89",
     "subject": "Chemistry",
     "topic": "Chemical Bonding & States of Matter",
@@ -72,7 +72,7 @@
     ]
   },
   {
-    "id": "q16",
+    "id": "chem_0005",
     "orig_id": "q1",
     "subject": "Chemistry",
     "topic": "General / Unclassified",
@@ -92,7 +92,7 @@
     ]
   },
   {
-    "id": "q17",
+    "id": "chem_0006",
     "orig_id": "q2",
     "subject": "Chemistry",
     "topic": "General / Unclassified",
@@ -112,7 +112,7 @@
     ]
   },
   {
-    "id": "q18",
+    "id": "chem_0007",
     "orig_id": "q3",
     "subject": "Chemistry",
     "topic": "General / Unclassified",
@@ -132,7 +132,7 @@
     ]
   },
   {
-    "id": "q19",
+    "id": "chem_0008",
     "orig_id": "q4",
     "subject": "Chemistry",
     "topic": "General / Unclassified",
@@ -152,7 +152,7 @@
     ]
   },
   {
-    "id": "q20",
+    "id": "chem_0009",
     "orig_id": "q5",
     "subject": "Chemistry",
     "topic": "General / Unclassified",
@@ -172,7 +172,7 @@
     ]
   },
   {
-    "id": "q21",
+    "id": "chem_0010",
     "orig_id": "q6",
     "subject": "Chemistry",
     "topic": "General / Unclassified",
@@ -192,7 +192,7 @@
     ]
   },
   {
-    "id": "q22",
+    "id": "chem_0011",
     "orig_id": "q7",
     "subject": "Chemistry",
     "topic": "General / Unclassified",
@@ -212,7 +212,7 @@
     ]
   },
   {
-    "id": "q23",
+    "id": "chem_0012",
     "orig_id": "q8",
     "subject": "Chemistry",
     "topic": "General / Unclassified",
@@ -232,7 +232,7 @@
     ]
   },
   {
-    "id": "q24",
+    "id": "chem_0013",
     "orig_id": "q9",
     "subject": "Chemistry",
     "topic": "General / Unclassified",
@@ -252,7 +252,7 @@
     ]
   },
   {
-    "id": "q25",
+    "id": "chem_0014",
     "orig_id": "q10",
     "subject": "Chemistry",
     "topic": "General / Unclassified",
@@ -272,7 +272,7 @@
     ]
   },
   {
-    "id": "q26",
+    "id": "chem_0015",
     "orig_id": "q11",
     "subject": "Chemistry",
     "topic": "General / Unclassified",
@@ -292,7 +292,7 @@
     ]
   },
   {
-    "id": "q27",
+    "id": "chem_0016",
     "orig_id": "q12",
     "subject": "Chemistry",
     "topic": "General / Unclassified",
@@ -312,7 +312,7 @@
     ]
   },
   {
-    "id": "q28",
+    "id": "chem_0017",
     "orig_id": "q13",
     "subject": "Chemistry",
     "topic": "General / Unclassified",
@@ -332,7 +332,7 @@
     ]
   },
   {
-    "id": "q29",
+    "id": "chem_0018",
     "orig_id": "q14",
     "subject": "Chemistry",
     "topic": "General / Unclassified",
@@ -352,7 +352,7 @@
     ]
   },
   {
-    "id": "q30",
+    "id": "chem_0019",
     "orig_id": "q15",
     "subject": "Chemistry",
     "topic": "General / Unclassified",
@@ -372,7 +372,7 @@
     ]
   },
   {
-    "id": "q31",
+    "id": "chem_0020",
     "orig_id": "q16",
     "subject": "Chemistry",
     "topic": "General / Unclassified",
@@ -392,7 +392,7 @@
     ]
   },
   {
-    "id": "q32",
+    "id": "chem_0021",
     "orig_id": "q17",
     "subject": "Chemistry",
     "topic": "General / Unclassified",
@@ -412,7 +412,7 @@
     ]
   },
   {
-    "id": "q33",
+    "id": "chem_0022",
     "orig_id": "q18",
     "subject": "Chemistry",
     "topic": "General / Unclassified",
@@ -432,7 +432,7 @@
     ]
   },
   {
-    "id": "q34",
+    "id": "chem_0023",
     "orig_id": "q19",
     "subject": "Chemistry",
     "topic": "General / Unclassified",
@@ -452,7 +452,7 @@
     ]
   },
   {
-    "id": "q35",
+    "id": "chem_0024",
     "orig_id": "q20",
     "subject": "Chemistry",
     "topic": "General / Unclassified",
@@ -472,7 +472,7 @@
     ]
   },
   {
-    "id": "q36",
+    "id": "chem_0025",
     "orig_id": "q21",
     "subject": "Chemistry",
     "topic": "General / Unclassified",
@@ -492,7 +492,7 @@
     ]
   },
   {
-    "id": "q37",
+    "id": "chem_0026",
     "orig_id": "q22",
     "subject": "Chemistry",
     "topic": "General / Unclassified",
@@ -512,7 +512,7 @@
     ]
   },
   {
-    "id": "q38",
+    "id": "chem_0027",
     "orig_id": "q23",
     "subject": "Chemistry",
     "topic": "General / Unclassified",
@@ -532,7 +532,7 @@
     ]
   },
   {
-    "id": "q39",
+    "id": "chem_0028",
     "orig_id": "q24",
     "subject": "Chemistry",
     "topic": "General / Unclassified",
@@ -552,7 +552,7 @@
     ]
   },
   {
-    "id": "q40",
+    "id": "chem_0029",
     "orig_id": "q25",
     "subject": "Chemistry",
     "topic": "General / Unclassified",
@@ -572,7 +572,7 @@
     ]
   },
   {
-    "id": "q61",
+    "id": "chem_0030",
     "orig_id": "q46",
     "subject": "Chemistry",
     "topic": "General / Unclassified",
@@ -591,7 +591,7 @@
     ]
   },
   {
-    "id": "q62",
+    "id": "chem_0031",
     "orig_id": "q47",
     "subject": "Chemistry",
     "topic": "General / Unclassified",
@@ -610,7 +610,7 @@
     ]
   },
   {
-    "id": "q71",
+    "id": "chem_0032",
     "orig_id": "q56",
     "subject": "Chemistry",
     "topic": "General / Unclassified",
@@ -627,7 +627,7 @@
     "tags": []
   },
   {
-    "id": "q72",
+    "id": "chem_0033",
     "orig_id": "q57",
     "subject": "Chemistry",
     "topic": "General / Unclassified",
@@ -646,7 +646,7 @@
     ]
   },
   {
-    "id": "q73",
+    "id": "chem_0034",
     "orig_id": "q58",
     "subject": "Chemistry",
     "topic": "General / Unclassified",
@@ -665,7 +665,7 @@
     ]
   },
   {
-    "id": "q74",
+    "id": "chem_0035",
     "orig_id": "q59",
     "subject": "Chemistry",
     "topic": "General / Unclassified",
@@ -684,7 +684,7 @@
     ]
   },
   {
-    "id": "q75",
+    "id": "chem_0036",
     "orig_id": "q60",
     "subject": "Chemistry",
     "topic": "General / Unclassified",
@@ -703,7 +703,7 @@
     ]
   },
   {
-    "id": "q76",
+    "id": "chem_0037",
     "orig_id": "q61",
     "subject": "Chemistry",
     "topic": "General / Unclassified",
@@ -722,7 +722,7 @@
     ]
   },
   {
-    "id": "q77",
+    "id": "chem_0038",
     "orig_id": "q62",
     "subject": "Chemistry",
     "topic": "General / Unclassified",
@@ -741,7 +741,7 @@
     ]
   },
   {
-    "id": "q79",
+    "id": "chem_0039",
     "orig_id": "q64",
     "subject": "Chemistry",
     "topic": "General / Unclassified",
@@ -758,7 +758,7 @@
     "tags": []
   },
   {
-    "id": "q80",
+    "id": "chem_0040",
     "orig_id": "q65",
     "subject": "Chemistry",
     "topic": "General / Unclassified",
@@ -777,7 +777,7 @@
     ]
   },
   {
-    "id": "q81",
+    "id": "chem_0041",
     "orig_id": "q66",
     "subject": "Chemistry",
     "topic": "General / Unclassified",
@@ -796,7 +796,7 @@
     ]
   },
   {
-    "id": "q84",
+    "id": "chem_0042",
     "orig_id": "q69",
     "subject": "Chemistry",
     "topic": "General / Unclassified",
@@ -815,7 +815,7 @@
     ]
   },
   {
-    "id": "q85",
+    "id": "chem_0043",
     "orig_id": "q70",
     "subject": "Chemistry",
     "topic": "General / Unclassified",
@@ -834,7 +834,7 @@
     ]
   },
   {
-    "id": "q87",
+    "id": "chem_0044",
     "orig_id": "q72",
     "subject": "Chemistry",
     "topic": "General / Unclassified",
@@ -851,7 +851,7 @@
     "tags": []
   },
   {
-    "id": "q90",
+    "id": "chem_0045",
     "orig_id": "q75",
     "subject": "Chemistry",
     "topic": "General / Unclassified",
@@ -870,7 +870,7 @@
     ]
   },
   {
-    "id": "q91",
+    "id": "chem_0046",
     "orig_id": "q76",
     "subject": "Chemistry",
     "topic": "General / Unclassified",
@@ -889,7 +889,7 @@
     ]
   },
   {
-    "id": "q94",
+    "id": "chem_0047",
     "orig_id": "q79",
     "subject": "Chemistry",
     "topic": "General / Unclassified",
@@ -908,7 +908,7 @@
     ]
   },
   {
-    "id": "q96",
+    "id": "chem_0048",
     "orig_id": "q81",
     "subject": "Chemistry",
     "topic": "General / Unclassified",
@@ -927,7 +927,7 @@
     ]
   },
   {
-    "id": "q97",
+    "id": "chem_0049",
     "orig_id": "q82",
     "subject": "Chemistry",
     "topic": "General / Unclassified",
@@ -946,7 +946,7 @@
     ]
   },
   {
-    "id": "q100",
+    "id": "chem_0050",
     "orig_id": "q85",
     "subject": "Chemistry",
     "topic": "General / Unclassified",
@@ -965,7 +965,7 @@
     ]
   },
   {
-    "id": "q101",
+    "id": "chem_0051",
     "orig_id": "q86",
     "subject": "Chemistry",
     "topic": "General / Unclassified",
@@ -984,7 +984,7 @@
     ]
   },
   {
-    "id": "q102",
+    "id": "chem_0052",
     "orig_id": "q87",
     "subject": "Chemistry",
     "topic": "General / Unclassified",
@@ -1003,7 +1003,7 @@
     ]
   },
   {
-    "id": "q103",
+    "id": "chem_0053",
     "orig_id": "q88",
     "subject": "Chemistry",
     "topic": "General / Unclassified",
@@ -1022,7 +1022,7 @@
     ]
   },
   {
-    "id": "q105",
+    "id": "chem_0054",
     "orig_id": "q90",
     "subject": "Chemistry",
     "topic": "General / Unclassified",
@@ -1041,7 +1041,7 @@
     ]
   },
   {
-    "id": "q108",
+    "id": "chem_0055",
     "orig_id": "q93",
     "subject": "Chemistry",
     "topic": "General / Unclassified",
@@ -1058,7 +1058,7 @@
     "tags": []
   },
   {
-    "id": "q140",
+    "id": "chem_0056",
     "orig_id": "q125",
     "subject": "Chemistry",
     "topic": "General / Unclassified",
@@ -1073,7 +1073,7 @@
     ]
   },
   {
-    "id": "q141",
+    "id": "chem_0057",
     "orig_id": "q126",
     "subject": "Chemistry",
     "topic": "General / Unclassified",
@@ -1092,7 +1092,7 @@
     ]
   },
   {
-    "id": "q142",
+    "id": "chem_0058",
     "orig_id": "q127",
     "subject": "Chemistry",
     "topic": "General / Unclassified",
@@ -1111,7 +1111,7 @@
     ]
   },
   {
-    "id": "q143",
+    "id": "chem_0059",
     "orig_id": "q128",
     "subject": "Chemistry",
     "topic": "General / Unclassified",
@@ -1130,7 +1130,7 @@
     ]
   },
   {
-    "id": "q144",
+    "id": "chem_0060",
     "orig_id": "q129",
     "subject": "Chemistry",
     "topic": "General / Unclassified",
@@ -1149,7 +1149,7 @@
     ]
   },
   {
-    "id": "q145",
+    "id": "chem_0061",
     "orig_id": "q130",
     "subject": "Chemistry",
     "topic": "General / Unclassified",
@@ -1169,7 +1169,7 @@
     ]
   },
   {
-    "id": "q146",
+    "id": "chem_0062",
     "orig_id": "q131",
     "subject": "Chemistry",
     "topic": "General / Unclassified",
@@ -1188,7 +1188,7 @@
     ]
   },
   {
-    "id": "q147",
+    "id": "chem_0063",
     "orig_id": "q132",
     "subject": "Chemistry",
     "topic": "General / Unclassified",
@@ -1207,7 +1207,7 @@
     ]
   },
   {
-    "id": "q148",
+    "id": "chem_0064",
     "orig_id": "q133",
     "subject": "Chemistry",
     "topic": "General / Unclassified",
@@ -1226,7 +1226,7 @@
     ]
   },
   {
-    "id": "q149",
+    "id": "chem_0065",
     "orig_id": "q134",
     "subject": "Chemistry",
     "topic": "General / Unclassified",
@@ -1245,7 +1245,7 @@
     ]
   },
   {
-    "id": "q150",
+    "id": "chem_0066",
     "orig_id": "q135",
     "subject": "Chemistry",
     "topic": "General / Unclassified",
@@ -1264,7 +1264,7 @@
     ]
   },
   {
-    "id": "q151",
+    "id": "chem_0067",
     "orig_id": "q136",
     "subject": "Chemistry",
     "topic": "General / Unclassified",
@@ -1283,7 +1283,7 @@
     ]
   },
   {
-    "id": "q152",
+    "id": "chem_0068",
     "orig_id": "q137",
     "subject": "Chemistry",
     "topic": "General / Unclassified",
@@ -1299,7 +1299,7 @@
     ]
   },
   {
-    "id": "q153",
+    "id": "chem_0069",
     "orig_id": "q138",
     "subject": "Chemistry",
     "topic": "General / Unclassified",
@@ -1318,7 +1318,7 @@
     ]
   },
   {
-    "id": "q154",
+    "id": "chem_0070",
     "orig_id": "q139",
     "subject": "Chemistry",
     "topic": "General / Unclassified",
@@ -1337,7 +1337,7 @@
     ]
   },
   {
-    "id": "q155",
+    "id": "chem_0071",
     "orig_id": "q140",
     "subject": "Chemistry",
     "topic": "General / Unclassified",
@@ -1355,7 +1355,7 @@
     ]
   },
   {
-    "id": "q156",
+    "id": "chem_0072",
     "orig_id": "q141",
     "subject": "Chemistry",
     "topic": "General / Unclassified",
@@ -1374,7 +1374,7 @@
     ]
   },
   {
-    "id": "q157",
+    "id": "chem_0073",
     "orig_id": "q142",
     "subject": "Chemistry",
     "topic": "General / Unclassified",
@@ -1393,7 +1393,7 @@
     ]
   },
   {
-    "id": "q158",
+    "id": "chem_0074",
     "orig_id": "q143",
     "subject": "Chemistry",
     "topic": "General / Unclassified",
@@ -1408,7 +1408,7 @@
     ]
   },
   {
-    "id": "q159",
+    "id": "chem_0075",
     "orig_id": "q144",
     "subject": "Chemistry",
     "topic": "General / Unclassified",
@@ -1427,7 +1427,7 @@
     ]
   },
   {
-    "id": "q160",
+    "id": "chem_0076",
     "orig_id": "q145",
     "subject": "Chemistry",
     "topic": "General / Unclassified",
@@ -1446,7 +1446,7 @@
     ]
   },
   {
-    "id": "q161",
+    "id": "chem_0077",
     "orig_id": "q146",
     "subject": "Chemistry",
     "topic": "General / Unclassified",
@@ -1465,7 +1465,7 @@
     ]
   },
   {
-    "id": "q162",
+    "id": "chem_0078",
     "orig_id": "q147",
     "subject": "Chemistry",
     "topic": "General / Unclassified",
@@ -1484,7 +1484,7 @@
     ]
   },
   {
-    "id": "q163",
+    "id": "chem_0079",
     "orig_id": "q148",
     "subject": "Chemistry",
     "topic": "General / Unclassified",
@@ -1503,7 +1503,7 @@
     ]
   },
   {
-    "id": "q164",
+    "id": "chem_0080",
     "orig_id": "q149",
     "subject": "Chemistry",
     "topic": "General / Unclassified",
@@ -1522,7 +1522,7 @@
     ]
   },
   {
-    "id": "q165",
+    "id": "chem_0081",
     "orig_id": "q150",
     "subject": "Chemistry",
     "topic": "General / Unclassified",
@@ -1542,7 +1542,7 @@
     ]
   },
   {
-    "id": "q166",
+    "id": "chem_0082",
     "orig_id": "q151",
     "subject": "Chemistry",
     "topic": "General / Unclassified",
@@ -1562,7 +1562,7 @@
     ]
   },
   {
-    "id": "q167",
+    "id": "chem_0083",
     "orig_id": "q152",
     "subject": "Chemistry",
     "topic": "General / Unclassified",
@@ -1581,7 +1581,7 @@
     ]
   },
   {
-    "id": "q169",
+    "id": "chem_0084",
     "orig_id": "q154",
     "subject": "Chemistry",
     "topic": "General / Unclassified",
@@ -1595,7 +1595,7 @@
     ]
   },
   {
-    "id": "q170",
+    "id": "chem_0085",
     "orig_id": "q155",
     "subject": "Chemistry",
     "topic": "General / Unclassified",
@@ -1610,7 +1610,7 @@
     ]
   },
   {
-    "id": "q172",
+    "id": "chem_0086",
     "orig_id": "q157",
     "subject": "Chemistry",
     "topic": "General / Unclassified",
@@ -1624,7 +1624,7 @@
     ]
   },
   {
-    "id": "q173",
+    "id": "chem_0087",
     "orig_id": "q158",
     "subject": "Chemistry",
     "topic": "General / Unclassified",
@@ -1638,7 +1638,7 @@
     ]
   },
   {
-    "id": "q174",
+    "id": "chem_0088",
     "orig_id": "q159",
     "subject": "Chemistry",
     "topic": "General / Unclassified",
@@ -1658,7 +1658,7 @@
     ]
   },
   {
-    "id": "q176",
+    "id": "chem_0089",
     "orig_id": "q161",
     "subject": "Chemistry",
     "topic": "General / Unclassified",
@@ -1673,7 +1673,7 @@
     ]
   },
   {
-    "id": "q177",
+    "id": "chem_0090",
     "orig_id": "q162",
     "subject": "Chemistry",
     "topic": "General / Unclassified",
@@ -1688,7 +1688,7 @@
     ]
   },
   {
-    "id": "q182",
+    "id": "chem_0091",
     "orig_id": "q167",
     "subject": "Chemistry",
     "topic": "General / Unclassified",
@@ -1702,7 +1702,7 @@
     ]
   },
   {
-    "id": "q184",
+    "id": "chem_0092",
     "orig_id": "q169",
     "subject": "Chemistry",
     "topic": "General / Unclassified",
@@ -1719,7 +1719,7 @@
     "tags": []
   },
   {
-    "id": "q185",
+    "id": "chem_0093",
     "orig_id": "q170",
     "subject": "Chemistry",
     "topic": "General / Unclassified",
@@ -1738,7 +1738,7 @@
     ]
   },
   {
-    "id": "q186",
+    "id": "chem_0094",
     "orig_id": "q171",
     "subject": "Chemistry",
     "topic": "General / Unclassified",
@@ -1757,7 +1757,7 @@
     ]
   },
   {
-    "id": "q187",
+    "id": "chem_0095",
     "orig_id": "q172",
     "subject": "Chemistry",
     "topic": "General / Unclassified",
@@ -1776,7 +1776,7 @@
     ]
   },
   {
-    "id": "q188",
+    "id": "chem_0096",
     "orig_id": "q173",
     "subject": "Chemistry",
     "topic": "General / Unclassified",
@@ -1795,7 +1795,7 @@
     ]
   },
   {
-    "id": "q189",
+    "id": "chem_0097",
     "orig_id": "q174",
     "subject": "Chemistry",
     "topic": "General / Unclassified",
@@ -1814,7 +1814,7 @@
     ]
   },
   {
-    "id": "q190",
+    "id": "chem_0098",
     "orig_id": "q175",
     "subject": "Chemistry",
     "topic": "General / Unclassified",
@@ -1833,7 +1833,7 @@
     ]
   },
   {
-    "id": "q191",
+    "id": "chem_0099",
     "orig_id": "q176",
     "subject": "Chemistry",
     "topic": "General / Unclassified",
@@ -1852,7 +1852,7 @@
     ]
   },
   {
-    "id": "q192",
+    "id": "chem_0100",
     "orig_id": "q177",
     "subject": "Chemistry",
     "topic": "General / Unclassified",
@@ -1871,7 +1871,7 @@
     ]
   },
   {
-    "id": "q196",
+    "id": "chem_0101",
     "orig_id": "q181",
     "subject": "Chemistry",
     "topic": "General / Unclassified",
@@ -1890,7 +1890,7 @@
     ]
   },
   {
-    "id": "q197",
+    "id": "chem_0102",
     "orig_id": "q182",
     "subject": "Chemistry",
     "topic": "General / Unclassified",
@@ -1909,7 +1909,7 @@
     ]
   },
   {
-    "id": "q198",
+    "id": "chem_0103",
     "orig_id": "q183",
     "subject": "Chemistry",
     "topic": "General / Unclassified",
@@ -1928,7 +1928,7 @@
     ]
   },
   {
-    "id": "q199",
+    "id": "chem_0104",
     "orig_id": "q184",
     "subject": "Chemistry",
     "topic": "General / Unclassified",
@@ -1947,7 +1947,7 @@
     ]
   },
   {
-    "id": "q200",
+    "id": "chem_0105",
     "orig_id": "q185",
     "subject": "Chemistry",
     "topic": "General / Unclassified",
@@ -1966,7 +1966,7 @@
     ]
   },
   {
-    "id": "q201",
+    "id": "chem_0106",
     "orig_id": "q186",
     "subject": "Chemistry",
     "topic": "General / Unclassified",
@@ -1985,7 +1985,7 @@
     ]
   },
   {
-    "id": "q202",
+    "id": "chem_0107",
     "orig_id": "q187",
     "subject": "Chemistry",
     "topic": "General / Unclassified",
@@ -2004,7 +2004,7 @@
     ]
   },
   {
-    "id": "q203",
+    "id": "chem_0108",
     "orig_id": "q188",
     "subject": "Chemistry",
     "topic": "General / Unclassified",
@@ -2023,7 +2023,7 @@
     ]
   },
   {
-    "id": "q224",
+    "id": "chem_0109",
     "orig_id": "q209",
     "subject": "Chemistry",
     "topic": "General / Unclassified",
@@ -2043,7 +2043,7 @@
     ]
   },
   {
-    "id": "q225",
+    "id": "chem_0110",
     "orig_id": "q210",
     "subject": "Chemistry",
     "topic": "General / Unclassified",
@@ -2063,7 +2063,7 @@
     ]
   },
   {
-    "id": "q226",
+    "id": "chem_0111",
     "orig_id": "q211",
     "subject": "Chemistry",
     "topic": "General / Unclassified",
@@ -2083,7 +2083,7 @@
     ]
   },
   {
-    "id": "q227",
+    "id": "chem_0112",
     "orig_id": "q212",
     "subject": "Chemistry",
     "topic": "General / Unclassified",
@@ -2103,7 +2103,7 @@
     ]
   },
   {
-    "id": "q228",
+    "id": "chem_0113",
     "orig_id": "q213",
     "subject": "Chemistry",
     "topic": "General / Unclassified",
@@ -2123,7 +2123,7 @@
     ]
   },
   {
-    "id": "q229",
+    "id": "chem_0114",
     "orig_id": "q214",
     "subject": "Chemistry",
     "topic": "General / Unclassified",
@@ -2143,7 +2143,7 @@
     ]
   },
   {
-    "id": "q230",
+    "id": "chem_0115",
     "orig_id": "q215",
     "subject": "Chemistry",
     "topic": "General / Unclassified",
@@ -2163,7 +2163,7 @@
     ]
   },
   {
-    "id": "q231",
+    "id": "chem_0116",
     "orig_id": "q216",
     "subject": "Chemistry",
     "topic": "General / Unclassified",
@@ -2183,7 +2183,7 @@
     ]
   },
   {
-    "id": "q232",
+    "id": "chem_0117",
     "orig_id": "q217",
     "subject": "Chemistry",
     "topic": "General / Unclassified",
@@ -2202,7 +2202,7 @@
     ]
   },
   {
-    "id": "q233",
+    "id": "chem_0118",
     "orig_id": "q218",
     "subject": "Chemistry",
     "topic": "General / Unclassified",
@@ -2222,7 +2222,7 @@
     ]
   },
   {
-    "id": "q234",
+    "id": "chem_0119",
     "orig_id": "q219",
     "subject": "Chemistry",
     "topic": "General / Unclassified",
@@ -2242,7 +2242,7 @@
     ]
   },
   {
-    "id": "q235",
+    "id": "chem_0120",
     "orig_id": "q220",
     "subject": "Chemistry",
     "topic": "General / Unclassified",
@@ -2262,7 +2262,7 @@
     ]
   },
   {
-    "id": "q236",
+    "id": "chem_0121",
     "orig_id": "q221",
     "subject": "Chemistry",
     "topic": "General / Unclassified",
@@ -2283,7 +2283,7 @@
     ]
   },
   {
-    "id": "q237",
+    "id": "chem_0122",
     "orig_id": "q222",
     "subject": "Chemistry",
     "topic": "General / Unclassified",
@@ -2303,7 +2303,7 @@
     ]
   },
   {
-    "id": "q238",
+    "id": "chem_0123",
     "orig_id": "q223",
     "subject": "Chemistry",
     "topic": "General / Unclassified",
@@ -2323,7 +2323,7 @@
     ]
   },
   {
-    "id": "q239",
+    "id": "chem_0124",
     "orig_id": "q224",
     "subject": "Chemistry",
     "topic": "General / Unclassified",
@@ -2343,7 +2343,7 @@
     ]
   },
   {
-    "id": "q240",
+    "id": "chem_0125",
     "orig_id": "q225",
     "subject": "Chemistry",
     "topic": "General / Unclassified",
@@ -2363,7 +2363,7 @@
     ]
   },
   {
-    "id": "q241",
+    "id": "chem_0126",
     "orig_id": "q226",
     "subject": "Chemistry",
     "topic": "General / Unclassified",
@@ -2383,7 +2383,7 @@
     ]
   },
   {
-    "id": "q242",
+    "id": "chem_0127",
     "orig_id": "q227",
     "subject": "Chemistry",
     "topic": "General / Unclassified",
@@ -2403,7 +2403,7 @@
     ]
   },
   {
-    "id": "q243",
+    "id": "chem_0128",
     "orig_id": "q228",
     "subject": "Chemistry",
     "topic": "General / Unclassified",
@@ -2423,7 +2423,7 @@
     ]
   },
   {
-    "id": "q244",
+    "id": "chem_0129",
     "orig_id": "q229",
     "subject": "Chemistry",
     "topic": "General / Unclassified",
@@ -2443,7 +2443,7 @@
     ]
   },
   {
-    "id": "q250",
+    "id": "chem_0130",
     "orig_id": "q235",
     "subject": "Chemistry",
     "topic": "General / Unclassified",
@@ -2455,7 +2455,7 @@
     "tags": []
   },
   {
-    "id": "q251",
+    "id": "chem_0131",
     "orig_id": "q236",
     "subject": "Chemistry",
     "topic": "General / Unclassified",
@@ -2467,7 +2467,7 @@
     "tags": []
   },
   {
-    "id": "q252",
+    "id": "chem_0132",
     "orig_id": "q237",
     "subject": "Chemistry",
     "topic": "General / Unclassified",
@@ -2479,7 +2479,7 @@
     "tags": []
   },
   {
-    "id": "q253",
+    "id": "chem_0133",
     "orig_id": "q238",
     "subject": "Chemistry",
     "topic": "General / Unclassified",
@@ -2491,7 +2491,7 @@
     "tags": []
   },
   {
-    "id": "q254",
+    "id": "chem_0134",
     "orig_id": "q239",
     "subject": "Chemistry",
     "topic": "General / Unclassified",
@@ -2503,7 +2503,7 @@
     "tags": []
   },
   {
-    "id": "q255",
+    "id": "chem_0135",
     "orig_id": "q240",
     "subject": "Chemistry",
     "topic": "General / Unclassified",
@@ -2515,7 +2515,7 @@
     "tags": []
   },
   {
-    "id": "q256",
+    "id": "chem_0136",
     "orig_id": "q241",
     "subject": "Chemistry",
     "topic": "General / Unclassified",
@@ -2527,7 +2527,7 @@
     "tags": []
   },
   {
-    "id": "q257",
+    "id": "chem_0137",
     "orig_id": "q242",
     "subject": "Chemistry",
     "topic": "General / Unclassified",
@@ -2539,7 +2539,7 @@
     "tags": []
   },
   {
-    "id": "q258",
+    "id": "chem_0138",
     "orig_id": "q243",
     "subject": "Chemistry",
     "topic": "General / Unclassified",
@@ -2551,7 +2551,7 @@
     "tags": []
   },
   {
-    "id": "q259",
+    "id": "chem_0139",
     "orig_id": "q244",
     "subject": "Chemistry",
     "topic": "General / Unclassified",
@@ -2563,7 +2563,7 @@
     "tags": []
   },
   {
-    "id": "q260",
+    "id": "chem_0140",
     "orig_id": "q245",
     "subject": "Chemistry",
     "topic": "General / Unclassified",
@@ -2575,7 +2575,7 @@
     "tags": []
   },
   {
-    "id": "q261",
+    "id": "chem_0141",
     "orig_id": "q246",
     "subject": "Chemistry",
     "topic": "General / Unclassified",
@@ -2587,7 +2587,7 @@
     "tags": []
   },
   {
-    "id": "q279",
+    "id": "chem_0142",
     "orig_id": "q264",
     "subject": "Chemistry",
     "topic": "General / Unclassified",
@@ -2606,7 +2606,7 @@
     ]
   },
   {
-    "id": "q280",
+    "id": "chem_0143",
     "orig_id": "q265",
     "subject": "Chemistry",
     "topic": "General / Unclassified",
@@ -2625,7 +2625,7 @@
     ]
   },
   {
-    "id": "q283",
+    "id": "chem_0144",
     "orig_id": "q268",
     "subject": "Chemistry",
     "topic": "General / Unclassified",
@@ -2644,7 +2644,7 @@
     ]
   },
   {
-    "id": "q284",
+    "id": "chem_0145",
     "orig_id": "q269",
     "subject": "Chemistry",
     "topic": "General / Unclassified",
@@ -2664,7 +2664,7 @@
     ]
   },
   {
-    "id": "q287",
+    "id": "chem_0146",
     "orig_id": "q272",
     "subject": "Chemistry",
     "topic": "General / Unclassified",
@@ -2684,7 +2684,7 @@
     ]
   },
   {
-    "id": "q289",
+    "id": "chem_0147",
     "orig_id": "q274",
     "subject": "Chemistry",
     "topic": "General / Unclassified",
@@ -2703,7 +2703,7 @@
     ]
   },
   {
-    "id": "q290",
+    "id": "chem_0148",
     "orig_id": "q275",
     "subject": "Chemistry",
     "topic": "General / Unclassified",
@@ -2722,7 +2722,7 @@
     ]
   },
   {
-    "id": "q294",
+    "id": "chem_0149",
     "orig_id": "q279",
     "subject": "Chemistry",
     "topic": "General / Unclassified",
@@ -2741,7 +2741,7 @@
     ]
   },
   {
-    "id": "q296",
+    "id": "chem_0150",
     "orig_id": "q281",
     "subject": "Chemistry",
     "topic": "General / Unclassified",
@@ -2760,7 +2760,7 @@
     ]
   },
   {
-    "id": "q297",
+    "id": "chem_0151",
     "orig_id": "q282",
     "subject": "Chemistry",
     "topic": "General / Unclassified",
@@ -2780,7 +2780,7 @@
     ]
   },
   {
-    "id": "q298",
+    "id": "chem_0152",
     "orig_id": "q283",
     "subject": "Chemistry",
     "topic": "General / Unclassified",
@@ -2800,7 +2800,7 @@
     ]
   },
   {
-    "id": "q299",
+    "id": "chem_0153",
     "orig_id": "q284",
     "subject": "Chemistry",
     "topic": "General / Unclassified",
@@ -2819,7 +2819,7 @@
     ]
   },
   {
-    "id": "q303",
+    "id": "chem_0154",
     "orig_id": "q288",
     "subject": "Chemistry",
     "topic": "General / Unclassified",
@@ -2838,7 +2838,7 @@
     ]
   },
   {
-    "id": "q309",
+    "id": "chem_0155",
     "orig_id": "q294",
     "subject": "Chemistry",
     "topic": "General / Unclassified",
@@ -2857,7 +2857,7 @@
     ]
   },
   {
-    "id": "q310",
+    "id": "chem_0156",
     "orig_id": "q295",
     "subject": "Chemistry",
     "topic": "General / Unclassified",
@@ -2876,7 +2876,7 @@
     ]
   },
   {
-    "id": "q311",
+    "id": "chem_0157",
     "orig_id": "q296",
     "subject": "Chemistry",
     "topic": "General / Unclassified",
@@ -2895,7 +2895,7 @@
     ]
   },
   {
-    "id": "q312",
+    "id": "chem_0158",
     "orig_id": "q297",
     "subject": "Chemistry",
     "topic": "General / Unclassified",
@@ -2914,7 +2914,7 @@
     ]
   },
   {
-    "id": "q313",
+    "id": "chem_0159",
     "orig_id": "q298",
     "subject": "Chemistry",
     "topic": "General / Unclassified",
@@ -2934,7 +2934,7 @@
     ]
   },
   {
-    "id": "q314",
+    "id": "chem_0160",
     "orig_id": "q299",
     "subject": "Chemistry",
     "topic": "General / Unclassified",
@@ -2954,7 +2954,7 @@
     ]
   },
   {
-    "id": "q318",
+    "id": "chem_0161",
     "orig_id": "q303",
     "subject": "Chemistry",
     "topic": "General / Unclassified",
@@ -2973,7 +2973,7 @@
     ]
   },
   {
-    "id": "q320",
+    "id": "chem_0162",
     "orig_id": "q306",
     "subject": "Chemistry",
     "topic": "General / Unclassified",
@@ -2992,7 +2992,7 @@
     ]
   },
   {
-    "id": "q321",
+    "id": "chem_0163",
     "orig_id": "q308",
     "subject": "Chemistry",
     "topic": "General / Unclassified",
@@ -3011,7 +3011,7 @@
     ]
   },
   {
-    "id": "q326",
+    "id": "chem_0164",
     "orig_id": "q313",
     "subject": "Chemistry",
     "topic": "General / Unclassified",
@@ -3028,7 +3028,7 @@
     "tags": []
   },
   {
-    "id": "q524",
+    "id": "chem_0165",
     "orig_id": "q511",
     "subject": "Chemistry",
     "topic": "General / Unclassified",
@@ -3045,7 +3045,7 @@
     "tags": []
   },
   {
-    "id": "q525",
+    "id": "chem_0166",
     "orig_id": "q512",
     "subject": "Chemistry",
     "topic": "General / Unclassified",
@@ -3062,7 +3062,7 @@
     "tags": []
   },
   {
-    "id": "q526",
+    "id": "chem_0167",
     "orig_id": "q513",
     "subject": "Chemistry",
     "topic": "General / Unclassified",
@@ -3079,7 +3079,7 @@
     "tags": []
   },
   {
-    "id": "q527",
+    "id": "chem_0168",
     "orig_id": "q514",
     "subject": "Chemistry",
     "topic": "General / Unclassified",
@@ -3096,7 +3096,7 @@
     "tags": []
   },
   {
-    "id": "q528",
+    "id": "chem_0169",
     "orig_id": "q515",
     "subject": "Chemistry",
     "topic": "General / Unclassified",
@@ -3113,7 +3113,7 @@
     "tags": []
   },
   {
-    "id": "q529",
+    "id": "chem_0170",
     "orig_id": "q516",
     "subject": "Chemistry",
     "topic": "General / Unclassified",
@@ -3130,7 +3130,7 @@
     "tags": []
   },
   {
-    "id": "q530",
+    "id": "chem_0171",
     "orig_id": "q517",
     "subject": "Chemistry",
     "topic": "General / Unclassified",
@@ -3149,7 +3149,7 @@
     ]
   },
   {
-    "id": "q531",
+    "id": "chem_0172",
     "orig_id": "q518",
     "subject": "Chemistry",
     "topic": "General / Unclassified",
@@ -3170,7 +3170,7 @@
     ]
   },
   {
-    "id": "q532",
+    "id": "chem_0173",
     "orig_id": "q519",
     "subject": "Chemistry",
     "topic": "General / Unclassified",
@@ -3190,7 +3190,7 @@
     ]
   },
   {
-    "id": "q533",
+    "id": "chem_0174",
     "orig_id": "q520",
     "subject": "Chemistry",
     "topic": "General / Unclassified",
@@ -3207,7 +3207,7 @@
     "tags": []
   },
   {
-    "id": "q534",
+    "id": "chem_0175",
     "orig_id": "q521",
     "subject": "Chemistry",
     "topic": "General / Unclassified",
@@ -3224,7 +3224,7 @@
     "tags": []
   },
   {
-    "id": "q535",
+    "id": "chem_0176",
     "orig_id": "q522",
     "subject": "Chemistry",
     "topic": "General / Unclassified",
@@ -3241,7 +3241,7 @@
     "tags": []
   },
   {
-    "id": "q536",
+    "id": "chem_0177",
     "orig_id": "q523",
     "subject": "Chemistry",
     "topic": "General / Unclassified",
@@ -3258,7 +3258,7 @@
     "tags": []
   },
   {
-    "id": "q537",
+    "id": "chem_0178",
     "orig_id": "q524",
     "subject": "Chemistry",
     "topic": "General / Unclassified",
@@ -3277,7 +3277,7 @@
     ]
   },
   {
-    "id": "q538",
+    "id": "chem_0179",
     "orig_id": "q525",
     "subject": "Chemistry",
     "topic": "General / Unclassified",
@@ -3297,7 +3297,7 @@
     ]
   },
   {
-    "id": "q539",
+    "id": "chem_0180",
     "orig_id": "q526",
     "subject": "Chemistry",
     "topic": "General / Unclassified",
@@ -3317,7 +3317,7 @@
     ]
   },
   {
-    "id": "q540",
+    "id": "chem_0181",
     "orig_id": "q527",
     "subject": "Chemistry",
     "topic": "General / Unclassified",
@@ -3337,7 +3337,7 @@
     ]
   },
   {
-    "id": "q541",
+    "id": "chem_0182",
     "orig_id": "q528",
     "subject": "Chemistry",
     "topic": "General / Unclassified",
@@ -3357,7 +3357,7 @@
     ]
   },
   {
-    "id": "q542",
+    "id": "chem_0183",
     "orig_id": "q529",
     "subject": "Chemistry",
     "topic": "General / Unclassified",
@@ -3377,7 +3377,7 @@
     ]
   },
   {
-    "id": "q543",
+    "id": "chem_0184",
     "orig_id": "q530",
     "subject": "Chemistry",
     "topic": "General / Unclassified",
@@ -3397,7 +3397,7 @@
     ]
   },
   {
-    "id": "q544",
+    "id": "chem_0185",
     "orig_id": "q531",
     "subject": "Chemistry",
     "topic": "General / Unclassified",
@@ -3417,7 +3417,7 @@
     ]
   },
   {
-    "id": "q545",
+    "id": "chem_0186",
     "orig_id": "q532",
     "subject": "Chemistry",
     "topic": "General / Unclassified",
@@ -3437,7 +3437,7 @@
     ]
   },
   {
-    "id": "q546",
+    "id": "chem_0187",
     "orig_id": "q533",
     "subject": "Chemistry",
     "topic": "General / Unclassified",
@@ -3457,7 +3457,7 @@
     ]
   },
   {
-    "id": "q547",
+    "id": "chem_0188",
     "orig_id": "q534",
     "subject": "Chemistry",
     "topic": "General / Unclassified",
@@ -3477,7 +3477,7 @@
     ]
   },
   {
-    "id": "q548",
+    "id": "chem_0189",
     "orig_id": "q535",
     "subject": "Chemistry",
     "topic": "General / Unclassified",
@@ -3497,7 +3497,7 @@
     ]
   },
   {
-    "id": "q549",
+    "id": "chem_0190",
     "orig_id": "q536",
     "subject": "Chemistry",
     "topic": "General / Unclassified",
@@ -3517,7 +3517,7 @@
     ]
   },
   {
-    "id": "q550",
+    "id": "chem_0191",
     "orig_id": "q537",
     "subject": "Chemistry",
     "topic": "General / Unclassified",
@@ -3537,7 +3537,7 @@
     ]
   },
   {
-    "id": "q551",
+    "id": "chem_0192",
     "orig_id": "q538",
     "subject": "Chemistry",
     "topic": "General / Unclassified",
@@ -3557,7 +3557,7 @@
     ]
   },
   {
-    "id": "q567",
+    "id": "chem_0193",
     "orig_id": "q554",
     "subject": "Chemistry",
     "topic": "General / Unclassified",
@@ -3577,7 +3577,7 @@
     ]
   },
   {
-    "id": "q568",
+    "id": "chem_0194",
     "orig_id": "q555",
     "subject": "Chemistry",
     "topic": "General / Unclassified",
@@ -3597,7 +3597,7 @@
     ]
   },
   {
-    "id": "q569",
+    "id": "chem_0195",
     "orig_id": "q556",
     "subject": "Chemistry",
     "topic": "General / Unclassified",
@@ -3617,7 +3617,7 @@
     ]
   },
   {
-    "id": "q570",
+    "id": "chem_0196",
     "orig_id": "q557",
     "subject": "Chemistry",
     "topic": "General / Unclassified",
@@ -3634,7 +3634,7 @@
     "tags": []
   },
   {
-    "id": "q571",
+    "id": "chem_0197",
     "orig_id": "q558",
     "subject": "Chemistry",
     "topic": "General / Unclassified",
@@ -3651,7 +3651,7 @@
     "tags": []
   },
   {
-    "id": "q572",
+    "id": "chem_0198",
     "orig_id": "q559",
     "subject": "Chemistry",
     "topic": "General / Unclassified",
@@ -3670,7 +3670,7 @@
     ]
   },
   {
-    "id": "q573",
+    "id": "chem_0199",
     "orig_id": "q560",
     "subject": "Chemistry",
     "topic": "General / Unclassified",
@@ -3689,7 +3689,7 @@
     ]
   },
   {
-    "id": "q574",
+    "id": "chem_0200",
     "orig_id": "q561",
     "subject": "Chemistry",
     "topic": "General / Unclassified",
@@ -3708,7 +3708,7 @@
     ]
   },
   {
-    "id": "q575",
+    "id": "chem_0201",
     "orig_id": "q562",
     "subject": "Chemistry",
     "topic": "General / Unclassified",
@@ -3727,7 +3727,7 @@
     ]
   },
   {
-    "id": "q576",
+    "id": "chem_0202",
     "orig_id": "q563",
     "subject": "Chemistry",
     "topic": "General / Unclassified",
@@ -3746,7 +3746,7 @@
     ]
   },
   {
-    "id": "q577",
+    "id": "chem_0203",
     "orig_id": "q564",
     "subject": "Chemistry",
     "topic": "General / Unclassified",
@@ -3763,5 +3763,661 @@
     "tags": [
       "key:missing"
     ]
+  },
+  {
+    "id": "chem_0204",
+    "subject": "Chemistry",
+    "topic": "Chemical Kinetics",
+    "question": "If doubling the reactant concentration doubles the rate, what is the order with respect to that reactant?",
+    "options": [
+      "Second order",
+      "First order",
+      "Zero order",
+      "Third order"
+    ],
+    "correct_answer": "First order",
+    "explanation": "Rate is directly proportional to concentration, so order = 1.",
+    "source_pdf": "HRQ JSMU PAST PAPER MCQs.pdf",
+    "orig_id": "jsmu_010"
+  },
+  {
+    "id": "chem_0205",
+    "subject": "Chemistry",
+    "topic": "Biomolecules",
+    "question": "Proteins are mainly polymers of what?",
+    "options": [
+      "Amino acids",
+      "Nucleotides",
+      "Fatty acids",
+      "Monosaccharides"
+    ],
+    "correct_answer": "Amino acids",
+    "explanation": "Proteins are polypeptide chains made of amino acid monomers.",
+    "source_pdf": "HRQ JSMU PAST PAPER MCQs.pdf",
+    "orig_id": "jsmu_011"
+  },
+  {
+    "id": "chem_0206",
+    "subject": "Chemistry",
+    "topic": "Chemical Bonding & States of Matter",
+    "question": "Lattice energy is the energy ____.",
+    "options": [
+      "Released when gaseous ions form an ionic solid",
+      "Needed to melt a molecular solid",
+      "Needed to vaporize a liquid",
+      "Released when covalent bonds break"
+    ],
+    "correct_answer": "Released when gaseous ions form an ionic solid",
+    "explanation": "Lattice energy is the enthalpy change when gaseous ions form one mole of ionic solid.",
+    "source_pdf": "HRQ JSMU PAST PAPER MCQs.pdf",
+    "orig_id": "jsmu_012"
+  },
+  {
+    "id": "chem_0207",
+    "subject": "Chemistry",
+    "topic": "Organic Chemistry Basics & Hydrocarbons",
+    "question": "Dyes are mainly used for what?",
+    "options": [
+      "Preserving food",
+      "Purifying water",
+      "Producing electricity",
+      "Coloring fabrics/materials"
+    ],
+    "correct_answer": "Coloring fabrics/materials",
+    "explanation": "Dyes are colored compounds used to impart color to fabrics and other materials.",
+    "source_pdf": "HRQ JSMU PAST PAPER MCQs.pdf",
+    "orig_id": "jsmu_013"
+  },
+  {
+    "id": "chem_0208",
+    "subject": "Chemistry",
+    "topic": "Solutions, Concentrations, Acids, Bases & pH",
+    "question": "Carboxylic acids generally react with bases to form what?",
+    "options": [
+      "Alkene and water",
+      "Ester and water",
+      "Salt and water",
+      "Alcohol and CO2"
+    ],
+    "correct_answer": "Salt and water",
+    "explanation": "COOH + base gives carboxylate salt and water in a neutralization reaction.",
+    "source_pdf": "HRQ JSMU PAST PAPER MCQs.pdf",
+    "orig_id": "jsmu_014"
+  },
+  {
+    "id": "chem_0209",
+    "subject": "Chemistry",
+    "topic": "Thermodynamics",
+    "question": "The first law of thermodynamics states what?",
+    "options": [
+      "Heat cannot flow",
+      "Energy can be created",
+      "Energy is conserved",
+      "Entropy always decreases"
+    ],
+    "correct_answer": "Energy is conserved",
+    "explanation": "First law is conservation of energy: ΔU = q + w.",
+    "source_pdf": "HRQ JSMU PAST PAPER MCQs.pdf",
+    "orig_id": "jsmu_015"
+  },
+  {
+    "id": "chem_0210",
+    "subject": "Chemistry",
+    "topic": "Organic Chemistry Basics & Hydrocarbons",
+    "question": "The product of an elimination reaction is mainly what?",
+    "options": [
+      "Alcohol",
+      "Alkene",
+      "Alkane",
+      "Carboxylic acid"
+    ],
+    "correct_answer": "Alkene",
+    "explanation": "Elimination removes atoms/groups and forms a double bond, giving an alkene.",
+    "source_pdf": "HRQ JSMU PAST PAPER MCQs.pdf",
+    "orig_id": "jsmu_016"
+  },
+  {
+    "id": "chem_0211",
+    "subject": "Chemistry",
+    "topic": "Solutions, Concentrations, Acids, Bases & pH",
+    "question": "What is the role of a buffer solution?",
+    "options": [
+      "Increase pH sharply",
+      "Remove all ions",
+      "Decrease pH sharply",
+      "Resist changes in pH"
+    ],
+    "correct_answer": "Resist changes in pH",
+    "explanation": "A buffer resists pH change on addition of small amounts of acid or base.",
+    "source_pdf": "HRQ JSMU PAST PAPER MCQs.pdf",
+    "orig_id": "jsmu_017"
+  },
+  {
+    "id": "chem_0212",
+    "subject": "Chemistry",
+    "topic": "Organic Chemistry Basics & Hydrocarbons",
+    "question": "Compared with alkanes, alkynes are generally ____.",
+    "options": [
+      "Less acidic",
+      "Nonpolar only",
+      "More acidic",
+      "More basic"
+    ],
+    "correct_answer": "More acidic",
+    "explanation": "Terminal alkynes are more acidic than alkanes/alkenes due sp-hybridized carbon.",
+    "source_pdf": "HRQ JSMU PAST PAPER MCQs.pdf",
+    "orig_id": "jsmu_018"
+  },
+  {
+    "id": "chem_0213",
+    "subject": "Chemistry",
+    "topic": "Organic Chemistry Basics & Hydrocarbons",
+    "question": "Conversion reactions of carboxylic acids most often involve reaction at which part?",
+    "options": [
+      "Alkyl chain only",
+      "COOH group",
+      "Aromatic ring",
+      "Double bond"
+    ],
+    "correct_answer": "COOH group",
+    "explanation": "Carboxylic acid derivatives are formed by reactions at the carboxyl group.",
+    "source_pdf": "HRQ JSMU PAST PAPER MCQs.pdf",
+    "orig_id": "jsmu_019"
+  },
+  {
+    "id": "chem_0214",
+    "subject": "Chemistry",
+    "topic": "Organic Chemistry Basics & Hydrocarbons",
+    "question": "If a substituent activates the benzene ring, electrophilic substitution generally becomes ____.",
+    "options": [
+      "Faster/more reactive",
+      "Only nucleophilic",
+      "Slower",
+      "Impossible"
+    ],
+    "correct_answer": "Faster/more reactive",
+    "explanation": "Activating groups increase electron density and speed up electrophilic substitution.",
+    "source_pdf": "HRQ JSMU PAST PAPER MCQs.pdf",
+    "orig_id": "jsmu_020"
+  },
+  {
+    "id": "chem_0215",
+    "subject": "Chemistry",
+    "topic": "Chemical Bonding & States of Matter",
+    "question": "A sigma bond is formed by what type of overlap?",
+    "options": [
+      "Parallel overlap only",
+      "No overlap",
+      "Sidewise overlap",
+      "Head-on overlap"
+    ],
+    "correct_answer": "Head-on overlap",
+    "explanation": "Sigma bonds form by axial/head-on overlap of atomic orbitals.",
+    "source_pdf": "HRQ JSMU PAST PAPER MCQs.pdf",
+    "orig_id": "jsmu_021"
+  },
+  {
+    "id": "chem_0216",
+    "subject": "Chemistry",
+    "topic": "Redox Reactions",
+    "question": "Redox reactions involve what?",
+    "options": [
+      "No change",
+      "Only heat transfer",
+      "Electron transfer",
+      "Only proton transfer"
+    ],
+    "correct_answer": "Electron transfer",
+    "explanation": "Redox reactions involve oxidation and reduction via electron transfer.",
+    "source_pdf": "HRQ JSMU PAST PAPER MCQs.pdf",
+    "orig_id": "jsmu_022"
+  },
+  {
+    "id": "chem_0217",
+    "subject": "Chemistry",
+    "topic": "Atomic Structure & Periodic Table",
+    "question": "Atomic radius refers to what?",
+    "options": [
+      "Charge on nucleus",
+      "Mass of an atom",
+      "Number of protons",
+      "Distance from nucleus to outermost shell"
+    ],
+    "correct_answer": "Distance from nucleus to outermost shell",
+    "explanation": "Atomic radius is a measure of the size of an atom, usually half the internuclear distance.",
+    "source_pdf": "HRQ JSMU PAST PAPER MCQs.pdf",
+    "orig_id": "jsmu_023"
+  },
+  {
+    "id": "chem_0218",
+    "subject": "Chemistry",
+    "topic": "Solutions, Concentrations, Acids, Bases & pH",
+    "question": "Why is phenol more acidic than alcohol?",
+    "options": [
+      "Phenol is a strong base",
+      "Alcohol has a benzene ring",
+      "Phenoxide ion is resonance stabilized",
+      "Phenol has no oxygen"
+    ],
+    "correct_answer": "Phenoxide ion is resonance stabilized",
+    "explanation": "The phenoxide ion is stabilized by resonance with the benzene ring, making phenol more acidic than alcohols.",
+    "source_pdf": "HRQ JSMU PAST PAPER MCQs.pdf",
+    "orig_id": "jsmu_029"
+  },
+  {
+    "id": "chem_0219",
+    "subject": "Chemistry",
+    "topic": "Atomic Structure & Periodic Table",
+    "question": "Which block contains transition elements?",
+    "options": [
+      "s-block",
+      "d-block",
+      "f-block only",
+      "p-block"
+    ],
+    "correct_answer": "d-block",
+    "explanation": "d-block elements are transition elements.",
+    "source_pdf": "HRQ JSMU PAST PAPER MCQs.pdf",
+    "orig_id": "jsmu_030"
+  },
+  {
+    "id": "chem_0220",
+    "subject": "Chemistry",
+    "topic": "Chemical Bonding & States of Matter",
+    "question": "Water has a high specific heat mainly because of what?",
+    "options": [
+      "Hydrogen bonding",
+      "Low molar mass",
+      "Nonpolar bonds",
+      "Weak dispersion forces"
+    ],
+    "correct_answer": "Hydrogen bonding",
+    "explanation": "Extensive hydrogen bonding gives water a high specific heat capacity.",
+    "source_pdf": "HRQ JSMU PAST PAPER MCQs.pdf",
+    "orig_id": "jsmu_031"
+  },
+  {
+    "id": "chem_0221",
+    "subject": "Chemistry",
+    "topic": "Stoichiometry & Chemical Calculations",
+    "question": "What is the unit of the universal gas constant R?",
+    "options": [
+      "J mol^-1 K^-1",
+      "J K^-1 mol",
+      "Pa m^3",
+      "N m^-1"
+    ],
+    "correct_answer": "J mol^-1 K^-1",
+    "explanation": "R = 8.314 J mol^-1 K^-1 in SI units.",
+    "source_pdf": "HRQ JSMU PAST PAPER MCQs.pdf",
+    "orig_id": "jsmu_032"
+  },
+  {
+    "id": "chem_0222",
+    "subject": "Chemistry",
+    "topic": "Stoichiometry & Chemical Calculations",
+    "question": "Which gases are used in the Haber process?",
+    "options": [
+      "O2 and H2",
+      "N2 and H2",
+      "CO2 and H2O",
+      "CH4 and Cl2"
+    ],
+    "correct_answer": "N2 and H2",
+    "explanation": "Haber process combines nitrogen and hydrogen to make ammonia.",
+    "source_pdf": "HRQ JSMU PAST PAPER MCQs.pdf",
+    "orig_id": "jsmu_044"
+  },
+  {
+    "id": "chem_0223",
+    "subject": "Chemistry",
+    "topic": "Solutions, Concentrations, Acids, Bases & pH",
+    "question": "What is the pH of a neutral solution?",
+    "options": [
+      "0",
+      "7",
+      "14",
+      "1"
+    ],
+    "correct_answer": "7",
+    "explanation": "A neutral aqueous solution has pH 7 at 25°C.",
+    "source_pdf": "HRQ JSMU PAST PAPER MCQs.pdf",
+    "orig_id": "jsmu_048"
+  },
+  {
+    "id": "chem_0224",
+    "subject": "Chemistry",
+    "topic": "Organic Chemistry Basics & Hydrocarbons",
+    "question": "Carboxylic acids react with bases to produce what?",
+    "options": [
+      "Acetone",
+      "Salt and water",
+      "Alcohol and CO2",
+      "Alkene"
+    ],
+    "correct_answer": "Salt and water",
+    "explanation": "Neutralization of carboxylic acid with base gives carboxylate salt and water.",
+    "source_pdf": "HRQ JSMU PAST PAPER MCQs.pdf",
+    "orig_id": "jsmu_049"
+  },
+  {
+    "id": "chem_0225",
+    "subject": "Chemistry",
+    "topic": "Organic Chemistry Basics & Hydrocarbons",
+    "question": "Conversion reactions of carboxylic acids mainly affect which group?",
+    "options": [
+      "Methyl group",
+      "Benzene ring",
+      "Double bond",
+      "COOH group"
+    ],
+    "correct_answer": "COOH group",
+    "explanation": "Carboxylic acid conversions occur at the carboxyl group.",
+    "source_pdf": "HRQ JSMU PAST PAPER MCQs.pdf",
+    "orig_id": "jsmu_050"
+  },
+  {
+    "id": "chem_0226",
+    "subject": "Chemistry",
+    "topic": "Organic Chemistry Basics & Hydrocarbons",
+    "question": "Alkynes are ____ than alkenes.",
+    "options": [
+      "Less acidic",
+      "Nonpolar only",
+      "More acidic",
+      "Less reactive"
+    ],
+    "correct_answer": "More acidic",
+    "explanation": "Terminal alkynes are more acidic than alkenes because sp carbon stabilizes the anion.",
+    "source_pdf": "HRQ JSMU PAST PAPER MCQs.pdf",
+    "orig_id": "jsmu_051"
+  },
+  {
+    "id": "chem_0227",
+    "subject": "Chemistry",
+    "topic": "Organic Chemistry Basics & Hydrocarbons",
+    "question": "Elimination reactions mostly give what product?",
+    "options": [
+      "Carboxylic acids",
+      "Alkenes",
+      "Alkanes",
+      "Alcohols"
+    ],
+    "correct_answer": "Alkenes",
+    "explanation": "Elimination forms a π bond, commonly producing an alkene.",
+    "source_pdf": "HRQ JSMU PAST PAPER MCQs.pdf",
+    "orig_id": "jsmu_052"
+  },
+  {
+    "id": "chem_0228",
+    "subject": "Chemistry",
+    "topic": "Chemical Bonding & States of Matter",
+    "question": "Water is polar mainly because of what?",
+    "options": [
+      "Ionic lattice",
+      "Nonpolar bonds",
+      "Equal sharing of electrons",
+      "Electronegativity difference between O and H"
+    ],
+    "correct_answer": "Electronegativity difference between O and H",
+    "explanation": "Oxygen is more electronegative than hydrogen, creating a dipole.",
+    "source_pdf": "HRQ JSMU PAST PAPER MCQs.pdf",
+    "orig_id": "jsmu_075"
+  },
+  {
+    "id": "chem_0229",
+    "subject": "Chemistry",
+    "topic": "Chemical Bonding & States of Matter",
+    "question": "A liquid has a definite volume because of what?",
+    "options": [
+      "Intermolecular forces",
+      "Zero molecular motion",
+      "No attraction",
+      "Ionic bonds only"
+    ],
+    "correct_answer": "Intermolecular forces",
+    "explanation": "Intermolecular attractions keep liquid particles close but mobile.",
+    "source_pdf": "HRQ JSMU PAST PAPER MCQs.pdf",
+    "orig_id": "jsmu_076"
+  },
+  {
+    "id": "chem_0230",
+    "subject": "Chemistry",
+    "topic": "Organic Chemistry Basics & Hydrocarbons",
+    "question": "Benzene has what type of resonating structures?",
+    "options": [
+      "Ionic bonds",
+      "Alternating double and single bonds",
+      "Only triple bonds",
+      "Only single bonds"
+    ],
+    "correct_answer": "Alternating double and single bonds",
+    "explanation": "Benzene is represented by resonance structures with alternating double bonds.",
+    "source_pdf": "HRQ JSMU PAST PAPER MCQs.pdf",
+    "orig_id": "jsmu_077"
+  },
+  {
+    "id": "chem_0231",
+    "subject": "Chemistry",
+    "topic": "Organic Chemistry Basics & Hydrocarbons",
+    "question": "Phenol is more acidic than water mainly because of what?",
+    "options": [
+      "Resonance stabilization of phenoxide",
+      "Nonpolar nature",
+      "Absence of oxygen",
+      "Higher molecular mass"
+    ],
+    "correct_answer": "Resonance stabilization of phenoxide",
+    "explanation": "The phenoxide ion is resonance stabilized, increasing phenol acidity.",
+    "source_pdf": "HRQ JSMU PAST PAPER MCQs.pdf",
+    "orig_id": "jsmu_078"
+  },
+  {
+    "id": "chem_0232",
+    "subject": "Chemistry",
+    "topic": "Thermodynamics",
+    "question": "What is a system in thermodynamics?",
+    "options": [
+      "Only the surroundings",
+      "Only energy",
+      "Part of universe under study",
+      "A catalyst"
+    ],
+    "correct_answer": "Part of universe under study",
+    "explanation": "A thermodynamic system is the specified portion of the universe being studied.",
+    "source_pdf": "HRQ JSMU PAST PAPER MCQs.pdf",
+    "orig_id": "jsmu_079"
+  },
+  {
+    "id": "chem_0233",
+    "subject": "Chemistry",
+    "topic": "Chemical Bonding & States of Matter",
+    "question": "Water's high boiling point is mainly due to what?",
+    "options": [
+      "Low molar mass",
+      "Hydrogen bonding",
+      "Ionic bonding",
+      "Nonpolar bonds"
+    ],
+    "correct_answer": "Hydrogen bonding",
+    "explanation": "Strong hydrogen bonds between water molecules raise the boiling point.",
+    "source_pdf": "HRQ JSMU PAST PAPER MCQs.pdf",
+    "orig_id": "jsmu_092"
+  },
+  {
+    "id": "chem_0234",
+    "subject": "Chemistry",
+    "topic": "Chemical Bonding & States of Matter",
+    "question": "Solid changing directly into gas is called what?",
+    "options": [
+      "Sublimation",
+      "Melting",
+      "Freezing",
+      "Condensation"
+    ],
+    "correct_answer": "Sublimation",
+    "explanation": "Sublimation is solid-to-gas transition without liquid phase.",
+    "source_pdf": "HRQ JSMU PAST PAPER MCQs.pdf",
+    "orig_id": "jsmu_093"
+  },
+  {
+    "id": "chem_0235",
+    "subject": "Chemistry",
+    "topic": "Chemical Bonding & States of Matter",
+    "question": "The heat of vaporization of water is approximately what?",
+    "options": [
+      "1 cal/g",
+      "1000 cal/g",
+      "80 cal/g",
+      "574 cal/g"
+    ],
+    "correct_answer": "574 cal/g",
+    "explanation": "The latent heat of vaporization of water is about 574 cal/g.",
+    "source_pdf": "HRQ JSMU PAST PAPER MCQs.pdf",
+    "orig_id": "jsmu_100"
+  },
+  {
+    "id": "chem_0236",
+    "subject": "Chemistry",
+    "topic": "Atomic Structure & Periodic Table",
+    "question": "How many electrons are present in a d sub-shell?",
+    "options": [
+      "14",
+      "2",
+      "6",
+      "10"
+    ],
+    "correct_answer": "10",
+    "explanation": "A d sub-shell has 5 orbitals and holds 10 electrons.",
+    "source_pdf": "HRQ JSMU PAST PAPER MCQs.pdf",
+    "orig_id": "jsmu_121"
+  },
+  {
+    "id": "chem_0237",
+    "subject": "Chemistry",
+    "topic": "Chemical Bonding & States of Matter",
+    "question": "Which compound has a dipole moment greater than zero?",
+    "options": [
+      "Cl2",
+      "Water",
+      "H2",
+      "CO2"
+    ],
+    "correct_answer": "Water",
+    "explanation": "Water is bent and polar; Cl2, H2, and CO2 have zero dipole moment.",
+    "source_pdf": "HRQ JSMU PAST PAPER MCQs.pdf",
+    "orig_id": "jsmu_125"
+  },
+  {
+    "id": "chem_0238",
+    "subject": "Chemistry",
+    "topic": "Stoichiometry & Chemical Calculations",
+    "question": "How many moles of CO2 can be produced from 8 g of O2?",
+    "options": [
+      "2 mol",
+      "0.25 mol",
+      "0.5 mol",
+      "1 mol"
+    ],
+    "correct_answer": "0.25 mol",
+    "explanation": "8 g O2 = 0.25 mol O2; in C + O2 → CO2, 0.25 mol CO2 is formed.",
+    "source_pdf": "HRQ JSMU PAST PAPER MCQs.pdf",
+    "orig_id": "jsmu_135"
+  },
+  {
+    "id": "chem_0239",
+    "subject": "Chemistry",
+    "topic": "Chemical Equilibrium",
+    "question": "A double arrow in a chemical equation represents what?",
+    "options": [
+      "Equilibrium/reversible reaction",
+      "Combustion only",
+      "Irreversible reaction",
+      "Precipitation"
+    ],
+    "correct_answer": "Equilibrium/reversible reaction",
+    "explanation": "Double arrows indicate a reversible reaction at equilibrium.",
+    "source_pdf": "HRQ JSMU PAST PAPER MCQs.pdf",
+    "orig_id": "jsmu_136"
+  },
+  {
+    "id": "chem_0240",
+    "subject": "Chemistry",
+    "topic": "Chemical Equilibrium",
+    "question": "A reaction is said to be in equilibrium when what?",
+    "options": [
+      "Reactants are zero",
+      "Forward reaction stops",
+      "Reverse reaction stops",
+      "Forward and reverse rates are equal"
+    ],
+    "correct_answer": "Forward and reverse rates are equal",
+    "explanation": "Dynamic equilibrium occurs when forward and reverse rates are equal.",
+    "source_pdf": "HRQ JSMU PAST PAPER MCQs.pdf",
+    "orig_id": "jsmu_137"
+  },
+  {
+    "id": "chem_0241",
+    "subject": "Chemistry",
+    "topic": "Stoichiometry & Chemical Calculations",
+    "question": "In the Haber-Bosch process for ammonia, which catalyst is used?",
+    "options": [
+      "Vanadium pentoxide",
+      "Iron",
+      "Nickel",
+      "Platinum"
+    ],
+    "correct_answer": "Iron",
+    "explanation": "Haber-Bosch uses iron catalyst with promoters.",
+    "source_pdf": "HRQ JSMU PAST PAPER MCQs.pdf",
+    "orig_id": "jsmu_138"
+  },
+  {
+    "id": "chem_0242",
+    "subject": "Chemistry",
+    "topic": "Atomic Structure & Periodic Table",
+    "question": "Ionization potential from top to bottom in a group ____ as atomic size increases.",
+    "options": [
+      "Increases",
+      "Remains constant",
+      "Becomes zero",
+      "Decreases"
+    ],
+    "correct_answer": "Decreases",
+    "explanation": "Larger atomic size lowers ionization energy down a group.",
+    "source_pdf": "HRQ JSMU PAST PAPER MCQs.pdf",
+    "orig_id": "jsmu_139"
+  },
+  {
+    "id": "chem_0243",
+    "subject": "Chemistry",
+    "topic": "Organic Chemistry Basics & Hydrocarbons",
+    "question": "Which hydrocarbon has the shortest C-C bond?",
+    "options": [
+      "Cycloalkane",
+      "Alkyne",
+      "Alkane",
+      "Alkene"
+    ],
+    "correct_answer": "Alkyne",
+    "explanation": "Triple bonds in alkynes are shorter than double/single C-C bonds.",
+    "source_pdf": "HRQ JSMU PAST PAPER MCQs.pdf",
+    "orig_id": "jsmu_140"
+  },
+  {
+    "id": "chem_0244",
+    "subject": "Chemistry",
+    "topic": "Organic Chemistry Basics & Hydrocarbons",
+    "question": "Which functional group is present in carboxylic acids?",
+    "options": [
+      "COOH",
+      "CHO",
+      "NH2",
+      "OH only"
+    ],
+    "correct_answer": "COOH",
+    "explanation": "Carboxylic acids contain the carboxyl group, COOH.",
+    "source_pdf": "HRQ JSMU PAST PAPER MCQs.pdf",
+    "orig_id": "jsmu_148"
   }
 ]

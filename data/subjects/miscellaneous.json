@@ -1,6 +1,6 @@
 [
   {
-    "id": "q5",
+    "id": "misc_0001",
     "orig_id": "q80",
     "subject": "Miscellaneous",
     "topic": "Miscellaneous & Unclassified",
@@ -17,7 +17,7 @@
     "tags": []
   },
   {
-    "id": "q10",
+    "id": "misc_0002",
     "orig_id": "q85",
     "subject": "Miscellaneous",
     "topic": "Miscellaneous & Unclassified",
@@ -32,5 +32,117 @@
     "explanation": "Chemistry is the study of matter, its composition, properties, and changes.",
     "source_pdf": "Untitled 1.pdf",
     "tags": []
+  },
+  {
+    "id": "misc_0003",
+    "subject": "Miscellaneous",
+    "topic": "Logical Reasoning - Number Series/Patterns",
+    "question": "What will be the next number in the series: 2, 4, 8, 16, ...?",
+    "options": [
+      "32",
+      "64",
+      "24",
+      "30"
+    ],
+    "correct_answer": "32",
+    "explanation": "Each term is doubled, so 16 × 2 = 32.",
+    "source_pdf": "HRQ JSMU PAST PAPER MCQs.pdf",
+    "orig_id": "jsmu_001"
+  },
+  {
+    "id": "misc_0004",
+    "subject": "Miscellaneous",
+    "topic": "Logical Reasoning - Number Series/Patterns",
+    "question": "What will be the next number in the series: 1, 4, 7, 10, ...?",
+    "options": [
+      "12",
+      "15",
+      "13",
+      "14"
+    ],
+    "correct_answer": "13",
+    "explanation": "The series increases by 3 each time, so 10 + 3 = 13.",
+    "source_pdf": "HRQ JSMU PAST PAPER MCQs.pdf",
+    "orig_id": "jsmu_002"
+  },
+  {
+    "id": "misc_0005",
+    "subject": "Miscellaneous",
+    "topic": "Logical Reasoning - Number Series/Patterns",
+    "question": "Complete the pattern: b, d, b, ____.",
+    "options": [
+      "b",
+      "c",
+      "e",
+      "d"
+    ],
+    "correct_answer": "d",
+    "explanation": "The pattern alternates b and d, so the next letter is d.",
+    "source_pdf": "HRQ JSMU PAST PAPER MCQs.pdf",
+    "orig_id": "jsmu_003"
+  },
+  {
+    "id": "misc_0006",
+    "subject": "Miscellaneous",
+    "topic": "Logical Reasoning - Number Series/Patterns",
+    "question": "What is the next number in the series: 1, 8, 27, ...?",
+    "options": [
+      "81",
+      "49",
+      "64",
+      "36"
+    ],
+    "correct_answer": "64",
+    "explanation": "These are cubes: 1^3, 2^3, 3^3, so the next is 4^3 = 64.",
+    "source_pdf": "HRQ JSMU PAST PAPER MCQs.pdf",
+    "orig_id": "jsmu_004"
+  },
+  {
+    "id": "misc_0007",
+    "subject": "Miscellaneous",
+    "topic": "Logical Reasoning - Number Series/Patterns",
+    "question": "What is the next number in the series: 5, 11, 23, 47, ...?",
+    "options": [
+      "96",
+      "97",
+      "94",
+      "95"
+    ],
+    "correct_answer": "95",
+    "explanation": "The pattern is ×2 + 1: 5→11→23→47→95.",
+    "source_pdf": "HRQ JSMU PAST PAPER MCQs.pdf",
+    "orig_id": "jsmu_005"
+  },
+  {
+    "id": "misc_0008",
+    "subject": "Miscellaneous",
+    "topic": "Logical Reasoning - Number Series/Patterns",
+    "question": "What comes next in the sequence: 1, 3, 7, ...?",
+    "options": [
+      "17",
+      "11",
+      "13",
+      "15"
+    ],
+    "correct_answer": "15",
+    "explanation": "Pattern is 2^n − 1: 1, 3, 7, 15.",
+    "source_pdf": "HRQ JSMU PAST PAPER MCQs.pdf",
+    "orig_id": "jsmu_047"
+  },
+  {
+    "id": "misc_0009",
+    "subject": "Miscellaneous",
+    "topic": "Critical Thinking - Situational Judgement",
+    "question": "Critical thinking questions asked what to do in a given situation. Which approach is best?",
+    "options": [
+      "Ignore the situation",
+      "Guess randomly",
+      "Always choose the first option",
+      "Assess the situation and choose the safest/most logical action"
+    ],
+    "correct_answer": "Assess the situation and choose the safest/most logical action",
+    "explanation": "Situational judgement questions require logical evaluation of the scenario.",
+    "source_pdf": "HRQ JSMU PAST PAPER MCQs.pdf",
+    "orig_id": "jsmu_150"
   }
 ]

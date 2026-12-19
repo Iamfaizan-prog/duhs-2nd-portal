@@ -1,6 +1,6 @@
 [
   {
-    "id": "q6",
+    "id": "bio_0001",
     "orig_id": "q81",
     "subject": "Biology",
     "topic": "Variety of Life & Microbiology",
@@ -17,7 +17,7 @@
     "tags": []
   },
   {
-    "id": "q7",
+    "id": "bio_0002",
     "orig_id": "q82",
     "subject": "Biology",
     "topic": "Variety of Life & Microbiology",
@@ -34,7 +34,7 @@
     "tags": []
   },
   {
-    "id": "q8",
+    "id": "bio_0003",
     "orig_id": "q83",
     "subject": "Biology",
     "topic": "Variety of Life & Microbiology",
@@ -51,7 +51,7 @@
     "tags": []
   },
   {
-    "id": "q9",
+    "id": "bio_0004",
     "orig_id": "q84",
     "subject": "Biology",
     "topic": "Variety of Life & Microbiology",
@@ -68,7 +68,7 @@
     "tags": []
   },
   {
-    "id": "q15",
+    "id": "bio_0005",
     "orig_id": "q90",
     "subject": "Biology",
     "topic": "Cell Cycle & Cell Division",
@@ -85,7 +85,7 @@
     "tags": []
   },
   {
-    "id": "bio_001",
+    "id": "bio_0006",
     "subject": "Biology",
     "topic": "Cell Structure & Function",
     "question": "Which cell organelle is known as the \"suicide bag\" due to its hydrolytic enzymes?",
@@ -102,10 +102,11 @@
       "lysosome",
       "hydrolytic_enzymes",
       "cell_organelle"
-    ]
+    ],
+    "orig_id": "bio_001"
   },
   {
-    "id": "bio_002",
+    "id": "bio_0007",
     "subject": "Biology",
     "topic": "Genetics & Inheritance",
     "question": "The enzyme responsible for synthesizing RNA from a DNA template during transcription is:",
@@ -122,10 +123,11 @@
       "transcription",
       "rna_polymerase",
       "gene_expression"
-    ]
+    ],
+    "orig_id": "bio_002"
   },
   {
-    "id": "bio_003",
+    "id": "bio_0008",
     "subject": "Biology",
     "topic": "Human Physiology - Excretory",
     "question": "Which part of the nephron is primarily responsible for the reabsorption of water under the influence of ADH?",
@@ -142,10 +144,11 @@
       "adh",
       "collecting_duct",
       "water_reabsorption"
-    ]
+    ],
+    "orig_id": "bio_003"
   },
   {
-    "id": "bio_004",
+    "id": "bio_0009",
     "subject": "Biology",
     "topic": "Biological Molecules & Enzymes",
     "question": "Which vitamin is a precursor for the coenzyme NAD+?",
@@ -162,10 +165,11 @@
       "niacin",
       "nad",
       "coenzyme"
-    ]
+    ],
+    "orig_id": "bio_004"
   },
   {
-    "id": "bio_005",
+    "id": "bio_0010",
     "subject": "Biology",
     "topic": "Human Physiology - Circulatory & Hematology",
     "question": "During the cardiac cycle, the \"lub\" sound is produced by the closure of the:",
@@ -182,10 +186,11 @@
       "cardiac_cycle",
       "av_valves",
       "heart_sounds"
-    ]
+    ],
+    "orig_id": "bio_005"
   },
   {
-    "id": "bio_006",
+    "id": "bio_0011",
     "subject": "Biology",
     "topic": "Bioenergetics",
     "question": "Which of the following is a C4 plant?",
@@ -202,10 +207,11 @@
       "c4_photosynthesis",
       "sugarcane",
       "plant_biology"
-    ]
+    ],
+    "orig_id": "bio_006"
   },
   {
-    "id": "bio_007",
+    "id": "bio_0012",
     "subject": "Biology",
     "topic": "Human Physiology - Endocrine & Reproductive",
     "question": "The hormone secreted by the thyroid gland that lowers blood calcium levels is:",
@@ -222,10 +228,11 @@
       "calcitonin",
       "calcium_homeostasis",
       "thyroid"
-    ]
+    ],
+    "orig_id": "bio_007"
   },
   {
-    "id": "bio_008",
+    "id": "bio_0013",
     "subject": "Biology",
     "topic": "Biotechnology, Immunity & Plant Hormones",
     "question": "Which of the following blood cells are primarily involved in cell-mediated immunity?",
@@ -242,10 +249,11 @@
       "t_cells",
       "cell_mediated_immunity",
       "lymphocytes"
-    ]
+    ],
+    "orig_id": "bio_008"
   },
   {
-    "id": "bio_009",
+    "id": "bio_0014",
     "subject": "Biology",
     "topic": "Biology - Unclassified",
     "question": "In plants, secondary growth is primarily due to the activity of:",
@@ -262,10 +270,11 @@
       "secondary_growth",
       "vascular_cambium",
       "plant_anatomy"
-    ]
+    ],
+    "orig_id": "bio_009"
   },
   {
-    "id": "bio_010",
+    "id": "bio_0015",
     "subject": "Biology",
     "topic": "Bioenergetics",
     "question": "Which pigment absorbs light most efficiently in the red and blue regions of the spectrum?",
@@ -282,10 +291,11 @@
       "chlorophyll_a",
       "light_absorption",
       "photosynthesis"
-    ]
+    ],
+    "orig_id": "bio_010"
   },
   {
-    "id": "bio_011",
+    "id": "bio_0016",
     "subject": "Biology",
     "topic": "Human Physiology - Circulatory & Hematology",
     "question": "The universal recipient blood group is:",
@@ -302,10 +312,11 @@
       "blood_groups",
       "universal_recipient",
       "rh_factor"
-    ]
+    ],
+    "orig_id": "bio_011"
   },
   {
-    "id": "bio_012",
+    "id": "bio_0017",
     "subject": "Biology",
     "topic": "Biology - Unclassified",
     "question": "Which of the following is a vestigial organ in humans?",
@@ -322,10 +333,11 @@
       "vestigial_organ",
       "appendix",
       "human_anatomy"
-    ]
+    ],
+    "orig_id": "bio_012"
   },
   {
-    "id": "bio_013",
+    "id": "bio_0018",
     "subject": "Biology",
     "topic": "Biology - Unclassified",
     "question": "Which disease is caused by the deficiency of Vitamin C?",
@@ -342,10 +354,11 @@
       "vitamin_c",
       "scurvy",
       "nutrition"
-    ]
+    ],
+    "orig_id": "bio_013"
   },
   {
-    "id": "bio_014",
+    "id": "bio_0019",
     "subject": "Biology",
     "topic": "Cell Structure & Function",
     "question": "The site of protein synthesis within a eukaryotic cell is the:",
@@ -362,10 +375,11 @@
       "ribosome",
       "translation",
       "protein_synthesis"
-    ]
+    ],
+    "orig_id": "bio_014"
   },
   {
-    "id": "bio_015",
+    "id": "bio_0020",
     "subject": "Biology",
     "topic": "Variety of Life & Microbiology",
     "question": "Which phylum do earthworms belong to?",
@@ -382,10 +396,11 @@
       "annelida",
       "earthworm",
       "classification"
-    ]
+    ],
+    "orig_id": "bio_015"
   },
   {
-    "id": "bio_016",
+    "id": "bio_0021",
     "subject": "Biology",
     "topic": "Genetics & Inheritance",
     "question": "The number of chromosomes in a normal human gamete (sperm or ovum) is:",
@@ -402,10 +417,11 @@
       "gamete",
       "haploid",
       "chromosome_number"
-    ]
+    ],
+    "orig_id": "bio_016"
   },
   {
-    "id": "bio_017",
+    "id": "bio_0022",
     "subject": "Biology",
     "topic": "Human Physiology - Endocrine & Reproductive",
     "question": "Which hormone triggers ovulation in the human menstrual cycle?",
@@ -422,10 +438,11 @@
       "ovulation",
       "lh_surge",
       "menstrual_cycle"
-    ]
+    ],
+    "orig_id": "bio_017"
   },
   {
-    "id": "bio_018",
+    "id": "bio_0023",
     "subject": "Biology",
     "topic": "Human Physiology - Nervous & Neuroanatomy",
     "question": "Which part of the eye controls the amount of light entering the pupil?",
@@ -442,10 +459,11 @@
       "iris",
       "pupil",
       "eye_physiology"
-    ]
+    ],
+    "orig_id": "bio_018"
   },
   {
-    "id": "bio_019",
+    "id": "bio_0024",
     "subject": "Biology",
     "topic": "Bioenergetics",
     "question": "In aerobic respiration, the Krebs cycle takes place in the:",
@@ -462,10 +480,11 @@
       "krebs_cycle",
       "mitochondrial_matrix",
       "aerobic_respiration"
-    ]
+    ],
+    "orig_id": "bio_019"
   },
   {
-    "id": "bio_020",
+    "id": "bio_0025",
     "subject": "Biology",
     "topic": "Biological Molecules & Enzymes",
     "question": "Which of the following is an example of a disaccharide?",
@@ -482,10 +501,11 @@
       "sucrose",
       "disaccharide",
       "carbohydrates"
-    ]
+    ],
+    "orig_id": "bio_020"
   },
   {
-    "id": "bio_021",
+    "id": "bio_0026",
     "subject": "Biology",
     "topic": "Biology - Unclassified",
     "question": "Which joint allows movement in all directions (e.g., shoulder and hip)?",
@@ -502,10 +522,11 @@
       "ball_and_socket",
       "joint",
       "skeletal_system"
-    ]
+    ],
+    "orig_id": "bio_021"
   },
   {
-    "id": "bio_022",
+    "id": "bio_0027",
     "subject": "Biology",
     "topic": "Biology - Unclassified",
     "question": "The oxygen-carrying pigment found in muscle tissues is:",
@@ -522,10 +543,11 @@
       "myoglobin",
       "muscle",
       "oxygen_storage"
-    ]
+    ],
+    "orig_id": "bio_022"
   },
   {
-    "id": "bio_023",
+    "id": "bio_0028",
     "subject": "Biology",
     "topic": "Biology - Unclassified",
     "question": "Which type of symbiosis benefits both participating organisms?",
@@ -542,10 +564,11 @@
       "mutualism",
       "symbiosis",
       "ecology"
-    ]
+    ],
+    "orig_id": "bio_023"
   },
   {
-    "id": "bio_024",
+    "id": "bio_0029",
     "subject": "Biology",
     "topic": "Variety of Life & Microbiology",
     "question": "Which of the following is a bacterial disease?",
@@ -562,10 +585,11 @@
       "typhoid",
       "bacterial_disease",
       "microbiology"
-    ]
+    ],
+    "orig_id": "bio_024"
   },
   {
-    "id": "bio_025",
+    "id": "bio_0030",
     "subject": "Biology",
     "topic": "Human Physiology - Nervous & Neuroanatomy",
     "question": "The gap between two consecutive Schwann cells on a myelinated axon is called:",
@@ -582,10 +606,11 @@
       "node_of_ranvier",
       "myelin",
       "action_potential"
-    ]
+    ],
+    "orig_id": "bio_025"
   },
   {
-    "id": "bio_026",
+    "id": "bio_0031",
     "subject": "Biology",
     "topic": "Biology - Unclassified",
     "question": "Which structure in the flower develops into the fruit after fertilization?",
@@ -602,10 +627,11 @@
       "ovary",
       "fruit_development",
       "flower"
-    ]
+    ],
+    "orig_id": "bio_026"
   },
   {
-    "id": "bio_027",
+    "id": "bio_0032",
     "subject": "Biology",
     "topic": "Human Physiology - Circulatory & Hematology",
     "question": "Which enzyme converts fibrinogen into fibrin during blood clotting?",
@@ -622,10 +648,11 @@
       "thrombin",
       "blood_clotting",
       "fibrin"
-    ]
+    ],
+    "orig_id": "bio_027"
   },
   {
-    "id": "bio_028",
+    "id": "bio_0033",
     "subject": "Biology",
     "topic": "Variety of Life & Microbiology",
     "question": "The binomial system of nomenclature was introduced by:",
@@ -642,10 +669,11 @@
       "binomial_nomenclature",
       "linnaeus",
       "taxonomy"
-    ]
+    ],
+    "orig_id": "bio_028"
   },
   {
-    "id": "bio_029",
+    "id": "bio_0034",
     "subject": "Biology",
     "topic": "Human Physiology - Digestive",
     "question": "Which of the following is NOT a function of the liver?",
@@ -662,10 +690,11 @@
       "liver",
       "insulin",
       "digestive_system"
-    ]
+    ],
+    "orig_id": "bio_029"
   },
   {
-    "id": "bio_030",
+    "id": "bio_0035",
     "subject": "Biology",
     "topic": "Variety of Life & Microbiology",
     "question": "What is the shape of a typical Tobacco Mosaic Virus (TMV)?",
@@ -682,10 +711,11 @@
       "tobacco_mosaic_virus",
       "helical_virus",
       "virology"
-    ]
+    ],
+    "orig_id": "bio_030"
   },
   {
-    "id": "bio_031",
+    "id": "bio_0036",
     "subject": "Biology",
     "topic": "Biology - Unclassified",
     "question": "Which of the following is a primary consumer in a grassland ecosystem?",
@@ -702,10 +732,11 @@
       "primary_consumer",
       "food_chain",
       "grassland"
-    ]
+    ],
+    "orig_id": "bio_031"
   },
   {
-    "id": "bio_032",
+    "id": "bio_0037",
     "subject": "Biology",
     "topic": "Biology - Unclassified",
     "question": "In humans, the longest bone in the body is the:",
@@ -722,10 +753,11 @@
       "femur",
       "skeletal_system",
       "bone"
-    ]
+    ],
+    "orig_id": "bio_032"
   },
   {
-    "id": "bio_033",
+    "id": "bio_0038",
     "subject": "Biology",
     "topic": "Cell Cycle & Cell Division",
     "question": "Which type of cell division is responsible for growth and repair in somatic cells?",
@@ -742,10 +774,11 @@
       "mitosis",
       "somatic_cells",
       "growth"
-    ]
+    ],
+    "orig_id": "bio_033"
   },
   {
-    "id": "bio_034",
+    "id": "bio_0039",
     "subject": "Biology",
     "topic": "Biology - Unclassified",
     "question": "The process of water loss in the form of liquid droplets from leaf margins is called:",
@@ -762,10 +795,11 @@
       "guttation",
       "water_loss",
       "plant_physiology"
-    ]
+    ],
+    "orig_id": "bio_034"
   },
   {
-    "id": "bio_035",
+    "id": "bio_0040",
     "subject": "Biology",
     "topic": "Human Physiology - Nervous & Neuroanatomy",
     "question": "Which cranial nerve is responsible for the sense of smell?",
@@ -782,10 +816,11 @@
       "olfactory_nerve",
       "smell",
       "cranial_nerves"
-    ]
+    ],
+    "orig_id": "bio_035"
   },
   {
-    "id": "bio_036",
+    "id": "bio_0041",
     "subject": "Biology",
     "topic": "Biology - Unclassified",
     "question": "The normal human body temperature is:",
@@ -801,10 +836,11 @@
     "tags": [
       "body_temperature",
       "homeostasis"
-    ]
+    ],
+    "orig_id": "bio_036"
   },
   {
-    "id": "bio_037",
+    "id": "bio_0042",
     "subject": "Biology",
     "topic": "Cell Structure & Function",
     "question": "Suicidal sacs of the cell are known as:",
@@ -821,10 +857,11 @@
       "lysosome",
       "cell_organelle",
       "digestion"
-    ]
+    ],
+    "orig_id": "bio_037"
   },
   {
-    "id": "bio_038",
+    "id": "bio_0043",
     "subject": "Biology",
     "topic": "Variety of Life & Microbiology",
     "question": "Ladyfinger belongs to which plant family?",
@@ -841,10 +878,11 @@
       "ladyfinger",
       "malvaceae",
       "plant_family"
-    ]
+    ],
+    "orig_id": "bio_038"
   },
   {
-    "id": "bio_039",
+    "id": "bio_0044",
     "subject": "Biology",
     "topic": "Biological Molecules & Enzymes",
     "question": "Enzyme used to convert starch into maltose is:",
@@ -861,10 +899,11 @@
       "amylase",
       "starch_digestion",
       "enzyme"
-    ]
+    ],
+    "orig_id": "bio_039"
   },
   {
-    "id": "bio_040",
+    "id": "bio_0045",
     "subject": "Biology",
     "topic": "Biological Molecules & Enzymes",
     "question": "Which one is not a lipid?",
@@ -881,10 +920,11 @@
       "lipids",
       "peptides",
       "biomolecules"
-    ]
+    ],
+    "orig_id": "bio_040"
   },
   {
-    "id": "bio_041",
+    "id": "bio_0046",
     "subject": "Biology",
     "topic": "Human Physiology - Circulatory & Hematology",
     "question": "The universal donor blood group is:",
@@ -901,10 +941,11 @@
       "universal_donor",
       "blood_group",
       "transfusion"
-    ]
+    ],
+    "orig_id": "bio_041"
   },
   {
-    "id": "bio_042",
+    "id": "bio_0047",
     "subject": "Biology",
     "topic": "Variety of Life & Microbiology",
     "question": "The smallest living cell is:",
@@ -921,10 +962,11 @@
       "bacterium",
       "smallest_cell",
       "microbiology"
-    ]
+    ],
+    "orig_id": "bio_042"
   },
   {
-    "id": "bio_043",
+    "id": "bio_0048",
     "subject": "Biology",
     "topic": "Cell Structure & Function",
     "question": "Rigid structure in plant cells is due to:",
@@ -941,10 +983,11 @@
       "cell_wall",
       "plant_cell",
       "rigidity"
-    ]
+    ],
+    "orig_id": "bio_043"
   },
   {
-    "id": "bio_044",
+    "id": "bio_0049",
     "subject": "Biology",
     "topic": "Cell Structure & Function",
     "question": "Protein factories of the cell are:",
@@ -961,10 +1004,11 @@
       "ribosome",
       "protein_synthesis",
       "cell_organelle"
-    ]
+    ],
+    "orig_id": "bio_044"
   },
   {
-    "id": "bio_045",
+    "id": "bio_0050",
     "subject": "Biology",
     "topic": "Cell Structure & Function",
     "question": "Protoplasm is formed from cytoplasm and:",
@@ -981,10 +1025,11 @@
       "protoplasm",
       "nucleus",
       "cytoplasm"
-    ]
+    ],
+    "orig_id": "bio_045"
   },
   {
-    "id": "bio_046",
+    "id": "bio_0051",
     "subject": "Biology",
     "topic": "Cell Structure & Function",
     "question": "Golgi bodies in plant cells are known as:",
@@ -1001,10 +1046,11 @@
       "dictyosome",
       "golgi",
       "plant_cell"
-    ]
+    ],
+    "orig_id": "bio_046"
   },
   {
-    "id": "bio_047",
+    "id": "bio_0052",
     "subject": "Biology",
     "topic": "Cell Structure & Function",
     "question": "The organelle that contains digestive enzymes is:",
@@ -1021,10 +1067,11 @@
       "lysosome",
       "digestive_enzymes",
       "cell_organelle"
-    ]
+    ],
+    "orig_id": "bio_047"
   },
   {
-    "id": "bio_048",
+    "id": "bio_0053",
     "subject": "Biology",
     "topic": "Cell Structure & Function",
     "question": "Cell wall of plant cell is mainly composed of:",
@@ -1041,10 +1088,11 @@
       "cellulose",
       "cell_wall",
       "plant_cell"
-    ]
+    ],
+    "orig_id": "bio_048"
   },
   {
-    "id": "bio_049",
+    "id": "bio_0054",
     "subject": "Biology",
     "topic": "Bioenergetics",
     "question": "Energy currency of the cell is:",
@@ -1061,10 +1109,11 @@
       "atp",
       "energy_currency",
       "bioenergetics"
-    ]
+    ],
+    "orig_id": "bio_049"
   },
   {
-    "id": "bio_050",
+    "id": "bio_0055",
     "subject": "Biology",
     "topic": "Bioenergetics",
     "question": "Which gas is used in photosynthesis?",
@@ -1081,10 +1130,11 @@
       "co2",
       "photosynthesis",
       "gas_exchange"
-    ]
+    ],
+    "orig_id": "bio_050"
   },
   {
-    "id": "bio_051",
+    "id": "bio_0056",
     "subject": "Biology",
     "topic": "Human Physiology - Circulatory & Hematology",
     "question": "Blood cells are produced in:",
@@ -1101,10 +1151,11 @@
       "bone_marrow",
       "hematopoiesis",
       "blood_cells"
-    ]
+    ],
+    "orig_id": "bio_051"
   },
   {
-    "id": "bio_052",
+    "id": "bio_0057",
     "subject": "Biology",
     "topic": "Human Physiology - Digestive",
     "question": "Organ that stores bile is:",
@@ -1121,10 +1172,11 @@
       "gall_bladder",
       "bile",
       "digestive_system"
-    ]
+    ],
+    "orig_id": "bio_052"
   },
   {
-    "id": "bio_053",
+    "id": "bio_0058",
     "subject": "Biology",
     "topic": "Human Physiology - Excretory",
     "question": "The functional unit of kidney is:",
@@ -1141,10 +1193,11 @@
       "nephron",
       "kidney",
       "excretory_system"
-    ]
+    ],
+    "orig_id": "bio_053"
   },
   {
-    "id": "bio_054",
+    "id": "bio_0059",
     "subject": "Biology",
     "topic": "Human Physiology - Circulatory & Hematology",
     "question": "Vitamin responsible for blood clotting is:",
@@ -1161,10 +1214,11 @@
       "vitamin_k",
       "blood_clotting",
       "coagulation"
-    ]
+    ],
+    "orig_id": "bio_054"
   },
   {
-    "id": "bio_055",
+    "id": "bio_0060",
     "subject": "Biology",
     "topic": "Bioenergetics",
     "question": "Photosynthesis occurs in:",
@@ -1181,10 +1235,11 @@
       "chloroplast",
       "photosynthesis",
       "plant_cell"
-    ]
+    ],
+    "orig_id": "bio_055"
   },
   {
-    "id": "bio_056",
+    "id": "bio_0061",
     "subject": "Biology",
     "topic": "Bioenergetics",
     "question": "Which process converts sugar into alcohol?",
@@ -1201,10 +1256,11 @@
       "fermentation",
       "alcohol",
       "anaerobic_respiration"
-    ]
+    ],
+    "orig_id": "bio_056"
   },
   {
-    "id": "bio_057",
+    "id": "bio_0062",
     "subject": "Biology",
     "topic": "Bioenergetics",
     "question": "Energy stored in food is:",
@@ -1221,10 +1277,11 @@
       "chemical_energy",
       "food",
       "bioenergetics"
-    ]
+    ],
+    "orig_id": "bio_057"
   },
   {
-    "id": "bio_058",
+    "id": "bio_0063",
     "subject": "Biology",
     "topic": "Biotechnology, Immunity & Plant Hormones",
     "question": "The primary function of white blood cells is:",
@@ -1241,10 +1298,11 @@
       "wbc",
       "immunity",
       "blood"
-    ]
+    ],
+    "orig_id": "bio_058"
   },
   {
-    "id": "bio_059",
+    "id": "bio_0064",
     "subject": "Biology",
     "topic": "Biology - Unclassified",
     "question": "Process by which plants lose water vapors is:",
@@ -1261,10 +1319,11 @@
       "transpiration",
       "water_loss",
       "plant_physiology"
-    ]
+    ],
+    "orig_id": "bio_059"
   },
   {
-    "id": "bio_060",
+    "id": "bio_0065",
     "subject": "Biology",
     "topic": "Cell Structure & Function",
     "question": "Basic unit of all living things is:",
@@ -1281,10 +1340,11 @@
       "cell",
       "basic_unit",
       "life"
-    ]
+    ],
+    "orig_id": "bio_060"
   },
   {
-    "id": "bio_061",
+    "id": "bio_0066",
     "subject": "Biology",
     "topic": "Bioenergetics",
     "question": "In which part of cell does respiration occur?",
@@ -1301,10 +1361,11 @@
       "mitochondria",
       "respiration",
       "atp"
-    ]
+    ],
+    "orig_id": "bio_061"
   },
   {
-    "id": "bio_062",
+    "id": "bio_0067",
     "subject": "Biology",
     "topic": "Human Physiology - Digestive",
     "question": "Protein digestion starts in:",
@@ -1321,10 +1382,11 @@
       "protein_digestion",
       "stomach",
       "pepsin"
-    ]
+    ],
+    "orig_id": "bio_062"
   },
   {
-    "id": "bio_063",
+    "id": "bio_0068",
     "subject": "Biology",
     "topic": "Genetics & Inheritance",
     "question": "DNA stands for:",
@@ -1341,10 +1403,11 @@
       "dna",
       "nucleic_acid",
       "genetics"
-    ]
+    ],
+    "orig_id": "bio_063"
   },
   {
-    "id": "bio_064",
+    "id": "bio_0069",
     "subject": "Biology",
     "topic": "Biological Molecules & Enzymes",
     "question": "Carbohydrates are composed of:",
@@ -1361,10 +1424,11 @@
       "carbohydrates",
       "composition",
       "biomolecules"
-    ]
+    ],
+    "orig_id": "bio_064"
   },
   {
-    "id": "bio_065",
+    "id": "bio_0070",
     "subject": "Biology",
     "topic": "Bioenergetics",
     "question": "In plants, oxygen is released during:",
@@ -1381,10 +1445,11 @@
       "oxygen_release",
       "photosynthesis",
       "plant_biology"
-    ]
+    ],
+    "orig_id": "bio_065"
   },
   {
-    "id": "bio_066",
+    "id": "bio_0071",
     "subject": "Biology",
     "topic": "Genetics & Inheritance",
     "question": "The basic unit of heredity is:",
@@ -1401,10 +1466,11 @@
       "gene",
       "heredity",
       "genetics"
-    ]
+    ],
+    "orig_id": "bio_066"
   },
   {
-    "id": "bio_067",
+    "id": "bio_0072",
     "subject": "Biology",
     "topic": "Human Physiology - Circulatory & Hematology",
     "question": "Which blood cells help in clotting?",
@@ -1421,10 +1487,11 @@
       "platelets",
       "clotting",
       "hematology"
-    ]
+    ],
+    "orig_id": "bio_067"
   },
   {
-    "id": "bio_068",
+    "id": "bio_0073",
     "subject": "Biology",
     "topic": "Biological Molecules & Enzymes",
     "question": "Enzymes are chemically:",
@@ -1441,10 +1508,11 @@
       "enzymes",
       "proteins",
       "biomolecules"
-    ]
+    ],
+    "orig_id": "bio_068"
   },
   {
-    "id": "bio_069",
+    "id": "bio_0074",
     "subject": "Biology",
     "topic": "Cell Structure & Function",
     "question": "Which part of cell controls its activities?",
@@ -1461,10 +1529,11 @@
       "nucleus",
       "cell_control",
       "gene_expression"
-    ]
+    ],
+    "orig_id": "bio_069"
   },
   {
-    "id": "bio_070",
+    "id": "bio_0075",
     "subject": "Biology",
     "topic": "Cell Structure & Function",
     "question": "The cell organelle responsible for packaging is:",
@@ -1481,10 +1550,11 @@
       "golgi",
       "packaging",
       "cell_organelle"
-    ]
+    ],
+    "orig_id": "bio_070"
   },
   {
-    "id": "bio_071",
+    "id": "bio_0076",
     "subject": "Biology",
     "topic": "Bioenergetics",
     "question": "Which process releases energy in mitochondria?",
@@ -1501,10 +1571,11 @@
       "respiration",
       "mitochondria",
       "energy_release"
-    ]
+    ],
+    "orig_id": "bio_071"
   },
   {
-    "id": "bio_072",
+    "id": "bio_0077",
     "subject": "Biology",
     "topic": "Human Physiology - Nervous & Neuroanatomy",
     "question": "The basic unit of nervous system is:",
@@ -1521,10 +1592,11 @@
       "neuron",
       "nervous_system",
       "neuroanatomy"
-    ]
+    ],
+    "orig_id": "bio_072"
   },
   {
-    "id": "bio_073",
+    "id": "bio_0078",
     "subject": "Biology",
     "topic": "Biology - Unclassified",
     "question": "Deficiency of vitamin C causes:",
@@ -1541,10 +1613,11 @@
       "vitamin_c",
       "scurvy",
       "nutrition"
-    ]
+    ],
+    "orig_id": "bio_073"
   },
   {
-    "id": "bio_074",
+    "id": "bio_0079",
     "subject": "Biology",
     "topic": "Human Physiology - Circulatory & Hematology",
     "question": "The fluid part of blood is called:",
@@ -1561,10 +1634,11 @@
       "plasma",
       "blood",
       "fluid"
-    ]
+    ],
+    "orig_id": "bio_074"
   },
   {
-    "id": "bio_075",
+    "id": "bio_0080",
     "subject": "Biology",
     "topic": "Cell Structure & Function",
     "question": "Movement of molecules from high to low concentration is:",
@@ -1581,10 +1655,11 @@
       "diffusion",
       "concentration_gradient",
       "transport"
-    ]
+    ],
+    "orig_id": "bio_075"
   },
   {
-    "id": "bio_076",
+    "id": "bio_0081",
     "subject": "Biology",
     "topic": "Biological Molecules & Enzymes",
     "question": "The backbone of DNA molecule is made of:",
@@ -1601,10 +1676,11 @@
       "dna_backbone",
       "sugar_phosphate",
       "nucleic_acid"
-    ]
+    ],
+    "orig_id": "bio_076"
   },
   {
-    "id": "bio_077",
+    "id": "bio_0082",
     "subject": "Biology",
     "topic": "Human Physiology - Excretory",
     "question": "The process of removal of waste products from the body is:",
@@ -1621,10 +1697,11 @@
       "excretion",
       "waste_removal",
       "excretory_system"
-    ]
+    ],
+    "orig_id": "bio_077"
   },
   {
-    "id": "bio_078",
+    "id": "bio_0083",
     "subject": "Biology",
     "topic": "Biology - Unclassified",
     "question": "Disease caused by nutritional deficiency:",
@@ -1641,10 +1718,11 @@
       "beriberi",
       "nutritional_deficiency",
       "vitamin_b1"
-    ]
+    ],
+    "orig_id": "bio_078"
   },
   {
-    "id": "bio_079",
+    "id": "bio_0084",
     "subject": "Biology",
     "topic": "Genetics & Inheritance",
     "question": "Chromosomes with equal arms are called:",
@@ -1661,10 +1739,11 @@
       "metacentric",
       "chromosome",
       "centromere"
-    ]
+    ],
+    "orig_id": "bio_079"
   },
   {
-    "id": "bio_080",
+    "id": "bio_0085",
     "subject": "Biology",
     "topic": "Variety of Life & Microbiology",
     "question": "Kingdom with most conspicuous living organisms:",
@@ -1681,10 +1760,11 @@
       "kingdom_animalia",
       "classification",
       "inferred_key"
-    ]
+    ],
+    "orig_id": "bio_080"
   },
   {
-    "id": "bio_081",
+    "id": "bio_0086",
     "subject": "Biology",
     "topic": "Variety of Life & Microbiology",
     "question": "Branch of science dealing with classification of life forms:",
@@ -1701,10 +1781,11 @@
       "taxonomy",
       "classification",
       "biology"
-    ]
+    ],
+    "orig_id": "bio_081"
   },
   {
-    "id": "bio_082",
+    "id": "bio_0087",
     "subject": "Biology",
     "topic": "Variety of Life & Microbiology",
     "question": "Disease caused by protozoal infection:",
@@ -1721,10 +1802,11 @@
       "malaria",
       "protozoa",
       "infection"
-    ]
+    ],
+    "orig_id": "bio_082"
   },
   {
-    "id": "bio_083",
+    "id": "bio_0088",
     "subject": "Biology",
     "topic": "Biological Molecules & Enzymes",
     "question": "Basic structural level of proteins indicated by hemoglobin chains:",
@@ -1741,10 +1823,11 @@
       "quaternary_structure",
       "hemoglobin",
       "protein_structure"
-    ]
+    ],
+    "orig_id": "bio_083"
   },
   {
-    "id": "bio_084",
+    "id": "bio_0089",
     "subject": "Biology",
     "topic": "Variety of Life & Microbiology",
     "question": "Growth phase where bacteria increase most rapidly:",
@@ -1761,10 +1844,11 @@
       "log_phase",
       "bacterial_growth",
       "microbiology"
-    ]
+    ],
+    "orig_id": "bio_084"
   },
   {
-    "id": "bio_085",
+    "id": "bio_0090",
     "subject": "Biology",
     "topic": "Variety of Life & Microbiology",
     "question": "Simplest form of pathogens causing diseases:",
@@ -1781,10 +1865,11 @@
       "viruses",
       "pathogens",
       "microbiology"
-    ]
+    ],
+    "orig_id": "bio_085"
   },
   {
-    "id": "bio_086",
+    "id": "bio_0091",
     "subject": "Biology",
     "topic": "Variety of Life & Microbiology",
     "question": "NOT a viral disease:",
@@ -1802,10 +1887,11 @@
       "prions",
       "viral_disease",
       "microbiology"
-    ]
+    ],
+    "orig_id": "bio_086"
   },
   {
-    "id": "bio_087",
+    "id": "bio_0092",
     "subject": "Biology",
     "topic": "Human Physiology - Digestive",
     "question": "Enzyme in saliva for carbohydrate digestion:",
@@ -1822,10 +1908,11 @@
       "salivary_amylase",
       "carbohydrate_digestion",
       "digestive"
-    ]
+    ],
+    "orig_id": "bio_087"
   },
   {
-    "id": "bio_088",
+    "id": "bio_0093",
     "subject": "Biology",
     "topic": "Variety of Life & Microbiology",
     "question": "Divided by fission:",
@@ -1842,10 +1929,11 @@
       "binary_fission",
       "bacteria",
       "reproduction"
-    ]
+    ],
+    "orig_id": "bio_088"
   },
   {
-    "id": "bio_089",
+    "id": "bio_0094",
     "subject": "Biology",
     "topic": "Bioenergetics",
     "question": "Organisms that make their own food:",
@@ -1862,10 +1950,11 @@
       "autotrophs",
       "nutrition",
       "photosynthesis"
-    ]
+    ],
+    "orig_id": "bio_089"
   },
   {
-    "id": "bio_090",
+    "id": "bio_0095",
     "subject": "Biology",
     "topic": "Biotechnology, Immunity & Plant Hormones",
     "question": "Technique used for identification of criminals:",
@@ -1882,10 +1971,11 @@
       "dna_fingerprinting",
       "forensics",
       "biotechnology"
-    ]
+    ],
+    "orig_id": "bio_090"
   },
   {
-    "id": "bio_091",
+    "id": "bio_0096",
     "subject": "Biology",
     "topic": "Biotechnology, Immunity & Plant Hormones",
     "question": "NOT a part of the immune system: (Incomplete in text)",
@@ -1897,10 +1987,11 @@
       "missing_key",
       "ocr_check",
       "immunity"
-    ]
+    ],
+    "orig_id": "bio_091"
   },
   {
-    "id": "bio_092",
+    "id": "bio_0097",
     "subject": "Biology",
     "topic": "Human Physiology - Endocrine & Reproductive",
     "question": "Humans in sexual reproduction are:",
@@ -1917,10 +2008,11 @@
       "viviparous",
       "reproduction",
       "human"
-    ]
+    ],
+    "orig_id": "bio_092"
   },
   {
-    "id": "bio_093",
+    "id": "bio_0098",
     "subject": "Biology",
     "topic": "Biotechnology, Immunity & Plant Hormones",
     "question": "System responsible for fighting pathogens:",
@@ -1937,10 +2029,11 @@
       "immune_system",
       "pathogens",
       "immunity"
-    ]
+    ],
+    "orig_id": "bio_093"
   },
   {
-    "id": "bio_094",
+    "id": "bio_0099",
     "subject": "Biology",
     "topic": "Cell Structure & Function",
     "question": "NOT a function of cell membranes:",
@@ -1958,10 +2051,11 @@
       "cell_membrane",
       "protein_synthesis",
       "transport"
-    ]
+    ],
+    "orig_id": "bio_094"
   },
   {
-    "id": "bio_095",
+    "id": "bio_0100",
     "subject": "Biology",
     "topic": "Bioenergetics",
     "question": "Process where glucose splits into pyruvate:",
@@ -1978,10 +2072,11 @@
       "glycolysis",
       "pyruvate",
       "respiration"
-    ]
+    ],
+    "orig_id": "bio_095"
   },
   {
-    "id": "bio_096",
+    "id": "bio_0101",
     "subject": "Biology",
     "topic": "Variety of Life & Microbiology",
     "question": "Endoparasite replicating within human cells: (Incomplete in text)",
@@ -1993,10 +2088,11 @@
       "missing_key",
       "ocr_check",
       "parasite"
-    ]
+    ],
+    "orig_id": "bio_096"
   },
   {
-    "id": "bio_097",
+    "id": "bio_0102",
     "subject": "Biology",
     "topic": "Bioenergetics",
     "question": "Organelle required for aerobic respiration:",
@@ -2013,10 +2109,11 @@
       "mitochondria",
       "aerobic_respiration",
       "organelle"
-    ]
+    ],
+    "orig_id": "bio_097"
   },
   {
-    "id": "bio_098",
+    "id": "bio_0103",
     "subject": "Biology",
     "topic": "Biotechnology, Immunity & Plant Hormones",
     "question": "Manipulation of genetic material for practical purposes:",
@@ -2033,10 +2130,11 @@
       "genetic_engineering",
       "biotechnology",
       "dna"
-    ]
+    ],
+    "orig_id": "bio_098"
   },
   {
-    "id": "bio_099",
+    "id": "bio_0104",
     "subject": "Biology",
     "topic": "Human Physiology - Nervous & Neuroanatomy",
     "question": "Disease arising due to age:",
@@ -2053,10 +2151,11 @@
       "alzheimers",
       "aging",
       "neurodegeneration"
-    ]
+    ],
+    "orig_id": "bio_099"
   },
   {
-    "id": "bio_100",
+    "id": "bio_0105",
     "subject": "Biology",
     "topic": "Biotechnology, Immunity & Plant Hormones",
     "question": "In recombinant DNA tech, copies increased by:",
@@ -2073,10 +2172,11 @@
       "recombinant_dna",
       "cloning",
       "host_multiplication"
-    ]
+    ],
+    "orig_id": "bio_100"
   },
   {
-    "id": "bio_101",
+    "id": "bio_0106",
     "subject": "Biology",
     "topic": "Variety of Life & Microbiology",
     "question": "Bacteria releasing oxygen into environment:",
@@ -2093,10 +2193,11 @@
       "cyanobacteria",
       "oxygen",
       "photosynthesis"
-    ]
+    ],
+    "orig_id": "bio_101"
   },
   {
-    "id": "bio_102",
+    "id": "bio_0107",
     "subject": "Biology",
     "topic": "Variety of Life & Microbiology",
     "question": "Branch of science dealing with fossil record:",
@@ -2113,10 +2214,11 @@
       "paleontology",
       "fossils",
       "evolution"
-    ]
+    ],
+    "orig_id": "bio_102"
   },
   {
-    "id": "bio_103",
+    "id": "bio_0108",
     "subject": "Biology",
     "topic": "Bioenergetics",
     "question": "Where does glycolysis occur?",
@@ -2133,10 +2235,11 @@
       "glycolysis",
       "cytoplasm",
       "cellular_respiration"
-    ]
+    ],
+    "orig_id": "bio_103"
   },
   {
-    "id": "bio_104",
+    "id": "bio_0109",
     "subject": "Biology",
     "topic": "Variety of Life & Microbiology",
     "question": "Phylum of Kingdom Animalia humans belong to:",
@@ -2153,10 +2256,11 @@
       "chordata",
       "human",
       "classification"
-    ]
+    ],
+    "orig_id": "bio_104"
   },
   {
-    "id": "bio_105",
+    "id": "bio_0110",
     "subject": "Biology",
     "topic": "Biological Molecules & Enzymes",
     "question": "NOT part of RNA:",
@@ -2173,10 +2277,11 @@
       "rna",
       "ribose",
       "nucleic_acid"
-    ]
+    ],
+    "orig_id": "bio_105"
   },
   {
-    "id": "bio_106",
+    "id": "bio_0111",
     "subject": "Biology",
     "topic": "Biotechnology, Immunity & Plant Hormones",
     "question": "antibody present in the body?",
@@ -2190,10 +2295,11 @@
       "antibody",
       "immunity",
       "inferred_key"
-    ]
+    ],
+    "orig_id": "bio_106"
   },
   {
-    "id": "bio_107",
+    "id": "bio_0112",
     "subject": "Biology",
     "topic": "Biology - Unclassified",
     "question": "Giant amoeba",
@@ -2205,10 +2311,11 @@
       "ocr_check",
       "missing_key",
       "amoeba"
-    ]
+    ],
+    "orig_id": "bio_107"
   },
   {
-    "id": "bio_108",
+    "id": "bio_0113",
     "subject": "Biology",
     "topic": "Cell Structure & Function",
     "question": "In nucleolus which RNA is formed?",
@@ -2225,10 +2332,11 @@
       "rrna",
       "nucleolus",
       "transcription"
-    ]
+    ],
+    "orig_id": "bio_108"
   },
   {
-    "id": "bio_109",
+    "id": "bio_0114",
     "subject": "Biology",
     "topic": "Variety of Life & Microbiology",
     "question": "father of biodiversity?",
@@ -2245,10 +2353,11 @@
       "biodiversity",
       "edward_wilson",
       "ecology"
-    ]
+    ],
+    "orig_id": "bio_109"
   },
   {
-    "id": "bio_110",
+    "id": "bio_0115",
     "subject": "Biology",
     "topic": "Variety of Life & Microbiology",
     "question": "germ theory was given by?",
@@ -2265,10 +2374,11 @@
       "germ_theory",
       "pasteur",
       "microbiology"
-    ]
+    ],
+    "orig_id": "bio_110"
   },
   {
-    "id": "bio_111",
+    "id": "bio_0116",
     "subject": "Biology",
     "topic": "Biological Molecules & Enzymes",
     "question": "functions of enzymes?",
@@ -2282,10 +2392,11 @@
       "enzyme_function",
       "catalyst",
       "biomolecules"
-    ]
+    ],
+    "orig_id": "bio_111"
   },
   {
-    "id": "bio_112",
+    "id": "bio_0117",
     "subject": "Biology",
     "topic": "Bioenergetics",
     "question": "mitochondria function?",
@@ -2299,10 +2410,11 @@
       "mitochondria",
       "cellular_respiration",
       "atp"
-    ]
+    ],
+    "orig_id": "bio_112"
   },
   {
-    "id": "bio_113",
+    "id": "bio_0118",
     "subject": "Biology",
     "topic": "Cell Cycle & Cell Division",
     "question": "which phase is longest in meiotic division?",
@@ -2319,10 +2431,11 @@
       "prophase_i",
       "meiosis",
       "cell_cycle"
-    ]
+    ],
+    "orig_id": "bio_113"
   },
   {
-    "id": "bio_114",
+    "id": "bio_0119",
     "subject": "Biology",
     "topic": "Cell Cycle & Cell Division",
     "question": "replication of chromosomes takes place in which phase?",
@@ -2339,10 +2452,11 @@
       "dna_replication",
       "cell_cycle",
       "inferred_key"
-    ]
+    ],
+    "orig_id": "bio_114"
   },
   {
-    "id": "bio_115",
+    "id": "bio_0120",
     "subject": "Biology",
     "topic": "Variety of Life & Microbiology",
     "question": "in single stranded RNA which cause tumor.",
@@ -2359,10 +2473,11 @@
       "oncogenic_virus",
       "retrovirus",
       "tumor"
-    ]
+    ],
+    "orig_id": "bio_115"
   },
   {
-    "id": "bio_116",
+    "id": "bio_0121",
     "subject": "Biology",
     "topic": "Genetics & Inheritance",
     "question": "DNA is?",
@@ -2374,10 +2489,11 @@
       "missing_key",
       "ocr_check",
       "dna"
-    ]
+    ],
+    "orig_id": "bio_116"
   },
   {
-    "id": "bio_117",
+    "id": "bio_0122",
     "subject": "Biology",
     "topic": "Biological Molecules & Enzymes",
     "question": "which of the following elements are most abundant in the human body?",
@@ -2389,10 +2505,11 @@
       "missing_key",
       "ocr_check",
       "elements"
-    ]
+    ],
+    "orig_id": "bio_117"
   },
   {
-    "id": "bio_118",
+    "id": "bio_0123",
     "subject": "Biology",
     "topic": "Bioenergetics",
     "question": "respiration substrate?",
@@ -2409,10 +2526,11 @@
       "respiration_substrate",
       "glucose",
       "fat"
-    ]
+    ],
+    "orig_id": "bio_118"
   },
   {
-    "id": "bio_119",
+    "id": "bio_0124",
     "subject": "Biology",
     "topic": "Biological Molecules & Enzymes",
     "question": "which is reducing sugar",
@@ -2429,10 +2547,11 @@
       "reducing_sugar",
       "fructose",
       "carbohydrates"
-    ]
+    ],
+    "orig_id": "bio_119"
   },
   {
-    "id": "bio_120",
+    "id": "bio_0125",
     "subject": "Biology",
     "topic": "Cell Structure & Function",
     "question": "all living organisms cell wall is composed of?",
@@ -2449,10 +2568,11 @@
       "cell_wall",
       "animal_cell",
       "inferred_key"
-    ]
+    ],
+    "orig_id": "bio_120"
   },
   {
-    "id": "bio_121",
+    "id": "bio_0126",
     "subject": "Biology",
     "topic": "Variety of Life & Microbiology",
     "question": "fungi is the decomposer of?",
@@ -2469,10 +2589,11 @@
       "fungi",
       "decomposer",
       "saprotroph"
-    ]
+    ],
+    "orig_id": "bio_121"
   },
   {
-    "id": "bio_122",
+    "id": "bio_0127",
     "subject": "Biology",
     "topic": "Biotechnology, Immunity & Plant Hormones",
     "question": "immunization by bacteria genetic changing something like question",
@@ -2484,10 +2605,11 @@
       "missing_key",
       "ocr_check",
       "immunization"
-    ]
+    ],
+    "orig_id": "bio_122"
   },
   {
-    "id": "bio_123",
+    "id": "bio_0128",
     "subject": "Biology",
     "topic": "Variety of Life & Microbiology",
     "question": "in plasmodium the primary host is?",
@@ -2504,10 +2626,11 @@
       "plasmodium",
       "mosquito",
       "malaria"
-    ]
+    ],
+    "orig_id": "bio_123"
   },
   {
-    "id": "bio_124",
+    "id": "bio_0129",
     "subject": "Biology",
     "topic": "Biology - Unclassified",
     "question": "which is called infectious hepatitis",
@@ -2519,10 +2642,11 @@
       "missing_key",
       "ocr_check",
       "hepatitis"
-    ]
+    ],
+    "orig_id": "bio_124"
   },
   {
-    "id": "bio_125",
+    "id": "bio_0130",
     "subject": "Biology",
     "topic": "Biological Molecules & Enzymes",
     "question": "hemoglobin is a?",
@@ -2536,10 +2660,11 @@
       "hemoglobin",
       "quaternary_structure",
       "protein"
-    ]
+    ],
+    "orig_id": "bio_125"
   },
   {
-    "id": "bio_126",
+    "id": "bio_0131",
     "subject": "Biology",
     "topic": "Variety of Life & Microbiology",
     "question": "Father of Biodiversity is:",
@@ -2556,10 +2681,11 @@
       "biodiversity",
       "edward_wilson",
       "ecology"
-    ]
+    ],
+    "orig_id": "bio_126"
   },
   {
-    "id": "bio_127",
+    "id": "bio_0132",
     "subject": "Biology",
     "topic": "Genetics & Inheritance",
     "question": "The helical structure of DNA was proposed by:",
@@ -2576,10 +2702,11 @@
       "dna_double_helix",
       "watson_crick",
       "genetics"
-    ]
+    ],
+    "orig_id": "bio_127"
   },
   {
-    "id": "bio_128",
+    "id": "bio_0133",
     "subject": "Biology",
     "topic": "Variety of Life & Microbiology",
     "question": "Germ theory of disease was proposed by:",
@@ -2596,10 +2723,11 @@
       "germ_theory",
       "pasteur",
       "microbiology"
-    ]
+    ],
+    "orig_id": "bio_128"
   },
   {
-    "id": "bio_129",
+    "id": "bio_0134",
     "subject": "Biology",
     "topic": "Biological Molecules & Enzymes",
     "question": "The radioactive isotope of hydrogen is:",
@@ -2616,10 +2744,11 @@
       "tritium",
       "isotope",
       "hydrogen"
-    ]
+    ],
+    "orig_id": "bio_129"
   },
   {
-    "id": "bio_130",
+    "id": "bio_0135",
     "subject": "Biology",
     "topic": "Human Physiology - Respiratory",
     "question": "The number of alveoli present in human lungs is approximately:",
@@ -2636,10 +2765,11 @@
       "alveoli",
       "lungs",
       "gas_exchange"
-    ]
+    ],
+    "orig_id": "bio_130"
   },
   {
-    "id": "bio_131",
+    "id": "bio_0136",
     "subject": "Biology",
     "topic": "Cell Structure & Function",
     "question": "The type of RNA made in the nucleolus is:",
@@ -2656,10 +2786,11 @@
       "rrna",
       "nucleolus",
       "transcription"
-    ]
+    ],
+    "orig_id": "bio_131"
   },
   {
-    "id": "bio_132",
+    "id": "bio_0137",
     "subject": "Biology",
     "topic": "Cell Structure & Function",
     "question": "The plant cell wall is mainly composed of:",
@@ -2676,10 +2807,11 @@
       "cellulose",
       "cell_wall",
       "plant_cell"
-    ]
+    ],
+    "orig_id": "bio_132"
   },
   {
-    "id": "bio_133",
+    "id": "bio_0138",
     "subject": "Biology",
     "topic": "Biological Molecules & Enzymes",
     "question": "Which one of the following is not a part of nucleotide?",
@@ -2696,10 +2828,11 @@
       "nucleotide",
       "lipid",
       "nucleic_acid"
-    ]
+    ],
+    "orig_id": "bio_133"
   },
   {
-    "id": "bio_134",
+    "id": "bio_0139",
     "subject": "Biology",
     "topic": "Biological Molecules & Enzymes",
     "question": "Nucleoside is composed of:",
@@ -2716,10 +2849,11 @@
       "nucleoside",
       "sugar_base",
       "nucleic_acid"
-    ]
+    ],
+    "orig_id": "bio_134"
   },
   {
-    "id": "bio_135",
+    "id": "bio_0140",
     "subject": "Biology",
     "topic": "Genetics & Inheritance",
     "question": "Nucleosome is a unit of:",
@@ -2736,10 +2870,11 @@
       "nucleosome",
       "dna_packaging",
       "chromatin"
-    ]
+    ],
+    "orig_id": "bio_135"
   },
   {
-    "id": "bio_136",
+    "id": "bio_0141",
     "subject": "Biology",
     "topic": "Biological Molecules & Enzymes",
     "question": "DNA is chemically a:",
@@ -2756,10 +2891,11 @@
       "dna",
       "nucleic_acid",
       "biomolecules"
-    ]
+    ],
+    "orig_id": "bio_136"
   },
   {
-    "id": "bio_137",
+    "id": "bio_0142",
     "subject": "Biology",
     "topic": "Cell Structure & Function",
     "question": "The most abundant content of cytoplasm is:",
@@ -2776,10 +2912,11 @@
       "cytoplasm",
       "water",
       "cell"
-    ]
+    ],
+    "orig_id": "bio_137"
   },
   {
-    "id": "bio_138",
+    "id": "bio_0143",
     "subject": "Biology",
     "topic": "Biological Molecules & Enzymes",
     "question": "Non-protein part of an enzyme is called:",
@@ -2796,10 +2933,11 @@
       "coenzyme",
       "apoenzyme",
       "enzyme"
-    ]
+    ],
+    "orig_id": "bio_138"
   },
   {
-    "id": "bio_139",
+    "id": "bio_0144",
     "subject": "Biology",
     "topic": "Biological Molecules & Enzymes",
     "question": "The number of amino acids found in proteins is:",
@@ -2816,30 +2954,11 @@
       "amino_acids",
       "proteins",
       "standard_amino_acids"
-    ]
-  },
-  {
-    "id": "bio_140",
-    "subject": "Biology",
-    "topic": "Biological Molecules & Enzymes",
-    "question": "Carbohydrates are composed of:",
-    "options": [
-      "C, H, N",
-      "C, H, O",
-      "C, N, O",
-      "H, O, S"
     ],
-    "correct_answer": "C, H, O",
-    "explanation": "Carbohydrates contain carbon, hydrogen, and oxygen; nitrogen is typical of proteins and nucleic acids.",
-    "source_pdf": "JSMU DPT Entry Test Held on 17 January 2025.txt",
-    "tags": [
-      "carbohydrates",
-      "composition",
-      "biomolecules"
-    ]
+    "orig_id": "bio_139"
   },
   {
-    "id": "bio_141",
+    "id": "bio_0145",
     "subject": "Biology",
     "topic": "Cell Structure & Function",
     "question": "Plant cell wall is made up of:",
@@ -2856,10 +2975,11 @@
       "cellulose",
       "cell_wall",
       "plant"
-    ]
+    ],
+    "orig_id": "bio_141"
   },
   {
-    "id": "bio_142",
+    "id": "bio_0146",
     "subject": "Biology",
     "topic": "Variety of Life & Microbiology",
     "question": "Which type of hepatitis is transmitted by infection?",
@@ -2876,10 +2996,11 @@
       "hepatitis_b",
       "infection",
       "virology"
-    ]
+    ],
+    "orig_id": "bio_142"
   },
   {
-    "id": "bio_143",
+    "id": "bio_0147",
     "subject": "Biology",
     "topic": "Genetics & Inheritance",
     "question": "Function of DNA is to:",
@@ -2896,10 +3017,11 @@
       "dna_function",
       "genetic_information",
       "genetics"
-    ]
+    ],
+    "orig_id": "bio_143"
   },
   {
-    "id": "bio_144",
+    "id": "bio_0148",
     "subject": "Biology",
     "topic": "Cell Structure & Function",
     "question": "Location of translation in the cell is:",
@@ -2916,10 +3038,11 @@
       "translation",
       "ribosome",
       "protein_synthesis"
-    ]
+    ],
+    "orig_id": "bio_144"
   },
   {
-    "id": "bio_145",
+    "id": "bio_0149",
     "subject": "Biology",
     "topic": "Cell Cycle & Cell Division",
     "question": "Cell division is called:",
@@ -2936,10 +3059,11 @@
       "mitosis",
       "cell_division",
       "somatic"
-    ]
+    ],
+    "orig_id": "bio_145"
   },
   {
-    "id": "bio_146",
+    "id": "bio_0150",
     "subject": "Biology",
     "topic": "Biology - Unclassified",
     "question": "Scientific guess is called a:",
@@ -2956,10 +3080,11 @@
       "hypothesis",
       "scientific_method",
       "biology"
-    ]
+    ],
+    "orig_id": "bio_146"
   },
   {
-    "id": "bio_147",
+    "id": "bio_0151",
     "subject": "Biology",
     "topic": "Biology - Unclassified",
     "question": "Function of skeleton is:",
@@ -2976,10 +3101,11 @@
       "skeleton",
       "support",
       "protection"
-    ]
+    ],
+    "orig_id": "bio_147"
   },
   {
-    "id": "bio_148",
+    "id": "bio_0152",
     "subject": "Biology",
     "topic": "Biology - Unclassified",
     "question": "Function of cartilage is:",
@@ -2996,10 +3122,11 @@
       "cartilage",
       "flexibility",
       "connective_tissue"
-    ]
+    ],
+    "orig_id": "bio_148"
   },
   {
-    "id": "bio_149",
+    "id": "bio_0153",
     "subject": "Biology",
     "topic": "Biology - Unclassified",
     "question": "Cartilage is a type of:",
@@ -3016,10 +3143,11 @@
       "cartilage",
       "connective_tissue",
       "histology"
-    ]
+    ],
+    "orig_id": "bio_149"
   },
   {
-    "id": "bio_150",
+    "id": "bio_0154",
     "subject": "Biology",
     "topic": "Human Physiology - Endocrine & Reproductive",
     "question": "Function of insulin is to:",
@@ -3036,10 +3164,11 @@
       "insulin",
       "blood_glucose",
       "endocrine"
-    ]
+    ],
+    "orig_id": "bio_150"
   },
   {
-    "id": "bio_151",
+    "id": "bio_0155",
     "subject": "Biology",
     "topic": "Biology - Unclassified",
     "question": "Natural rubber is made from:",
@@ -3056,10 +3185,11 @@
       "natural_rubber",
       "latex",
       "plant_product"
-    ]
+    ],
+    "orig_id": "bio_151"
   },
   {
-    "id": "bio_152",
+    "id": "bio_0156",
     "subject": "Biology",
     "topic": "Biology - Unclassified",
     "question": "Greenhouse gases include:",
@@ -3076,10 +3206,11 @@
       "greenhouse_gases",
       "co2",
       "methane"
-    ]
+    ],
+    "orig_id": "bio_152"
   },
   {
-    "id": "bio_153",
+    "id": "bio_0157",
     "subject": "Biology",
     "topic": "Human Physiology - Nervous & Neuroanatomy",
     "question": "Function of eyelashes is:",
@@ -3096,10 +3227,11 @@
       "eyelashes",
       "eye_protection",
       "sensory"
-    ]
+    ],
+    "orig_id": "bio_153"
   },
   {
-    "id": "bio_154",
+    "id": "bio_0158",
     "subject": "Biology",
     "topic": "Biological Molecules & Enzymes",
     "question": "Most abundant element in the body is:",
@@ -3116,10 +3248,11 @@
       "oxygen",
       "body_composition",
       "elements"
-    ]
+    ],
+    "orig_id": "bio_154"
   },
   {
-    "id": "bio_155",
+    "id": "bio_0159",
     "subject": "Biology",
     "topic": "Cell Structure & Function",
     "question": "Protein synthesis occurs in:",
@@ -3136,10 +3269,11 @@
       "protein_synthesis",
       "ribosome",
       "translation"
-    ]
+    ],
+    "orig_id": "bio_155"
   },
   {
-    "id": "bio_156",
+    "id": "bio_0160",
     "subject": "Biology",
     "topic": "Bioenergetics",
     "question": "Function of mitochondria is:",
@@ -3156,10 +3290,11 @@
       "mitochondria",
       "atp",
       "energy_production"
-    ]
+    ],
+    "orig_id": "bio_156"
   },
   {
-    "id": "bio_157",
+    "id": "bio_0161",
     "subject": "Biology",
     "topic": "Human Physiology - Circulatory & Hematology",
     "question": "The fluid part of blood is:",
@@ -3176,10 +3311,11 @@
       "plasma",
       "blood_components",
       "hematology"
-    ]
+    ],
+    "orig_id": "bio_157"
   },
   {
-    "id": "bio_158",
+    "id": "bio_0162",
     "subject": "Biology",
     "topic": "Genetics & Inheritance",
     "question": "Unit of inheritance is:",
@@ -3196,10 +3332,11 @@
       "gene",
       "inheritance",
       "genetics"
-    ]
+    ],
+    "orig_id": "bio_158"
   },
   {
-    "id": "bio_159",
+    "id": "bio_0163",
     "subject": "Biology",
     "topic": "Variety of Life & Microbiology",
     "question": "Disease caused by virus is:",
@@ -3216,10 +3353,11 @@
       "measles",
       "viral_disease",
       "microbiology"
-    ]
+    ],
+    "orig_id": "bio_159"
   },
   {
-    "id": "bio_160",
+    "id": "bio_0164",
     "subject": "Biology",
     "topic": "Variety of Life & Microbiology",
     "question": "Cell wall in bacteria is made of:",
@@ -3236,10 +3374,11 @@
       "peptidoglycan",
       "bacterial_cell_wall",
       "microbiology"
-    ]
+    ],
+    "orig_id": "bio_160"
   },
   {
-    "id": "bio_161",
+    "id": "bio_0165",
     "subject": "Biology",
     "topic": "Human Physiology - Digestive",
     "question": "Which organ secretes bile?",
@@ -3256,10 +3395,11 @@
       "liver",
       "bile",
       "digestive"
-    ]
+    ],
+    "orig_id": "bio_161"
   },
   {
-    "id": "bio_162",
+    "id": "bio_0166",
     "subject": "Biology",
     "topic": "Human Physiology - Excretory",
     "question": "The kidney’s functional unit is:",
@@ -3276,30 +3416,11 @@
       "nephron",
       "kidney",
       "excretory"
-    ]
-  },
-  {
-    "id": "bio_163",
-    "subject": "Biology",
-    "topic": "Bioenergetics",
-    "question": "Photosynthesis occurs in:",
-    "options": [
-      "Chloroplast",
-      "Mitochondria",
-      "Cytoplasm",
-      "Nucleus"
     ],
-    "correct_answer": "Chloroplast",
-    "explanation": "Chloroplasts carry out photosynthesis; mitochondria perform respiration.",
-    "source_pdf": "JSMU DPT Entry Test Held on 17 January 2025.txt",
-    "tags": [
-      "chloroplast",
-      "photosynthesis",
-      "plant_cell"
-    ]
+    "orig_id": "bio_162"
   },
   {
-    "id": "bio_164",
+    "id": "bio_0167",
     "subject": "Biology",
     "topic": "Variety of Life & Microbiology",
     "question": "Which one is a viral disease?",
@@ -3316,10 +3437,11 @@
       "influenza",
       "viral_disease",
       "microbiology"
-    ]
+    ],
+    "orig_id": "bio_164"
   },
   {
-    "id": "bio_165",
+    "id": "bio_0168",
     "subject": "Biology",
     "topic": "Bioenergetics",
     "question": "The energy currency of the cell is:",
@@ -3336,10 +3458,11 @@
       "atp",
       "energy_currency",
       "cell"
-    ]
+    ],
+    "orig_id": "bio_165"
   },
   {
-    "id": "bio_166",
+    "id": "bio_0169",
     "subject": "Biology",
     "topic": "Variety of Life & Microbiology",
     "question": "The word ____ refers to the gradual development of something.",
@@ -3356,10 +3479,11 @@
       "evolution",
       "development",
       "biology"
-    ]
+    ],
+    "orig_id": "bio_166"
   },
   {
-    "id": "bio_167",
+    "id": "bio_0170",
     "subject": "Biology",
     "topic": "Biology - Unclassified",
     "question": "_____ are the resources that can be replenished by physical mean.",
@@ -3376,10 +3500,11 @@
       "renewable_resources",
       "ecology",
       "environment"
-    ]
+    ],
+    "orig_id": "bio_167"
   },
   {
-    "id": "bio_167b",
+    "id": "bio_0171",
     "subject": "Biology",
     "topic": "Variety of Life & Microbiology",
     "question": "The highest level of biological classification is?",
@@ -3396,10 +3521,11 @@
       "ecosystem",
       "classification",
       "ecology"
-    ]
+    ],
+    "orig_id": "bio_167b"
   },
   {
-    "id": "bio_168",
+    "id": "bio_0172",
     "subject": "Biology",
     "topic": "Variety of Life & Microbiology",
     "question": "In an ecosystem, the _______ play important role in recycling of the materials.",
@@ -3416,10 +3542,11 @@
       "decomposers",
       "nutrient_recycling",
       "ecosystem"
-    ]
+    ],
+    "orig_id": "bio_168"
   },
   {
-    "id": "bio_169",
+    "id": "bio_0173",
     "subject": "Biology",
     "topic": "Human Physiology - Circulatory & Hematology",
     "question": "deficiency of iron causes_____",
@@ -3436,10 +3563,11 @@
       "iron_deficiency",
       "anemia",
       "hematology"
-    ]
+    ],
+    "orig_id": "bio_169"
   },
   {
-    "id": "bio_170",
+    "id": "bio_0174",
     "subject": "Biology",
     "topic": "Biology - Unclassified",
     "question": "the mechanism in which internal condition of the body are properly maintained and regulated is called:",
@@ -3456,10 +3584,11 @@
       "homeostasis",
       "internal_environment",
       "physiology"
-    ]
+    ],
+    "orig_id": "bio_170"
   },
   {
-    "id": "bio_171",
+    "id": "bio_0175",
     "subject": "Biology",
     "topic": "Human Physiology - Excretory",
     "question": "a pair of kidneys consists of millions of functional units.",
@@ -3476,10 +3605,11 @@
       "nephron",
       "kidney",
       "excretory"
-    ]
+    ],
+    "orig_id": "bio_171"
   },
   {
-    "id": "bio_172",
+    "id": "bio_0176",
     "subject": "Biology",
     "topic": "Human Physiology - Digestive",
     "question": "which of the following is the centre of metabolism.",
@@ -3496,10 +3626,11 @@
       "liver",
       "metabolism",
       "digestive"
-    ]
+    ],
+    "orig_id": "bio_172"
   },
   {
-    "id": "bio_173",
+    "id": "bio_0177",
     "subject": "Biology",
     "topic": "Biology - Unclassified",
     "question": "which of the following organs receive change in the internal environment.",
@@ -3516,10 +3647,11 @@
       "receptors",
       "homeostasis",
       "feedback"
-    ]
+    ],
+    "orig_id": "bio_173"
   },
   {
-    "id": "bio_174",
+    "id": "bio_0178",
     "subject": "Biology",
     "topic": "Human Physiology - Nervous & Neuroanatomy",
     "question": "from control system the message is transferred to a particular organ by?",
@@ -3536,10 +3668,11 @@
       "motor_nerve",
       "control_system",
       "nervous"
-    ]
+    ],
+    "orig_id": "bio_174"
   },
   {
-    "id": "bio_175",
+    "id": "bio_0179",
     "subject": "Biology",
     "topic": "Cell Structure & Function",
     "question": "when a plant cell is placed in pure water then_____ takes place.",
@@ -3556,10 +3689,11 @@
       "endosmosis",
       "plant_cell",
       "osmosis"
-    ]
+    ],
+    "orig_id": "bio_175"
   },
   {
-    "id": "bio_176",
+    "id": "bio_0180",
     "subject": "Biology",
     "topic": "Human Physiology - Excretory",
     "question": "urine is collected in a central cavity of kidney:",
@@ -3576,10 +3710,11 @@
       "renal_pelvis",
       "urine_collection",
       "kidney"
-    ]
+    ],
+    "orig_id": "bio_176"
   },
   {
-    "id": "bio_177",
+    "id": "bio_0181",
     "subject": "Biology",
     "topic": "Variety of Life & Microbiology",
     "question": "tuberculosis, typhoid, pneumonia and cholera are the example of____ disease.",
@@ -3596,10 +3731,11 @@
       "bacterial_disease",
       "tuberculosis",
       "cholera"
-    ]
+    ],
+    "orig_id": "bio_177"
   },
   {
-    "id": "bio_178",
+    "id": "bio_0182",
     "subject": "Biology",
     "topic": "Human Physiology - Excretory",
     "question": "urine leaves the body, during urination, form the bladder through a tube called the:",
@@ -3616,10 +3752,11 @@
       "urethra",
       "urination",
       "excretory"
-    ]
+    ],
+    "orig_id": "bio_178"
   },
   {
-    "id": "bio_179",
+    "id": "bio_0183",
     "subject": "Biology",
     "topic": "Biology - Unclassified",
     "question": "moderate water availability is the demand of ?",
@@ -3636,10 +3773,11 @@
       "mesophytes",
       "plant_ecology",
       "water_availability"
-    ]
+    ],
+    "orig_id": "bio_179"
   },
   {
-    "id": "bio_180",
+    "id": "bio_0184",
     "subject": "Biology",
     "topic": "Human Physiology - Excretory",
     "question": "one of the following to the water and solute content of the cells",
@@ -3656,10 +3794,11 @@
       "osmoregulation",
       "water_balance",
       "excretory"
-    ]
+    ],
+    "orig_id": "bio_180"
   },
   {
-    "id": "bio_181",
+    "id": "bio_0185",
     "subject": "Biology",
     "topic": "Biology - Unclassified",
     "question": "xerophytes have the adaptions for reduced rate of?",
@@ -3676,10 +3815,11 @@
       "xerophytes",
       "transpiration",
       "adaptation"
-    ]
+    ],
+    "orig_id": "bio_181"
   },
   {
-    "id": "bio_182",
+    "id": "bio_0186",
     "subject": "Biology",
     "topic": "Human Physiology - Endocrine & Reproductive",
     "question": "which hormone is produced at the time of dehydration?",
@@ -3696,10 +3836,11 @@
       "adh",
       "dehydration",
       "endocrine"
-    ]
+    ],
+    "orig_id": "bio_182"
   },
   {
-    "id": "bio_183",
+    "id": "bio_0187",
     "subject": "Biology",
     "topic": "Biology - Unclassified",
     "question": "the vertebral column consists of_____ vertebrae?",
@@ -3716,10 +3857,11 @@
       "vertebral_column",
       "vertebrae",
       "skeletal"
-    ]
+    ],
+    "orig_id": "bio_183"
   },
   {
-    "id": "bio_184",
+    "id": "bio_0188",
     "subject": "Biology",
     "topic": "Biology - Unclassified",
     "question": "each myosin filament is surrounded by_____ actin filaments?",
@@ -3736,10 +3878,11 @@
       "myosin",
       "actin",
       "muscle"
-    ]
+    ],
+    "orig_id": "bio_184"
   },
   {
-    "id": "bio_185",
+    "id": "bio_0189",
     "subject": "Biology",
     "topic": "Biology - Unclassified",
     "question": "humerus forms ball and socket joint with?",
@@ -3756,10 +3899,11 @@
       "humerus",
       "scapula",
       "ball_and_socket"
-    ]
+    ],
+    "orig_id": "bio_185"
   },
   {
-    "id": "bio_186",
+    "id": "bio_0190",
     "subject": "Biology",
     "topic": "Biology - Unclassified",
     "question": "the myofibrils consists of smaller contractile units called?",
@@ -3776,10 +3920,11 @@
       "sarcomere",
       "myofibril",
       "muscle"
-    ]
+    ],
+    "orig_id": "bio_186"
   },
   {
-    "id": "bio_187",
+    "id": "bio_0191",
     "subject": "Biology",
     "topic": "Biology - Unclassified",
     "question": "_____ % water is present in fresh water lakes, rivers, and atmosphere.",
@@ -3796,10 +3941,11 @@
       "water_distribution",
       "freshwater",
       "ecology"
-    ]
+    ],
+    "orig_id": "bio_187"
   },
   {
-    "id": "bio_188",
+    "id": "bio_0192",
     "subject": "Biology",
     "topic": "Biotechnology, Immunity & Plant Hormones",
     "question": "fever or high temperature helps in stimulating the protective mechanism against the?",
@@ -3816,10 +3962,11 @@
       "fever",
       "pathogens",
       "immunity"
-    ]
+    ],
+    "orig_id": "bio_188"
   },
   {
-    "id": "bio_189",
+    "id": "bio_0193",
     "subject": "Biology",
     "topic": "Variety of Life & Microbiology",
     "question": "the botanical name of touch me not is?",
@@ -3836,10 +3983,11 @@
       "mimosa_pudica",
       "botanical_name",
       "plant"
-    ]
+    ],
+    "orig_id": "bio_189"
   },
   {
-    "id": "bio_190",
+    "id": "bio_0194",
     "subject": "Biology",
     "topic": "Human Physiology - Endocrine & Reproductive",
     "question": "deficiency of iodine causes?",
@@ -3856,10 +4004,11 @@
       "iodine_deficiency",
       "goiter",
       "thyroid"
-    ]
+    ],
+    "orig_id": "bio_190"
   },
   {
-    "id": "bio_191",
+    "id": "bio_0195",
     "subject": "Biology",
     "topic": "Biology - Unclassified",
     "question": "the gas atom responsible for depletion of ozone layer is?",
@@ -3876,10 +4025,11 @@
       "ozone_depletion",
       "chlorine",
       "environment"
-    ]
+    ],
+    "orig_id": "bio_191"
   },
   {
-    "id": "bio_192",
+    "id": "bio_0196",
     "subject": "Biology",
     "topic": "Variety of Life & Microbiology",
     "question": "cholera is caused by?",
@@ -3896,10 +4046,11 @@
       "vibrio_cholerae",
       "cholera",
       "microbiology"
-    ]
+    ],
+    "orig_id": "bio_192"
   },
   {
-    "id": "bio_193",
+    "id": "bio_0197",
     "subject": "Biology",
     "topic": "Biology - Unclassified",
     "question": "the process of contamination of water is called?",
@@ -3916,10 +4067,11 @@
       "water_pollution",
       "contamination",
       "environment"
-    ]
+    ],
+    "orig_id": "bio_193"
   },
   {
-    "id": "bio_194",
+    "id": "bio_0198",
     "subject": "Biology",
     "topic": "Biology - Unclassified",
     "question": "which of the following is responsible for acid rain.",
@@ -3936,10 +4088,11 @@
       "acid_rain",
       "sulfur_dioxide",
       "environment"
-    ]
+    ],
+    "orig_id": "bio_194"
   },
   {
-    "id": "bio_195",
+    "id": "bio_0199",
     "subject": "Biology",
     "topic": "Variety of Life & Microbiology",
     "question": "malaria and African sleeping sickness are the examples of?",
@@ -3956,10 +4109,11 @@
       "protozoal_disease",
       "malaria",
       "sleeping_sickness"
-    ]
+    ],
+    "orig_id": "bio_195"
   },
   {
-    "id": "bio_196",
+    "id": "bio_0200",
     "subject": "Biology",
     "topic": "Biology - Unclassified",
     "question": "scurvy is caused by deficiency of which vitamin?",
@@ -3976,10 +4130,11 @@
       "scurvy",
       "vitamin_c",
       "nutrition"
-    ]
+    ],
+    "orig_id": "bio_196"
   },
   {
-    "id": "bio_197",
+    "id": "bio_0201",
     "subject": "Biology",
     "topic": "Human Physiology - Circulatory & Hematology",
     "question": "deficiency of vitamin K causes?",
@@ -3996,10 +4151,11 @@
       "vitamin_k",
       "bleeding",
       "coagulation"
-    ]
+    ],
+    "orig_id": "bio_197"
   },
   {
-    "id": "bio_198",
+    "id": "bio_0202",
     "subject": "Biology",
     "topic": "Human Physiology - Excretory",
     "question": "in earth worm bladder opens outside by a small pore on the skin called?",
@@ -4016,10 +4172,11 @@
       "nephridiopore",
       "earthworm",
       "excretion"
-    ]
+    ],
+    "orig_id": "bio_198"
   },
   {
-    "id": "bio_199",
+    "id": "bio_0203",
     "subject": "Biology",
     "topic": "Biology - Unclassified",
     "question": "the axial skeleton includes the?",
@@ -4036,10 +4193,11 @@
       "axial_skeleton",
       "skull",
       "ribs"
-    ]
+    ],
+    "orig_id": "bio_199"
   },
   {
-    "id": "bio_200",
+    "id": "bio_0204",
     "subject": "Biology",
     "topic": "Biology - Unclassified",
     "question": "the movement in response to some chemicals is called?",
@@ -4056,10 +4214,11 @@
       "chemotropism",
       "plant_movement",
       "tropism"
-    ]
+    ],
+    "orig_id": "bio_200"
   },
   {
-    "id": "bio_201",
+    "id": "bio_0205",
     "subject": "Biology",
     "topic": "Biology - Unclassified",
     "question": "the skeleton is tough and rigid frame work of the body of animals which provides?",
@@ -4075,10 +4234,11 @@
       "skeleton",
       "support",
       "inferred_key"
-    ]
+    ],
+    "orig_id": "bio_201"
   },
   {
-    "id": "bio_202",
+    "id": "bio_0206",
     "subject": "Biology",
     "topic": "Variety of Life & Microbiology",
     "question": "molds and yeast are classified as?",
@@ -4095,10 +4255,11 @@
       "fungi",
       "molds",
       "yeast"
-    ]
+    ],
+    "orig_id": "bio_202"
   },
   {
-    "id": "bio_203",
+    "id": "bio_0207",
     "subject": "Biology",
     "topic": "Biology - Unclassified",
     "question": "Fat soluble vitamin (A )",
@@ -4112,10 +4273,11 @@
       "vitamin_a",
       "fat_soluble",
       "nutrition"
-    ]
+    ],
+    "orig_id": "bio_203"
   },
   {
-    "id": "bio_204",
+    "id": "bio_0208",
     "subject": "Biology",
     "topic": "Bioenergetics",
     "question": "Which of the following have more yield of energy (fat 9kcl )",
@@ -4129,10 +4291,11 @@
       "fat",
       "energy_yield",
       "nutrition"
-    ]
+    ],
+    "orig_id": "bio_204"
   },
   {
-    "id": "bio_205",
+    "id": "bio_0209",
     "subject": "Biology",
     "topic": "Biology - Unclassified",
     "question": "Normal temperature of human body (37)",
@@ -4145,10 +4308,11 @@
     "tags": [
       "body_temperature",
       "homeostasis"
-    ]
+    ],
+    "orig_id": "bio_205"
   },
   {
-    "id": "bio_206",
+    "id": "bio_0210",
     "subject": "Biology",
     "topic": "Genetics & Inheritance",
     "question": "No of autosome in human (44)",
@@ -4162,10 +4326,11 @@
       "autosomes",
       "human",
       "genetics"
-    ]
+    ],
+    "orig_id": "bio_206"
   },
   {
-    "id": "bio_207",
+    "id": "bio_0211",
     "subject": "Biology",
     "topic": "Human Physiology - Digestive",
     "question": "saliva in mouth help in digestion of (bread )",
@@ -4179,10 +4344,11 @@
       "saliva",
       "starch_digestion",
       "digestive"
-    ]
+    ],
+    "orig_id": "bio_207"
   },
   {
-    "id": "bio_208",
+    "id": "bio_0212",
     "subject": "Biology",
     "topic": "Variety of Life & Microbiology",
     "question": "botanical name of mustard (brassica compestris)",
@@ -4196,10 +4362,11 @@
       "mustard",
       "botanical_name",
       "brassica"
-    ]
+    ],
+    "orig_id": "bio_208"
   },
   {
-    "id": "bio_209",
+    "id": "bio_0213",
     "subject": "Biology",
     "topic": "Cell Structure & Function",
     "question": "pressure which cell exrts on cell wall (turgor pressure)",
@@ -4213,10 +4380,11 @@
       "turgor_pressure",
       "plant_cell",
       "cell_wall"
-    ]
+    ],
+    "orig_id": "bio_209"
   },
   {
-    "id": "bio_210",
+    "id": "bio_0214",
     "subject": "Biology",
     "topic": "Variety of Life & Microbiology",
     "question": "ringworm is caused by (fungus 35. uptake of mineral take place through (root hair)",
@@ -4230,10 +4398,11 @@
       "ringworm",
       "fungus",
       "ocr_check"
-    ]
+    ],
+    "orig_id": "bio_210"
   },
   {
-    "id": "bio_211",
+    "id": "bio_0215",
     "subject": "Biology",
     "topic": "Biology - Unclassified",
     "question": "ecosystem is (a community with living and non living compoents)",
@@ -4247,10 +4416,11 @@
       "ecosystem",
       "community",
       "ecology"
-    ]
+    ],
+    "orig_id": "bio_211"
   },
   {
-    "id": "bio_212",
+    "id": "bio_0216",
     "subject": "Biology",
     "topic": "Human Physiology - Digestive",
     "question": "lactecals of villi absorb (fatty acid )",
@@ -4264,10 +4434,11 @@
       "lacteals",
       "fatty_acid",
       "absorption"
-    ]
+    ],
+    "orig_id": "bio_212"
   },
   {
-    "id": "bio_213",
+    "id": "bio_0217",
     "subject": "Biology",
     "topic": "Variety of Life & Microbiology",
     "question": "bacteriophage contain (DNA and protein coat )",
@@ -4281,10 +4452,11 @@
       "bacteriophage",
       "dna",
       "protein_coat"
-    ]
+    ],
+    "orig_id": "bio_213"
   },
   {
-    "id": "bio_214",
+    "id": "bio_0218",
     "subject": "Biology",
     "topic": "Biology - Unclassified",
     "question": "example of gliding joints is (vertebrae)",
@@ -4298,10 +4470,11 @@
       "gliding_joint",
       "vertebrae",
       "skeletal"
-    ]
+    ],
+    "orig_id": "bio_214"
   },
   {
-    "id": "bio_215",
+    "id": "bio_0219",
     "subject": "Biology",
     "topic": "Biology - Unclassified",
     "question": "Phenomenia in which both organism take benefit (mutulisim)",
@@ -4315,10 +4488,11 @@
       "mutualism",
       "symbiosis",
       "ecology"
-    ]
+    ],
+    "orig_id": "bio_215"
   },
   {
-    "id": "bio_216",
+    "id": "bio_0220",
     "subject": "Biology",
     "topic": "Variety of Life & Microbiology",
     "question": "Rod shaped bacteria (bacilli)",
@@ -4332,10 +4506,11 @@
       "bacilli",
       "bacteria",
       "morphology"
-    ]
+    ],
+    "orig_id": "bio_216"
   },
   {
-    "id": "bio_217",
+    "id": "bio_0221",
     "subject": "Biology",
     "topic": "Biotechnology, Immunity & Plant Hormones",
     "question": "Insulin is product of (biotechanology )",
@@ -4349,10 +4524,11 @@
       "insulin",
       "biotechnology",
       "recombinant_dna"
-    ]
+    ],
+    "orig_id": "bio_217"
   },
   {
-    "id": "bio_218",
+    "id": "bio_0222",
     "subject": "Biology",
     "topic": "Biological Molecules & Enzymes",
     "question": "Glucose glucose (maltose)",
@@ -4366,10 +4542,11 @@
       "maltose",
       "glucose",
       "disaccharide"
-    ]
+    ],
+    "orig_id": "bio_218"
   },
   {
-    "id": "bio_219",
+    "id": "bio_0223",
     "subject": "Biology",
     "topic": "Variety of Life & Microbiology",
     "question": "Plasmodium is (parasite)",
@@ -4383,10 +4560,11 @@
       "plasmodium",
       "parasite",
       "malaria"
-    ]
+    ],
+    "orig_id": "bio_219"
   },
   {
-    "id": "bio_220",
+    "id": "bio_0224",
     "subject": "Biology",
     "topic": "Human Physiology - Nervous & Neuroanatomy",
     "question": "Thirst center found in (medulla",
@@ -4400,10 +4578,11 @@
       "thirst_center",
       "medulla",
       "inferred_key"
-    ]
+    ],
+    "orig_id": "bio_220"
   },
   {
-    "id": "bio_221",
+    "id": "bio_0225",
     "subject": "Biology",
     "topic": "Biological Molecules & Enzymes",
     "question": "Aboundent component by weight (protein )",
@@ -4417,10 +4596,11 @@
       "protein",
       "body_composition",
       "biomolecules"
-    ]
+    ],
+    "orig_id": "bio_221"
   },
   {
-    "id": "bio_222",
+    "id": "bio_0226",
     "subject": "Biology",
     "topic": "Cell Structure & Function",
     "question": "Peroxisome contain enzyme (hydrleaz(not confrm)",
@@ -4434,10 +4614,11 @@
       "peroxisome",
       "enzyme",
       "ocr_check"
-    ]
+    ],
+    "orig_id": "bio_222"
   },
   {
-    "id": "bio_223",
+    "id": "bio_0227",
     "subject": "Biology",
     "topic": "Human Physiology - Digestive",
     "question": "Which part does not secrte enzyme (esophagus)",
@@ -4451,10 +4632,11 @@
       "esophagus",
       "enzyme_secretion",
       "digestive"
-    ]
+    ],
+    "orig_id": "bio_223"
   },
   {
-    "id": "bio_224",
+    "id": "bio_0228",
     "subject": "Biology",
     "topic": "Variety of Life & Microbiology",
     "question": "Bacteria cell wall (peptidoglycan )",
@@ -4468,10 +4650,11 @@
       "peptidoglycan",
       "bacterial_cell_wall",
       "microbiology"
-    ]
+    ],
+    "orig_id": "bio_224"
   },
   {
-    "id": "bio_225",
+    "id": "bio_0229",
     "subject": "Biology",
     "topic": "Bioenergetics",
     "question": "Dark reaction takes place (stroma Page: 1 of 1 Words: 230 English (US) Type here to search )",
@@ -4485,10 +4668,11 @@
       "stroma",
       "dark_reaction",
       "ocr_check"
-    ]
+    ],
+    "orig_id": "bio_225"
   },
   {
-    "id": "bio_226",
+    "id": "bio_0230",
     "subject": "Biology",
     "topic": "Bioenergetics",
     "question": "Kreb cycle occur in (matrix of mitochondrya)",
@@ -4502,10 +4686,11 @@
       "krebs_cycle",
       "mitochondrial_matrix",
       "respiration"
-    ]
+    ],
+    "orig_id": "bio_226"
   },
   {
-    "id": "bio_227",
+    "id": "bio_0231",
     "subject": "Biology",
     "topic": "Human Physiology - Circulatory & Hematology",
     "question": "Ph of blood (7.35)",
@@ -4519,10 +4704,11 @@
       "blood_ph",
       "acid_base",
       "hematology"
-    ]
+    ],
+    "orig_id": "bio_227"
   },
   {
-    "id": "bio_228",
+    "id": "bio_0232",
     "subject": "Biology",
     "topic": "Human Physiology - Circulatory & Hematology",
     "question": "Which blood group is universal recipet (AB )",
@@ -4536,10 +4722,11 @@
       "universal_recipient",
       "blood_group",
       "transfusion"
-    ]
+    ],
+    "orig_id": "bio_228"
   },
   {
-    "id": "bio_229",
+    "id": "bio_0233",
     "subject": "Biology",
     "topic": "Human Physiology - Circulatory & Hematology",
     "question": "Normal human blood range (Slitre)",
@@ -4553,10 +4740,11 @@
       "blood_volume",
       "5_litre",
       "hematology"
-    ]
+    ],
+    "orig_id": "bio_229"
   },
   {
-    "id": "bio_230",
+    "id": "bio_0234",
     "subject": "Biology",
     "topic": "Bioenergetics",
     "question": "Not immedientily source of energy (glucose)",
@@ -4570,27 +4758,11 @@
       "glucose",
       "energy_source",
       "inferred_key"
-    ]
-  },
-  {
-    "id": "bio_231",
-    "subject": "Biology",
-    "topic": "Genetics & Inheritance",
-    "question": "No of autosome in human (44)",
-    "options": [
-      "44"
     ],
-    "correct_answer": "44",
-    "explanation": "Source answer-only duplicate; humans have 44 autosomes.",
-    "source_pdf": "JSMU DPT Pharm D Test 2024 - DCTS .txt",
-    "tags": [
-      "autosomes",
-      "duplicate",
-      "genetics"
-    ]
+    "orig_id": "bio_230"
   },
   {
-    "id": "bio_232",
+    "id": "bio_0235",
     "subject": "Biology",
     "topic": "Biology - Unclassified",
     "question": "No of bones in human (206 )",
@@ -4604,10 +4776,11 @@
       "bones",
       "skeletal_system",
       "206"
-    ]
+    ],
+    "orig_id": "bio_232"
   },
   {
-    "id": "bio_233",
+    "id": "bio_0236",
     "subject": "Biology",
     "topic": "Biology - Unclassified",
     "question": "Bone in that makes foot (tarsal )",
@@ -4621,10 +4794,11 @@
       "tarsal",
       "foot",
       "skeletal"
-    ]
+    ],
+    "orig_id": "bio_233"
   },
   {
-    "id": "bio_234",
+    "id": "bio_0237",
     "subject": "Biology",
     "topic": "Biology - Unclassified",
     "question": "Deficiency of vitamin d cause in children (rickets)",
@@ -4638,10 +4812,11 @@
       "vitamin_d",
       "rickets",
       "nutrition"
-    ]
+    ],
+    "orig_id": "bio_234"
   },
   {
-    "id": "bio_235",
+    "id": "bio_0238",
     "subject": "Biology",
     "topic": "Cell Structure & Function",
     "question": "Protein synthesis take place in (ribosome )",
@@ -4655,10 +4830,11 @@
       "ribosome",
       "protein_synthesis",
       "translation"
-    ]
+    ],
+    "orig_id": "bio_235"
   },
   {
-    "id": "bio_236",
+    "id": "bio_0239",
     "subject": "Biology",
     "topic": "Cell Cycle & Cell Division",
     "question": "In meiosis crossing over takes place in (diplotene)",
@@ -4672,10 +4848,11 @@
       "crossing_over",
       "diplotene",
       "meiosis"
-    ]
+    ],
+    "orig_id": "bio_236"
   },
   {
-    "id": "bio_237",
+    "id": "bio_0240",
     "subject": "Biology",
     "topic": "Biological Molecules & Enzymes",
     "question": "Typical nitrogenous base attach to (1 carbon)",
@@ -4689,10 +4866,11 @@
       "nitrogenous_base",
       "pentose",
       "nucleotide"
-    ]
+    ],
+    "orig_id": "bio_237"
   },
   {
-    "id": "bio_238",
+    "id": "bio_0241",
     "subject": "Biology",
     "topic": "Human Physiology - Circulatory & Hematology",
     "question": "55 body volume is (plasma)",
@@ -4706,10 +4884,11 @@
       "plasma",
       "blood_volume",
       "hematology"
-    ]
+    ],
+    "orig_id": "bio_238"
   },
   {
-    "id": "bio_239",
+    "id": "bio_0242",
     "subject": "Biology",
     "topic": "Human Physiology - Nervous & Neuroanatomy",
     "question": "Loose connection by two neuron is (synapsis)",
@@ -4723,10 +4902,11 @@
       "synapse",
       "neurons",
       "nervous"
-    ]
+    ],
+    "orig_id": "bio_239"
   },
   {
-    "id": "bio_240",
+    "id": "bio_0243",
     "subject": "Biology",
     "topic": "Human Physiology - Excretory",
     "question": "Unit kidney is (nephron)",
@@ -4740,10 +4920,11 @@
       "nephron",
       "kidney",
       "excretory"
-    ]
+    ],
+    "orig_id": "bio_240"
   },
   {
-    "id": "bio_241",
+    "id": "bio_0244",
     "subject": "Biology",
     "topic": "Human Physiology - Nervous & Neuroanatomy",
     "question": "Loss of appetite and fear of obesty (anorexa nervousa )",
@@ -4757,10 +4938,11 @@
       "anorexia_nervosa",
       "eating_disorder",
       "psychiatry"
-    ]
+    ],
+    "orig_id": "bio_241"
   },
   {
-    "id": "bio_242",
+    "id": "bio_0245",
     "subject": "Biology",
     "topic": "Human Physiology - Circulatory & Hematology",
     "question": "The heart is initiated by (Avnode)",
@@ -4774,10 +4956,11 @@
       "av_node",
       "heartbeat",
       "inferred_key"
-    ]
+    ],
+    "orig_id": "bio_242"
   },
   {
-    "id": "bio_243",
+    "id": "bio_0246",
     "subject": "Biology",
     "topic": "Human Physiology - Endocrine & Reproductive",
     "question": "Insulin cause (inc permittivity of cells to glucose)",
@@ -4791,10 +4974,11 @@
       "insulin",
       "glucose_uptake",
       "endocrine"
-    ]
+    ],
+    "orig_id": "bio_243"
   },
   {
-    "id": "bio_244",
+    "id": "bio_0247",
     "subject": "Biology",
     "topic": "Human Physiology - Endocrine & Reproductive",
     "question": "Most prominent golgi (islets of Langerhans)",
@@ -4808,27 +4992,11 @@
       "islets_of_langerhans",
       "pancreas",
       "inferred_key"
-    ]
-  },
-  {
-    "id": "bio_245",
-    "subject": "Biology",
-    "topic": "Bioenergetics",
-    "question": "Not immedientily source of energy (glucose)",
-    "options": [
-      "glucose"
     ],
-    "correct_answer": "glucose",
-    "explanation": "Source answer-only duplicate; key appears questionable because glucose is an immediate energy source.",
-    "source_pdf": "JSMU DPT Pharm D Test 2024 - DCTS .txt",
-    "tags": [
-      "glucose",
-      "duplicate",
-      "inferred_key"
-    ]
+    "orig_id": "bio_244"
   },
   {
-    "id": "bio_246",
+    "id": "bio_0248",
     "subject": "Biology",
     "topic": "Biological Molecules & Enzymes",
     "question": "Enzymes are ______ in nature.",
@@ -4845,10 +5013,11 @@
       "enzymes",
       "proteins",
       "biomolecules"
-    ]
+    ],
+    "orig_id": "bio_246"
   },
   {
-    "id": "bio_247",
+    "id": "bio_0249",
     "subject": "Biology",
     "topic": "Cell Structure & Function",
     "question": "Prokaryotes have ______ ribosomes.",
@@ -4865,10 +5034,11 @@
       "70s_ribosome",
       "prokaryote",
       "cell"
-    ]
+    ],
+    "orig_id": "bio_247"
   },
   {
-    "id": "bio_248",
+    "id": "bio_0250",
     "subject": "Biology",
     "topic": "Variety of Life & Microbiology",
     "question": "The study of viruses is called:",
@@ -4885,10 +5055,11 @@
       "virology",
       "viruses",
       "microbiology"
-    ]
+    ],
+    "orig_id": "bio_248"
   },
   {
-    "id": "bio_249",
+    "id": "bio_0251",
     "subject": "Biology",
     "topic": "Biological Molecules & Enzymes",
     "question": "Enzymes work best at temperature:",
@@ -4905,10 +5076,11 @@
       "enzyme_optimum",
       "temperature",
       "biomolecules"
-    ]
+    ],
+    "orig_id": "bio_249"
   },
   {
-    "id": "bio_250",
+    "id": "bio_0252",
     "subject": "Biology",
     "topic": "Bioenergetics",
     "question": "The main pigment of photosynthesis is:",
@@ -4925,10 +5097,11 @@
       "chlorophyll",
       "photosynthesis",
       "pigment"
-    ]
+    ],
+    "orig_id": "bio_250"
   },
   {
-    "id": "bio_251",
+    "id": "bio_0253",
     "subject": "Biology",
     "topic": "Biology - Unclassified",
     "question": "The branch of biology that deals with function of organs is:",
@@ -4945,10 +5118,11 @@
       "physiology",
       "organ_function",
       "biology"
-    ]
+    ],
+    "orig_id": "bio_251"
   },
   {
-    "id": "bio_252",
+    "id": "bio_0254",
     "subject": "Biology",
     "topic": "Variety of Life & Microbiology",
     "question": "The umbrella-shaped part of Agaricus is called:",
@@ -4965,10 +5139,11 @@
       "pileus",
       "agaricus",
       "fungi"
-    ]
+    ],
+    "orig_id": "bio_252"
   },
   {
-    "id": "bio_253",
+    "id": "bio_0255",
     "subject": "Biology",
     "topic": "Biology - Unclassified",
     "question": "Study of tissues is called:",
@@ -4985,10 +5160,11 @@
       "histology",
       "tissues",
       "biology"
-    ]
+    ],
+    "orig_id": "bio_253"
   },
   {
-    "id": "bio_254",
+    "id": "bio_0256",
     "subject": "Biology",
     "topic": "Variety of Life & Microbiology",
     "question": "Black bread mold belongs to:",
@@ -5005,10 +5181,11 @@
       "zygomycota",
       "black_bread_mold",
       "fungi"
-    ]
+    ],
+    "orig_id": "bio_254"
   },
   {
-    "id": "bio_255",
+    "id": "bio_0257",
     "subject": "Biology",
     "topic": "Variety of Life & Microbiology",
     "question": "Which is not found in ferns?",
@@ -5025,10 +5202,11 @@
       "ferns",
       "flowers",
       "plant_classification"
-    ]
+    ],
+    "orig_id": "bio_255"
   },
   {
-    "id": "bio_256",
+    "id": "bio_0258",
     "subject": "Biology",
     "topic": "Bioenergetics",
     "question": "The main source of energy in living organisms is:",
@@ -5045,10 +5223,11 @@
       "c_h_bond",
       "energy_source",
       "bioenergetics"
-    ]
+    ],
+    "orig_id": "bio_256"
   },
   {
-    "id": "bio_257",
+    "id": "bio_0259",
     "subject": "Biology",
     "topic": "Biological Molecules & Enzymes",
     "question": "On the basis of monomer units, carbohydrates are divided into:",
@@ -5065,10 +5244,11 @@
       "carbohydrate_classes",
       "monosaccharide",
       "polysaccharide"
-    ]
+    ],
+    "orig_id": "bio_257"
   },
   {
-    "id": "bio_258",
+    "id": "bio_0260",
     "subject": "Biology",
     "topic": "Biological Molecules & Enzymes",
     "question": "Proteins are made of:",
@@ -5085,10 +5265,11 @@
       "proteins",
       "amino_acids",
       "biomolecules"
-    ]
+    ],
+    "orig_id": "bio_258"
   },
   {
-    "id": "bio_259",
+    "id": "bio_0261",
     "subject": "Biology",
     "topic": "Variety of Life & Microbiology",
     "question": "Gram-positive bacteria are:",
@@ -5105,10 +5286,11 @@
       "gram_positive",
       "cocci",
       "inferred_key"
-    ]
+    ],
+    "orig_id": "bio_259"
   },
   {
-    "id": "bio_260",
+    "id": "bio_0262",
     "subject": "Biology",
     "topic": "Biological Molecules & Enzymes",
     "question": "There are hundreds of ______ in an enzyme.",
@@ -5125,10 +5307,11 @@
       "enzymes",
       "amino_acids",
       "protein_structure"
-    ]
+    ],
+    "orig_id": "bio_260"
   },
   {
-    "id": "bio_261",
+    "id": "bio_0263",
     "subject": "Biology",
     "topic": "Variety of Life & Microbiology",
     "question": "The incubation period of Plasmodium is approximately:",
@@ -5145,10 +5328,11 @@
       "plasmodium",
       "incubation_period",
       "malaria"
-    ]
+    ],
+    "orig_id": "bio_261"
   },
   {
-    "id": "bio_262",
+    "id": "bio_0264",
     "subject": "Biology",
     "topic": "Biological Molecules & Enzymes",
     "question": "The basic unit of nucleic acid is:",
@@ -5165,10 +5349,11 @@
       "nucleotide",
       "nucleic_acid",
       "monomer"
-    ]
+    ],
+    "orig_id": "bio_262"
   },
   {
-    "id": "bio_263",
+    "id": "bio_0265",
     "subject": "Biology",
     "topic": "Variety of Life & Microbiology",
     "question": "The female reproductive part of a flower is:",
@@ -5185,10 +5370,11 @@
       "pistil",
       "flower",
       "plant_reproduction"
-    ]
+    ],
+    "orig_id": "bio_263"
   },
   {
-    "id": "bio_264",
+    "id": "bio_0266",
     "subject": "Biology",
     "topic": "Bioenergetics",
     "question": "Non-green plants are called:",
@@ -5205,10 +5391,11 @@
       "heterotrophs",
       "non_green_plants",
       "nutrition"
-    ]
+    ],
+    "orig_id": "bio_264"
   },
   {
-    "id": "bio_265",
+    "id": "bio_0267",
     "subject": "Biology",
     "topic": "Variety of Life & Microbiology",
     "question": "Fungi belong to kingdom:",
@@ -5225,10 +5412,11 @@
       "mycota",
       "fungi",
       "kingdom"
-    ]
+    ],
+    "orig_id": "bio_265"
   },
   {
-    "id": "bio_266",
+    "id": "bio_0268",
     "subject": "Biology",
     "topic": "Variety of Life & Microbiology",
     "question": "COVID-19 is caused by a:",
@@ -5245,10 +5433,11 @@
       "covid_19",
       "rna_virus",
       "virology"
-    ]
+    ],
+    "orig_id": "bio_266"
   },
   {
-    "id": "bio_267",
+    "id": "bio_0269",
     "subject": "Biology",
     "topic": "Biology - Unclassified",
     "question": "Epithelial tissue in glands helps in:",
@@ -5265,10 +5454,11 @@
       "epithelial_tissue",
       "secretion",
       "glands"
-    ]
+    ],
+    "orig_id": "bio_267"
   },
   {
-    "id": "bio_268",
+    "id": "bio_0270",
     "subject": "Biology",
     "topic": "Human Physiology - Excretory",
     "question": "Functional unit of kidney is:",
@@ -5285,10 +5475,11 @@
       "nephron",
       "kidney",
       "excretory"
-    ]
+    ],
+    "orig_id": "bio_268"
   },
   {
-    "id": "bio_269",
+    "id": "bio_0271",
     "subject": "Biology",
     "topic": "Cell Structure & Function",
     "question": "The functional unit of life is:",
@@ -5305,10 +5496,11 @@
       "cell",
       "functional_unit",
       "life"
-    ]
+    ],
+    "orig_id": "bio_269"
   },
   {
-    "id": "bio_270",
+    "id": "bio_0272",
     "subject": "Biology",
     "topic": "Biology - Unclassified",
     "question": "Study of organs is called:",
@@ -5325,10 +5517,11 @@
       "anatomy",
       "organs",
       "biology"
-    ]
+    ],
+    "orig_id": "bio_270"
   },
   {
-    "id": "bio_271",
+    "id": "bio_0273",
     "subject": "Biology",
     "topic": "Variety of Life & Microbiology",
     "question": "The study of birds is:",
@@ -5345,10 +5538,11 @@
       "ornithology",
       "birds",
       "zoology"
-    ]
+    ],
+    "orig_id": "bio_271"
   },
   {
-    "id": "bio_272",
+    "id": "bio_0274",
     "subject": "Biology",
     "topic": "Human Physiology - Respiratory",
     "question": "Membrane surrounding the lungs is called:",
@@ -5365,10 +5559,11 @@
       "pleura",
       "lungs",
       "respiratory"
-    ]
+    ],
+    "orig_id": "bio_272"
   },
   {
-    "id": "bio_273",
+    "id": "bio_0275",
     "subject": "Biology",
     "topic": "Biological Molecules & Enzymes",
     "question": "Waxes are highly resistant to:",
@@ -5385,10 +5580,11 @@
       "waxes",
       "oxidation",
       "lipids"
-    ]
+    ],
+    "orig_id": "bio_273"
   },
   {
-    "id": "bio_274",
+    "id": "bio_0276",
     "subject": "Biology",
     "topic": "Variety of Life & Microbiology",
     "question": "Bacteria that can live without oxygen are called:",
@@ -5405,10 +5601,11 @@
       "anaerobic",
       "bacteria",
       "oxygen"
-    ]
+    ],
+    "orig_id": "bio_274"
   },
   {
-    "id": "bio_275",
+    "id": "bio_0277",
     "subject": "Biology",
     "topic": "Variety of Life & Microbiology",
     "question": "Mosses’ dominant phase is:",
@@ -5425,10 +5622,11 @@
       "mosses",
       "gametophyte",
       "bryophytes"
-    ]
+    ],
+    "orig_id": "bio_275"
   },
   {
-    "id": "bio_276",
+    "id": "bio_0278",
     "subject": "Biology",
     "topic": "Cell Structure & Function",
     "question": "Resolution of electron microscope is about:",
@@ -5445,10 +5643,11 @@
       "electron_microscope",
       "resolution",
       "microscopy"
-    ]
+    ],
+    "orig_id": "bio_276"
   },
   {
-    "id": "bio_277",
+    "id": "bio_0279",
     "subject": "Biology",
     "topic": "Cell Cycle & Cell Division",
     "question": "The phase of cell division that is longest:",
@@ -5465,10 +5664,11 @@
       "prophase",
       "mitosis",
       "cell_cycle"
-    ]
+    ],
+    "orig_id": "bio_277"
   },
   {
-    "id": "bio_278",
+    "id": "bio_0280",
     "subject": "Biology",
     "topic": "Genetics & Inheritance",
     "question": "Cross between AB and O blood group results in:",
@@ -5485,106 +5685,1191 @@
       "blood_group_inheritance",
       "ab_o_cross",
       "genetics"
-    ]
-  },
-  {
-    "id": "bio_279",
-    "subject": "Biology",
-    "topic": "Variety of Life & Microbiology",
-    "question": "In mustard plant, the edible part used as a vegetable is:",
-    "options": [
-      "Leaf",
-      "Seed",
-      "Stem",
-      "Root"
     ],
-    "correct_answer": "Leaf",
-    "explanation": "Mustard greens are leaves used as a vegetable; seeds yield oil.",
-    "source_pdf": "JSMU PHARM D Entry Test Held on 3 January 2025.txt",
-    "tags": [
-      "mustard",
-      "edible_leaf",
-      "plant"
-    ]
+    "orig_id": "bio_278"
   },
   {
-    "id": "bio_280",
+    "id": "bio_0281",
+    "subject": "Biology",
+    "topic": "Cell Structure & Function",
+    "question": "What are the chemical components of chromosomes?",
+    "options": [
+      "Carbohydrates only",
+      "RNA and lipids",
+      "DNA and proteins",
+      "Proteins only"
+    ],
+    "correct_answer": "DNA and proteins",
+    "explanation": "Chromosomes are composed mainly of DNA and histone proteins.",
+    "source_pdf": "HRQ JSMU PAST PAPER MCQs.pdf",
+    "orig_id": "jsmu_024"
+  },
+  {
+    "id": "bio_0282",
+    "subject": "Biology",
+    "topic": "Genetics & Inheritance",
+    "question": "Exchange of linked chromosome segments occurs during which process?",
+    "options": [
+      "Binary fission",
+      "Transcription",
+      "Translation",
+      "Crossing over"
+    ],
+    "correct_answer": "Crossing over",
+    "explanation": "Crossing over occurs in prophase I of meiosis and exchanges segments between homologous chromosomes.",
+    "source_pdf": "HRQ JSMU PAST PAPER MCQs.pdf",
+    "orig_id": "jsmu_025"
+  },
+  {
+    "id": "bio_0283",
+    "subject": "Biology",
+    "topic": "Genetics & Inheritance",
+    "question": "If two traits are inherited without influencing each other, which law applies?",
+    "options": [
+      "Law of use and disuse",
+      "Law of dominance",
+      "Law of independent assortment",
+      "Law of segregation"
+    ],
+    "correct_answer": "Law of independent assortment",
+    "explanation": "Independent assortment states that alleles of different genes assort independently.",
+    "source_pdf": "HRQ JSMU PAST PAPER MCQs.pdf",
+    "orig_id": "jsmu_026"
+  },
+  {
+    "id": "bio_0284",
+    "subject": "Biology",
+    "topic": "Human Physiology: Muscular System",
+    "question": "If the H band reduces during filament sliding, what is the immediate result?",
+    "options": [
+      "Myosin detaches permanently",
+      "Sarcomere shortens/muscle contracts",
+      "Muscle relaxes",
+      "Actin disappears"
+    ],
+    "correct_answer": "Sarcomere shortens/muscle contracts",
+    "explanation": "Sliding filament theory: H band narrows as actin slides over myosin, shortening the sarcomere.",
+    "source_pdf": "HRQ JSMU PAST PAPER MCQs.pdf",
+    "orig_id": "jsmu_027"
+  },
+  {
+    "id": "bio_0285",
+    "subject": "Biology",
+    "topic": "Genetics & Inheritance",
+    "question": "Which sex is commonly affected by hemophilia?",
+    "options": [
+      "Only females",
+      "Both equally",
+      "Males",
+      "Females"
+    ],
+    "correct_answer": "Males",
+    "explanation": "Hemophilia is X-linked recessive and therefore more common in males.",
+    "source_pdf": "HRQ JSMU PAST PAPER MCQs.pdf",
+    "orig_id": "jsmu_028"
+  },
+  {
+    "id": "bio_0286",
+    "subject": "Biology",
+    "topic": "Human Physiology: Skeletal/Articular System",
+    "question": "What is a joint?",
+    "options": [
+      "A nerve ending",
+      "A type of muscle",
+      "A blood vessel",
+      "A point where two bones meet"
+    ],
+    "correct_answer": "A point where two bones meet",
+    "explanation": "A joint is the articulation or meeting point of two or more bones.",
+    "source_pdf": "HRQ JSMU PAST PAPER MCQs.pdf",
+    "orig_id": "jsmu_033"
+  },
+  {
+    "id": "bio_0287",
+    "subject": "Biology",
+    "topic": "Human Physiology: Muscular System",
+    "question": "What is the basic structural unit of skeletal muscle?",
+    "options": [
+      "Sarcomere",
+      "Neuron",
+      "Nephron",
+      "Alveolus"
+    ],
+    "correct_answer": "Sarcomere",
+    "explanation": "The sarcomere is the basic contractile unit of striated muscle.",
+    "source_pdf": "HRQ JSMU PAST PAPER MCQs.pdf",
+    "orig_id": "jsmu_034"
+  },
+  {
+    "id": "bio_0288",
+    "subject": "Biology",
+    "topic": "Cell Structure & Function",
+    "question": "What is the role of the Golgi body?",
+    "options": [
+      "ATP production",
+      "DNA replication",
+      "Packaging and secretion of materials",
+      "Protein synthesis"
+    ],
+    "correct_answer": "Packaging and secretion of materials",
+    "explanation": "Golgi apparatus modifies, packages, and sorts proteins and lipids for secretion.",
+    "source_pdf": "HRQ JSMU PAST PAPER MCQs.pdf",
+    "orig_id": "jsmu_035"
+  },
+  {
+    "id": "bio_0289",
     "subject": "Biology",
     "topic": "Variety of Life & Microbiology",
-    "question": "Double fertilization occurs in:",
+    "question": "Which theory explains evolution by natural selection?",
     "options": [
+      "Lamarck's theory",
+      "Cell theory",
+      "Darwin's theory",
+      "Germ theory"
+    ],
+    "correct_answer": "Darwin's theory",
+    "explanation": "Darwin proposed evolution by natural selection.",
+    "source_pdf": "HRQ JSMU PAST PAPER MCQs.pdf",
+    "orig_id": "jsmu_036"
+  },
+  {
+    "id": "bio_0290",
+    "subject": "Biology",
+    "topic": "Human Physiology: Muscular System",
+    "question": "Which muscle type is present only in the heart?",
+    "options": [
+      "Skeletal muscle",
+      "Cardiac muscle",
+      "Voluntary muscle",
+      "Smooth muscle"
+    ],
+    "correct_answer": "Cardiac muscle",
+    "explanation": "Cardiac muscle is found only in the heart wall.",
+    "source_pdf": "HRQ JSMU PAST PAPER MCQs.pdf",
+    "orig_id": "jsmu_037"
+  },
+  {
+    "id": "bio_0291",
+    "subject": "Biology",
+    "topic": "Biological Molecules & Enzymes",
+    "question": "Enzyme activity is inhibited by what?",
+    "options": [
+      "Inhibitors",
+      "Water",
+      "Oxygen always",
+      "Substrate excess only"
+    ],
+    "correct_answer": "Inhibitors",
+    "explanation": "Enzyme inhibitors reduce enzyme activity by competitive or noncompetitive mechanisms.",
+    "source_pdf": "HRQ JSMU PAST PAPER MCQs.pdf",
+    "orig_id": "jsmu_038"
+  },
+  {
+    "id": "bio_0292",
+    "subject": "Biology",
+    "topic": "Variety of Life & Microbiology",
+    "question": "Which of the following is a sexually transmitted disease?",
+    "options": [
+      "Influenza",
+      "Malaria",
+      "Syphilis",
+      "Typhoid"
+    ],
+    "correct_answer": "Syphilis",
+    "explanation": "Syphilis is a bacterial sexually transmitted infection.",
+    "source_pdf": "HRQ JSMU PAST PAPER MCQs.pdf",
+    "orig_id": "jsmu_041"
+  },
+  {
+    "id": "bio_0293",
+    "subject": "Biology",
+    "topic": "Genetics & Inheritance",
+    "question": "Genetic information transfer from parents to offspring without influence of other traits follows which law?",
+    "options": [
+      "Law of independent assortment",
+      "Law of linkage",
+      "Law of dominance",
+      "Law of segregation"
+    ],
+    "correct_answer": "Law of independent assortment",
+    "explanation": "Independent assortment describes independent inheritance of different gene pairs.",
+    "source_pdf": "HRQ JSMU PAST PAPER MCQs.pdf",
+    "orig_id": "jsmu_042"
+  },
+  {
+    "id": "bio_0294",
+    "subject": "Biology",
+    "topic": "Human Physiology: Nervous System",
+    "question": "If a man has difficulty maintaining posture, which part of the brain is damaged?",
+    "options": [
+      "Medulla oblongata",
+      "Hypothalamus",
+      "Thalamus",
+      "Cerebellum"
+    ],
+    "correct_answer": "Cerebellum",
+    "explanation": "The cerebellum coordinates posture, balance, and voluntary movement.",
+    "source_pdf": "HRQ JSMU PAST PAPER MCQs.pdf",
+    "orig_id": "jsmu_043"
+  },
+  {
+    "id": "bio_0295",
+    "subject": "Biology",
+    "topic": "Human Physiology: Circulatory System",
+    "question": "Blood being pumped out of the heart chambers is called what?",
+    "options": [
+      "Diastole",
+      "Diffusion",
+      "Dialysis",
+      "Systole"
+    ],
+    "correct_answer": "Systole",
+    "explanation": "Systole is the contraction phase when blood is pumped out of heart chambers.",
+    "source_pdf": "HRQ JSMU PAST PAPER MCQs.pdf",
+    "orig_id": "jsmu_045"
+  },
+  {
+    "id": "bio_0296",
+    "subject": "Biology",
+    "topic": "Human Physiology: Lymphatic/Immune System",
+    "question": "What is the function of the lymphatic system?",
+    "options": [
+      "Production of bile",
+      "Immunity and fluid balance",
+      "Digestion of proteins",
+      "Gas exchange"
+    ],
+    "correct_answer": "Immunity and fluid balance",
+    "explanation": "The lymphatic system returns tissue fluid and supports immune defense.",
+    "source_pdf": "HRQ JSMU PAST PAPER MCQs.pdf",
+    "orig_id": "jsmu_046"
+  },
+  {
+    "id": "bio_0297",
+    "subject": "Biology",
+    "topic": "Biomolecules & Enzymes",
+    "question": "Lipids are responsible for what process?",
+    "options": [
+      "DNA replication",
+      "Gas exchange",
+      "Fat emulsification",
+      "Protein translation"
+    ],
+    "correct_answer": "Fat emulsification",
+    "explanation": "Lipids/bile-related lipids help emulsify fats for digestion.",
+    "source_pdf": "HRQ JSMU PAST PAPER MCQs.pdf",
+    "orig_id": "jsmu_053"
+  },
+  {
+    "id": "bio_0298",
+    "subject": "Biology",
+    "topic": "Cell Structure & Function",
+    "question": "Water is a thermostabilizer because it has what property?",
+    "options": [
+      "Nonpolar nature",
+      "Low boiling point",
+      "Low heat of vaporization",
+      "High specific heat"
+    ],
+    "correct_answer": "High specific heat",
+    "explanation": "Water's high specific heat resists temperature changes, stabilizing organisms.",
+    "source_pdf": "HRQ JSMU PAST PAPER MCQs.pdf",
+    "orig_id": "jsmu_054"
+  },
+  {
+    "id": "bio_0299",
+    "subject": "Biology",
+    "topic": "Genetics & Inheritance",
+    "question": "DNA is called double helical because it has what structure?",
+    "options": [
+      "Two antiparallel strands",
+      "Single strand",
+      "Circular only",
+      "Triple helix"
+    ],
+    "correct_answer": "Two antiparallel strands",
+    "explanation": "DNA is a double helix of two antiparallel polynucleotide strands.",
+    "source_pdf": "HRQ JSMU PAST PAPER MCQs.pdf",
+    "orig_id": "jsmu_055"
+  },
+  {
+    "id": "bio_0300",
+    "subject": "Biology",
+    "topic": "Genetics & Inheritance",
+    "question": "Genetic material is found in which cell structure?",
+    "options": [
+      "Nucleus/chromosomes",
+      "Peroxisome",
+      "Lysosome",
+      "Golgi body"
+    ],
+    "correct_answer": "Nucleus/chromosomes",
+    "explanation": "In eukaryotes, genetic material is mainly in the nucleus as chromosomes.",
+    "source_pdf": "HRQ JSMU PAST PAPER MCQs.pdf",
+    "orig_id": "jsmu_056"
+  },
+  {
+    "id": "bio_0301",
+    "subject": "Biology",
+    "topic": "Genetics & Inheritance",
+    "question": "An X-linked recessive trait inherited by a male will usually be ____.",
+    "options": [
+      "Carried silently",
+      "Converted to Y-linked",
+      "Suppressed",
+      "Expressed"
+    ],
+    "correct_answer": "Expressed",
+    "explanation": "Males are hemizygous for X-linked genes, so a recessive allele is expressed.",
+    "source_pdf": "HRQ JSMU PAST PAPER MCQs.pdf",
+    "orig_id": "jsmu_057"
+  },
+  {
+    "id": "bio_0302",
+    "subject": "Biology",
+    "topic": "Cell Structure & Function",
+    "question": "Which organelle is involved in packaging and secretion?",
+    "options": [
+      "Ribosome",
+      "Golgi apparatus",
+      "Nucleolus",
+      "Mitochondria"
+    ],
+    "correct_answer": "Golgi apparatus",
+    "explanation": "Golgi apparatus packages and secretes cell products.",
+    "source_pdf": "HRQ JSMU PAST PAPER MCQs.pdf",
+    "orig_id": "jsmu_058"
+  },
+  {
+    "id": "bio_0303",
+    "subject": "Biology",
+    "topic": "Bioenergetics",
+    "question": "Fats and glucose are used to produce ATP mainly in which organelle?",
+    "options": [
+      "Mitochondria",
+      "Lysosome",
+      "Golgi body",
+      "Nucleus"
+    ],
+    "correct_answer": "Mitochondria",
+    "explanation": "Mitochondria are the main site of ATP production by cellular respiration.",
+    "source_pdf": "HRQ JSMU PAST PAPER MCQs.pdf",
+    "orig_id": "jsmu_059"
+  },
+  {
+    "id": "bio_0304",
+    "subject": "Biology",
+    "topic": "Human Physiology: Lymphatic/Immune System",
+    "question": "What is the role of the lymphatic system?",
+    "options": [
+      "Bile storage",
+      "Protein digestion",
+      "Immune defense and fluid return",
+      "Oxygen transport"
+    ],
+    "correct_answer": "Immune defense and fluid return",
+    "explanation": "Lymphatic vessels return excess tissue fluid and lymph nodes support immunity.",
+    "source_pdf": "HRQ JSMU PAST PAPER MCQs.pdf",
+    "orig_id": "jsmu_060"
+  },
+  {
+    "id": "bio_0305",
+    "subject": "Biology",
+    "topic": "Genetics & Inheritance",
+    "question": "If genes do not interfere with each other's inheritance, which law is followed?",
+    "options": [
+      "Law of linkage",
+      "Law of segregation",
+      "Law of dominance",
+      "Law of independent assortment"
+    ],
+    "correct_answer": "Law of independent assortment",
+    "explanation": "Independent assortment applies when different gene pairs inherit independently.",
+    "source_pdf": "HRQ JSMU PAST PAPER MCQs.pdf",
+    "orig_id": "jsmu_061"
+  },
+  {
+    "id": "bio_0306",
+    "subject": "Biology",
+    "topic": "Genetics & Inheritance",
+    "question": "Change of genes occurs at which stage?",
+    "options": [
+      "Digestion",
+      "Photosynthesis",
+      "Translation",
+      "Mutation/meiotic crossing over"
+    ],
+    "correct_answer": "Mutation/meiotic crossing over",
+    "explanation": "Gene changes arise by mutation and recombination during meiosis.",
+    "source_pdf": "HRQ JSMU PAST PAPER MCQs.pdf",
+    "orig_id": "jsmu_062"
+  },
+  {
+    "id": "bio_0307",
+    "subject": "Biology",
+    "topic": "Variety of Life & Microbiology",
+    "question": "Which concept shows gradual rise/change in organisms?",
+    "options": [
+      "Mitosis",
+      "Evolution",
+      "Osmosis",
+      "Homeostasis"
+    ],
+    "correct_answer": "Evolution",
+    "explanation": "Evolution is the gradual change in organisms over generations.",
+    "source_pdf": "HRQ JSMU PAST PAPER MCQs.pdf",
+    "orig_id": "jsmu_063"
+  },
+  {
+    "id": "bio_0308",
+    "subject": "Biology",
+    "topic": "Genetics & Inheritance",
+    "question": "DNA consists of what basic units?",
+    "options": [
+      "Fatty acids",
+      "Amino acids",
+      "Nucleotides",
+      "Monosaccharides"
+    ],
+    "correct_answer": "Nucleotides",
+    "explanation": "DNA is a polymer of nucleotide monomers.",
+    "source_pdf": "HRQ JSMU PAST PAPER MCQs.pdf",
+    "orig_id": "jsmu_064"
+  },
+  {
+    "id": "bio_0309",
+    "subject": "Biology",
+    "topic": "Human Physiology: Circulatory System",
+    "question": "If blood is pumped out of the heart chambers, which phase is it?",
+    "options": [
+      "Diastole",
+      "Repolarization",
+      "Filtration",
+      "Systole"
+    ],
+    "correct_answer": "Systole",
+    "explanation": "Systole is ventricular contraction and ejection of blood.",
+    "source_pdf": "HRQ JSMU PAST PAPER MCQs.pdf",
+    "orig_id": "jsmu_065"
+  },
+  {
+    "id": "bio_0310",
+    "subject": "Biology",
+    "topic": "Biological Molecules & Enzymes",
+    "question": "If a substrate cannot bind to the active site, what has happened?",
+    "options": [
+      "Activation",
+      "Denaturation only",
+      "Coenzyme binding",
+      "Competitive inhibition"
+    ],
+    "correct_answer": "Competitive inhibition",
+    "explanation": "A competitive inhibitor occupies the active site and prevents substrate binding.",
+    "source_pdf": "HRQ JSMU PAST PAPER MCQs.pdf",
+    "orig_id": "jsmu_066"
+  },
+  {
+    "id": "bio_0311",
+    "subject": "Biology",
+    "topic": "Biological Molecules & Enzymes",
+    "question": "If the active site shape is changed by an inhibitor, which inhibitor is it?",
+    "options": [
+      "Activator",
+      "Coenzyme",
+      "Competitive inhibitor",
+      "Noncompetitive inhibitor"
+    ],
+    "correct_answer": "Noncompetitive inhibitor",
+    "explanation": "Noncompetitive inhibitors bind elsewhere and alter the active site shape.",
+    "source_pdf": "HRQ JSMU PAST PAPER MCQs.pdf",
+    "orig_id": "jsmu_067"
+  },
+  {
+    "id": "bio_0312",
+    "subject": "Biology",
+    "topic": "Biological Molecules & Enzymes",
+    "question": "Increasing temperature first increases enzyme activity then decreases it. What happened?",
+    "options": [
+      "Competitive inhibition",
+      "Denaturation at high temperature",
+      "Substrate exhaustion only",
+      "pH became neutral"
+    ],
+    "correct_answer": "Denaturation at high temperature",
+    "explanation": "High temperature denatures the enzyme and reduces activity.",
+    "source_pdf": "HRQ JSMU PAST PAPER MCQs.pdf",
+    "orig_id": "jsmu_068"
+  },
+  {
+    "id": "bio_0313",
+    "subject": "Biology",
+    "topic": "Variety of Life & Microbiology",
+    "question": "HIV spreads through which route?",
+    "options": [
+      "Unprotected sex/blood/needles",
+      "Airborne droplets",
+      "Mosquito bite",
+      "Contaminated food only"
+    ],
+    "correct_answer": "Unprotected sex/blood/needles",
+    "explanation": "HIV transmits through body fluids such as blood and semen.",
+    "source_pdf": "HRQ JSMU PAST PAPER MCQs.pdf",
+    "orig_id": "jsmu_069"
+  },
+  {
+    "id": "bio_0314",
+    "subject": "Biology",
+    "topic": "Human Physiology: Lymphatic/Immune System",
+    "question": "Repeated immune system diseases are caused by which condition?",
+    "options": [
+      "HIV/AIDS",
+      "Malaria",
+      "Influenza",
+      "Typhoid"
+    ],
+    "correct_answer": "HIV/AIDS",
+    "explanation": "HIV destroys helper T cells, causing repeated opportunistic infections.",
+    "source_pdf": "HRQ JSMU PAST PAPER MCQs.pdf",
+    "orig_id": "jsmu_070"
+  },
+  {
+    "id": "bio_0315",
+    "subject": "Biology",
+    "topic": "Human Physiology: Respiratory System",
+    "question": "What is the role of the respiratory system?",
+    "options": [
+      "Protein digestion",
+      "Urine formation",
+      "Bile production",
+      "Gas exchange"
+    ],
+    "correct_answer": "Gas exchange",
+    "explanation": "The respiratory system exchanges oxygen and carbon dioxide.",
+    "source_pdf": "HRQ JSMU PAST PAPER MCQs.pdf",
+    "orig_id": "jsmu_071"
+  },
+  {
+    "id": "bio_0316",
+    "subject": "Biology",
+    "topic": "Human Physiology: Digestive System",
+    "question": "What connects the mouth to the stomach?",
+    "options": [
+      "Trachea",
+      "Esophagus",
+      "Duodenum",
+      "Larynx"
+    ],
+    "correct_answer": "Esophagus",
+    "explanation": "The esophagus is the muscular tube connecting pharynx/mouth to stomach.",
+    "source_pdf": "HRQ JSMU PAST PAPER MCQs.pdf",
+    "orig_id": "jsmu_072"
+  },
+  {
+    "id": "bio_0317",
+    "subject": "Biology",
+    "topic": "Human Physiology: Respiratory System",
+    "question": "Which structure has a thin wall and allows diffusion of gases?",
+    "options": [
+      "Alveoli",
+      "Bronchi",
+      "Trachea",
+      "Larynx"
+    ],
+    "correct_answer": "Alveoli",
+    "explanation": "Alveoli have thin walls and a rich capillary network for gas diffusion.",
+    "source_pdf": "HRQ JSMU PAST PAPER MCQs.pdf",
+    "orig_id": "jsmu_073"
+  },
+  {
+    "id": "bio_0318",
+    "subject": "Biology",
+    "topic": "Human Physiology: Circulatory System",
+    "question": "Which blood vessels carry blood away from the heart?",
+    "options": [
+      "Veins",
+      "Lymphatics",
+      "Arteries",
+      "Capillaries"
+    ],
+    "correct_answer": "Arteries",
+    "explanation": "Arteries carry blood away from the heart.",
+    "source_pdf": "HRQ JSMU PAST PAPER MCQs.pdf",
+    "orig_id": "jsmu_074"
+  },
+  {
+    "id": "bio_0319",
+    "subject": "Biology",
+    "topic": "Biological Molecules & Enzymes",
+    "question": "Enzymes are proteinous in nature. This statement is ____.",
+    "options": [
+      "True",
+      "False",
+      "Only for inorganic catalysts",
+      "Only for RNA enzymes"
+    ],
+    "correct_answer": "True",
+    "explanation": "Most enzymes are proteins, although some RNA molecules are ribozymes.",
+    "source_pdf": "HRQ JSMU PAST PAPER MCQs.pdf",
+    "orig_id": "jsmu_086"
+  },
+  {
+    "id": "bio_0320",
+    "subject": "Biology",
+    "topic": "Cell Structure & Function",
+    "question": "Prokaryotes have 70S and eukaryotes have 80S what?",
+    "options": [
+      "Nuclei",
+      "Ribosomes",
+      "Chromosomes",
+      "Mitochondria"
+    ],
+    "correct_answer": "Ribosomes",
+    "explanation": "Prokaryotic ribosomes are 70S; eukaryotic ribosomes are 80S.",
+    "source_pdf": "HRQ JSMU PAST PAPER MCQs.pdf",
+    "orig_id": "jsmu_087"
+  },
+  {
+    "id": "bio_0321",
+    "subject": "Biology",
+    "topic": "Variety of Life & Microbiology",
+    "question": "The study of viruses is called what?",
+    "options": [
+      "Mycology",
+      "Parasitology",
+      "Virology",
+      "Bacteriology"
+    ],
+    "correct_answer": "Virology",
+    "explanation": "Virology is the study of viruses.",
+    "source_pdf": "HRQ JSMU PAST PAPER MCQs.pdf",
+    "orig_id": "jsmu_088"
+  },
+  {
+    "id": "bio_0322",
+    "subject": "Biology",
+    "topic": "Biological Molecules & Enzymes",
+    "question": "Enzymes work best at what temperature?",
+    "options": [
+      "100°C",
+      "0°C",
+      "37°C",
+      "60°C always"
+    ],
+    "correct_answer": "37°C",
+    "explanation": "Human enzymes usually have optimum activity near 37°C.",
+    "source_pdf": "HRQ JSMU PAST PAPER MCQs.pdf",
+    "orig_id": "jsmu_091"
+  },
+  {
+    "id": "bio_0323",
+    "subject": "Biology",
+    "topic": "Bioenergetics",
+    "question": "Chlorophyll is the main pigment of what process?",
+    "options": [
+      "Digestion",
+      "Excretion",
+      "Photosynthesis",
+      "Respiration"
+    ],
+    "correct_answer": "Photosynthesis",
+    "explanation": "Chlorophyll absorbs light for photosynthesis.",
+    "source_pdf": "HRQ JSMU PAST PAPER MCQs.pdf",
+    "orig_id": "jsmu_094"
+  },
+  {
+    "id": "bio_0324",
+    "subject": "Biology",
+    "topic": "Cell Structure & Function",
+    "question": "The study of tissues is called what?",
+    "options": [
+      "Physiology",
+      "Virology",
+      "Anatomy",
+      "Histology"
+    ],
+    "correct_answer": "Histology",
+    "explanation": "Histology is the microscopic study of tissues.",
+    "source_pdf": "HRQ JSMU PAST PAPER MCQs.pdf",
+    "orig_id": "jsmu_099"
+  },
+  {
+    "id": "bio_0325",
+    "subject": "Biology",
+    "topic": "Biotechnology, Immunity & Plant Hormones",
+    "question": "The female reproductive part of a flower is called what?",
+    "options": [
+      "Carpel",
+      "Petal",
+      "Sepal",
+      "Stamen"
+    ],
+    "correct_answer": "Carpel",
+    "explanation": "Carpel/pistil is the female reproductive part of a flower.",
+    "source_pdf": "HRQ JSMU PAST PAPER MCQs.pdf",
+    "orig_id": "jsmu_101"
+  },
+  {
+    "id": "bio_0326",
+    "subject": "Biology",
+    "topic": "Variety of Life & Microbiology",
+    "question": "Ferns do not have what?",
+    "options": [
+      "Spores",
+      "Roots",
+      "Leaves",
+      "Flowers"
+    ],
+    "correct_answer": "Flowers",
+    "explanation": "Ferns are seedless vascular plants and do not produce flowers.",
+    "source_pdf": "HRQ JSMU PAST PAPER MCQs.pdf",
+    "orig_id": "jsmu_102"
+  },
+  {
+    "id": "bio_0327",
+    "subject": "Biology",
+    "topic": "Variety of Life & Microbiology",
+    "question": "Gram-positive bacteria are usually what?",
+    "options": [
+      "Heat/crystal-violet resistant",
+      "Fungi",
+      "Viruses",
+      "Always anaerobic"
+    ],
+    "correct_answer": "Heat/crystal-violet resistant",
+    "explanation": "Gram-positive bacteria retain crystal violet and often have thick peptidoglycan walls.",
+    "source_pdf": "HRQ JSMU PAST PAPER MCQs.pdf",
+    "orig_id": "jsmu_103"
+  },
+  {
+    "id": "bio_0328",
+    "subject": "Biology",
+    "topic": "Variety of Life & Microbiology",
+    "question": "Agaricus is a type of what?",
+    "options": [
+      "Bacterium",
+      "Alga",
+      "Fungus",
+      "Virus"
+    ],
+    "correct_answer": "Fungus",
+    "explanation": "Agaricus is a genus of mushrooms, which are fungi.",
+    "source_pdf": "HRQ JSMU PAST PAPER MCQs.pdf",
+    "orig_id": "jsmu_104"
+  },
+  {
+    "id": "bio_0329",
+    "subject": "Biology",
+    "topic": "Variety of Life & Microbiology",
+    "question": "Which organisms are good decomposers?",
+    "options": [
+      "Protozoa only",
+      "Viruses",
       "Algae",
-      "Gymnosperms",
-      "Angiosperms",
       "Fungi"
     ],
-    "correct_answer": "Angiosperms",
-    "explanation": "Double fertilization is characteristic of angiosperms; gymnosperms lack it.",
-    "source_pdf": "JSMU PHARM D Entry Test Held on 3 January 2025.txt",
-    "tags": [
-      "double_fertilization",
-      "angiosperms",
-      "plant_reproduction"
-    ]
+    "correct_answer": "Fungi",
+    "explanation": "Fungi are major decomposers in ecosystems.",
+    "source_pdf": "HRQ JSMU PAST PAPER MCQs.pdf",
+    "orig_id": "jsmu_105"
   },
   {
-    "id": "bio_281",
+    "id": "bio_0330",
+    "subject": "Biology",
+    "topic": "Biological Molecules & Enzymes",
+    "question": "Waxes are highly resistant to what?",
+    "options": [
+      "Water",
+      "Heat only",
+      "Decay",
+      "Light only"
+    ],
+    "correct_answer": "Decay",
+    "explanation": "Waxes are chemically stable and resistant to decay.",
+    "source_pdf": "HRQ JSMU PAST PAPER MCQs.pdf",
+    "orig_id": "jsmu_106"
+  },
+  {
+    "id": "bio_0331",
     "subject": "Biology",
     "topic": "Variety of Life & Microbiology",
-    "question": "Scientific name of mustard plant is:",
+    "question": "Non-green plants are usually what?",
     "options": [
-      "Rosa indica",
-      "Brassica campestris",
-      "Hibiscus rosa-sinensis",
-      "Solanum tuberosum"
+      "Chemosynthetic only",
+      "Heterotrophs",
+      "Autotrophs",
+      "Photosynthetic"
     ],
-    "correct_answer": "Brassica campestris",
-    "explanation": "Mustard is Brassica campestris; Rosa indica is rose and Solanum tuberosum is potato.",
-    "source_pdf": "JSMU PHARM D Entry Test Held on 3 January 2025.txt",
-    "tags": [
-      "brassica_campestris",
-      "mustard",
-      "scientific_name"
-    ]
+    "correct_answer": "Heterotrophs",
+    "explanation": "Non-green plants lack chlorophyll and depend on other organisms for food.",
+    "source_pdf": "HRQ JSMU PAST PAPER MCQs.pdf",
+    "orig_id": "jsmu_107"
   },
   {
-    "id": "bio_282",
+    "id": "bio_0332",
     "subject": "Biology",
     "topic": "Variety of Life & Microbiology",
-    "question": "The Bryophyte among the following is:",
+    "question": "Bacteria that do not depend on oxygen are called what?",
     "options": [
-      "Fern",
-      "Funaria hygrometrica",
-      "Mango",
-      "Neem"
+      "Anaerobic",
+      "Facultative",
+      "Mesophilic",
+      "Aerobic"
     ],
-    "correct_answer": "Funaria hygrometrica",
-    "explanation": "Funaria is a moss and thus a bryophyte; ferns are pteridophytes.",
-    "source_pdf": "JSMU PHARM D Entry Test Held on 3 January 2025.txt",
-    "tags": [
-      "funaria",
-      "bryophyte",
-      "moss"
-    ]
+    "correct_answer": "Anaerobic",
+    "explanation": "Anaerobic bacteria can live without oxygen.",
+    "source_pdf": "HRQ JSMU PAST PAPER MCQs.pdf",
+    "orig_id": "jsmu_108"
   },
   {
-    "id": "bio_283",
+    "id": "bio_0333",
     "subject": "Biology",
-    "topic": "Cell Cycle & Cell Division",
-    "question": "The phase where chromosomes line up at the equator is:",
+    "topic": "Biotechnology, Immunity & Plant Hormones",
+    "question": "In mosses, the dominant part is what?",
     "options": [
-      "Prophase",
-      "Metaphase",
-      "Anaphase",
-      "Telophase"
+      "Gametophyte",
+      "Flower",
+      "Sporophyte",
+      "Seed"
     ],
-    "correct_answer": "Metaphase",
-    "explanation": "Chromosomes align at the metaphase plate during metaphase; anaphase separates chromatids.",
-    "source_pdf": "JSMU PHARM D Entry Test Held on 3 January 2025.txt",
-    "tags": [
-      "metaphase",
-      "chromosome_alignment",
-      "mitosis"
-    ]
+    "correct_answer": "Gametophyte",
+    "explanation": "In mosses, the haploid gametophyte is the dominant generation.",
+    "source_pdf": "HRQ JSMU PAST PAPER MCQs.pdf",
+    "orig_id": "jsmu_109"
+  },
+  {
+    "id": "bio_0334",
+    "subject": "Biology",
+    "topic": "Cell Structure & Function",
+    "question": "The resolution of an electron microscope is about what?",
+    "options": [
+      "1 centimeter",
+      "10 angstrom",
+      "1 millimeter",
+      "1 meter"
+    ],
+    "correct_answer": "10 angstrom",
+    "explanation": "Electron microscopes can resolve structures on the order of angstroms/nanometers.",
+    "source_pdf": "HRQ JSMU PAST PAPER MCQs.pdf",
+    "orig_id": "jsmu_110"
+  },
+  {
+    "id": "bio_0335",
+    "subject": "Biology",
+    "topic": "Human Physiology: Nervous System",
+    "question": "The study of organs is called what?",
+    "options": [
+      "Histology",
+      "Mycology",
+      "Physiology",
+      "Virology"
+    ],
+    "correct_answer": "Physiology",
+    "explanation": "Physiology studies the functions of organs and body systems.",
+    "source_pdf": "HRQ JSMU PAST PAPER MCQs.pdf",
+    "orig_id": "jsmu_111"
+  },
+  {
+    "id": "bio_0336",
+    "subject": "Biology",
+    "topic": "Variety of Life & Microbiology",
+    "question": "Bread black mold belongs to which group?",
+    "options": [
+      "Basidiomycota",
+      "Deuteromycota",
+      "Zygomycota",
+      "Ascomycota"
+    ],
+    "correct_answer": "Deuteromycota",
+    "explanation": "Black bread mold is commonly classified with Deuteromycota in older systems.",
+    "source_pdf": "HRQ JSMU PAST PAPER MCQs.pdf",
+    "orig_id": "jsmu_112"
+  },
+  {
+    "id": "bio_0337",
+    "subject": "Biology",
+    "topic": "Biotechnology, Immunity & Plant Hormones",
+    "question": "Penicillin is an example of what?",
+    "options": [
+      "Antibiotic",
+      "Hormone",
+      "Enzyme",
+      "Vaccine"
+    ],
+    "correct_answer": "Antibiotic",
+    "explanation": "Penicillin is a beta-lactam antibiotic.",
+    "source_pdf": "HRQ JSMU PAST PAPER MCQs.pdf",
+    "orig_id": "jsmu_117"
+  },
+  {
+    "id": "bio_0338",
+    "subject": "Biology",
+    "topic": "Variety of Life & Microbiology",
+    "question": "Antibiotic resistance is mainly a property of what?",
+    "options": [
+      "Fungi only",
+      "Bacteria",
+      "Viruses only",
+      "Algae"
+    ],
+    "correct_answer": "Bacteria",
+    "explanation": "Antibiotic resistance develops in bacteria through mutation and selection.",
+    "source_pdf": "HRQ JSMU PAST PAPER MCQs.pdf",
+    "orig_id": "jsmu_118"
+  },
+  {
+    "id": "bio_0339",
+    "subject": "Biology",
+    "topic": "Variety of Life & Microbiology",
+    "question": "Bacilli are bacteria with what shape?",
+    "options": [
+      "Spherical",
+      "Rod-shaped",
+      "Spiral",
+      "Comma-shaped"
+    ],
+    "correct_answer": "Rod-shaped",
+    "explanation": "Bacilli are rod-shaped bacteria; cocci are spherical.",
+    "source_pdf": "HRQ JSMU PAST PAPER MCQs.pdf",
+    "orig_id": "jsmu_119"
+  },
+  {
+    "id": "bio_0340",
+    "subject": "Biology",
+    "topic": "Biological Molecules & Enzymes",
+    "question": "Enzymes contain hundreds of what?",
+    "options": [
+      "Fatty acids",
+      "Monosaccharides",
+      "Nucleotides",
+      "Amino acids"
+    ],
+    "correct_answer": "Amino acids",
+    "explanation": "Enzymes are proteins made of many amino acid residues.",
+    "source_pdf": "HRQ JSMU PAST PAPER MCQs.pdf",
+    "orig_id": "jsmu_120"
+  },
+  {
+    "id": "bio_0341",
+    "subject": "Biology",
+    "topic": "Variety of Life & Microbiology",
+    "question": "The incubation period of Plasmodium is about what?",
+    "options": [
+      "6 months",
+      "10 hours",
+      "1 day",
+      "14 days"
+    ],
+    "correct_answer": "14 days",
+    "explanation": "Plasmodium malaria incubation is commonly about 14 days.",
+    "source_pdf": "HRQ JSMU PAST PAPER MCQs.pdf",
+    "orig_id": "jsmu_122"
+  },
+  {
+    "id": "bio_0342",
+    "subject": "Biology",
+    "topic": "Genetics & Inheritance",
+    "question": "The basic unit of nucleic acid is what?",
+    "options": [
+      "Amino acid",
+      "Fatty acid",
+      "Nucleoside",
+      "Nucleotide"
+    ],
+    "correct_answer": "Nucleotide",
+    "explanation": "Nucleic acids are polymers of nucleotides.",
+    "source_pdf": "HRQ JSMU PAST PAPER MCQs.pdf",
+    "orig_id": "jsmu_123"
+  },
+  {
+    "id": "bio_0343",
+    "subject": "Biology",
+    "topic": "Bioenergetics",
+    "question": "The end product of glycolysis is what?",
+    "options": [
+      "Acetyl-CoA",
+      "Citrate",
+      "Pyruvate",
+      "CO2"
+    ],
+    "correct_answer": "Pyruvate",
+    "explanation": "Glycolysis converts glucose to pyruvate.",
+    "source_pdf": "HRQ JSMU PAST PAPER MCQs.pdf",
+    "orig_id": "jsmu_126"
+  },
+  {
+    "id": "bio_0344",
+    "subject": "Biology",
+    "topic": "Bioenergetics",
+    "question": "Cellular respiration is an ____ process.",
+    "options": [
+      "Photosynthetic",
+      "Reversible only",
+      "Catabolic/exergonic",
+      "Anabolic/endergonic"
+    ],
+    "correct_answer": "Catabolic/exergonic",
+    "explanation": "Cellular respiration breaks down nutrients and releases energy.",
+    "source_pdf": "HRQ JSMU PAST PAPER MCQs.pdf",
+    "orig_id": "jsmu_127"
+  },
+  {
+    "id": "bio_0345",
+    "subject": "Biology",
+    "topic": "Genetics & Inheritance",
+    "question": "In sickle cell anemia, hemoglobin differs because of a missing/changed what?",
+    "options": [
+      "Carbohydrate",
+      "Amino acid only",
+      "Protein only",
+      "Gene mutation"
+    ],
+    "correct_answer": "Gene mutation",
+    "explanation": "Sickle cell anemia is caused by a point mutation in the beta-globin gene.",
+    "source_pdf": "HRQ JSMU PAST PAPER MCQs.pdf",
+    "orig_id": "jsmu_128"
+  },
+  {
+    "id": "bio_0346",
+    "subject": "Biology",
+    "topic": "Cell Structure & Function",
+    "question": "Peroxisomes contain which enzyme?",
+    "options": [
+      "DNA polymerase",
+      "Lipase",
+      "Catalase",
+      "Amylase"
+    ],
+    "correct_answer": "Catalase",
+    "explanation": "Peroxisomes contain catalase to break down hydrogen peroxide.",
+    "source_pdf": "HRQ JSMU PAST PAPER MCQs.pdf",
+    "orig_id": "jsmu_129"
+  },
+  {
+    "id": "bio_0347",
+    "subject": "Biology",
+    "topic": "Human Physiology: Reproductive System",
+    "question": "Sperm are stored in which structure?",
+    "options": [
+      "Epididymis",
+      "Urethra",
+      "Prostate",
+      "Seminal vesicle"
+    ],
+    "correct_answer": "Epididymis",
+    "explanation": "Sperm mature and are stored in the epididymis.",
+    "source_pdf": "HRQ JSMU PAST PAPER MCQs.pdf",
+    "orig_id": "jsmu_130"
+  },
+  {
+    "id": "bio_0348",
+    "subject": "Biology",
+    "topic": "Cell Structure & Function",
+    "question": "If centrioles are absent in a cell, what will happen?",
+    "options": [
+      "Spindle formation/cell division is abnormal",
+      "Photosynthesis stops",
+      "No effect",
+      "Protein digestion stops"
+    ],
+    "correct_answer": "Spindle formation/cell division is abnormal",
+    "explanation": "Centrioles organize spindle fibers in animal cell division.",
+    "source_pdf": "HRQ JSMU PAST PAPER MCQs.pdf",
+    "orig_id": "jsmu_131"
+  },
+  {
+    "id": "bio_0349",
+    "subject": "Biology",
+    "topic": "Bioenergetics",
+    "question": "If 1 pyruvic acid enters the Krebs cycle, how many NADH molecules are produced?",
+    "options": [
+      "1 NADH",
+      "2 NADH",
+      "6 NADH",
+      "4 NADH"
+    ],
+    "correct_answer": "4 NADH",
+    "explanation": "Per pyruvate, Krebs cycle yields 4 NADH, 1 FADH2, and 1 GTP.",
+    "source_pdf": "HRQ JSMU PAST PAPER MCQs.pdf",
+    "orig_id": "jsmu_132"
+  },
+  {
+    "id": "bio_0350",
+    "subject": "Biology",
+    "topic": "Variety of Life & Microbiology",
+    "question": "Sponges belong to which phylum?",
+    "options": [
+      "Platyhelminthes",
+      "Annelida",
+      "Cnidaria",
+      "Porifera"
+    ],
+    "correct_answer": "Porifera",
+    "explanation": "Sponges are members of phylum Porifera.",
+    "source_pdf": "HRQ JSMU PAST PAPER MCQs.pdf",
+    "orig_id": "jsmu_133"
+  },
+  {
+    "id": "bio_0351",
+    "subject": "Biology",
+    "topic": "Genetics & Inheritance",
+    "question": "How many chromosomes are present in humans?",
+    "options": [
+      "44",
+      "48",
+      "46",
+      "23"
+    ],
+    "correct_answer": "46",
+    "explanation": "Human somatic cells contain 46 chromosomes (23 pairs).",
+    "source_pdf": "HRQ JSMU PAST PAPER MCQs.pdf",
+    "orig_id": "jsmu_134"
+  },
+  {
+    "id": "bio_0352",
+    "subject": "Biology",
+    "topic": "Biological Molecules & Enzymes",
+    "question": "Which element follows carbon, hydrogen, and oxygen in proteins?",
+    "options": [
+      "Nitrogen",
+      "Sulfur only",
+      "Phosphorus",
+      "Iron"
+    ],
+    "correct_answer": "Nitrogen",
+    "explanation": "Proteins contain C, H, O, and N; many also contain S.",
+    "source_pdf": "HRQ JSMU PAST PAPER MCQs.pdf",
+    "orig_id": "jsmu_146"
+  },
+  {
+    "id": "bio_0353",
+    "subject": "Biology",
+    "topic": "Cell Structure & Function",
+    "question": "Percentage of carbon in protoplasm is about what?",
+    "options": [
+      "65%",
+      "50%",
+      "18%",
+      "1%"
+    ],
+    "correct_answer": "18%",
+    "explanation": "Carbon makes up about 18% of protoplasm/human body mass.",
+    "source_pdf": "HRQ JSMU PAST PAPER MCQs.pdf",
+    "orig_id": "jsmu_147"
+  },
+  {
+    "id": "bio_0354",
+    "subject": "Biology",
+    "topic": "Biological Molecules & Enzymes",
+    "question": "Which enzyme converts RNA into DNA?",
+    "options": [
+      "Ligase",
+      "RNA polymerase",
+      "DNA polymerase",
+      "Reverse transcriptase"
+    ],
+    "correct_answer": "Reverse transcriptase",
+    "explanation": "Reverse transcriptase synthesizes DNA from an RNA template.",
+    "source_pdf": "HRQ JSMU PAST PAPER MCQs.pdf",
+    "orig_id": "jsmu_149"
   }
 ]
