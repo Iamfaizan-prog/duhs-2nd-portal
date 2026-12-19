@@ -52,6 +52,7 @@
   },
   {
     "id": "eng_0004",
+    "orig_id": "jsmu_145",
     "subject": "English",
     "topic": "Prepositions & Articles",
     "question": "English section included questions on articles, prepositions, and missing phrases. Which type of question is this?",
@@ -64,6 +65,927 @@
     "correct_answer": "Fill in the correct article/preposition",
     "explanation": "The paper tested article and preposition usage in sentences.",
     "source_pdf": "HRQ JSMU PAST PAPER MCQs.pdf",
-    "orig_id": "jsmu_145"
+    "tags": []
+  },
+  {
+    "id": "eng_0005",
+    "orig_id": "Q1",
+    "subject": "English",
+    "topic": "Synonyms & Antonyms",
+    "question": "Choose the correct synonym of Diligent:",
+    "options": [
+      "Lazy",
+      "Hard-working",
+      "Careless",
+      "Rude"
+    ],
+    "correct_answer": "Hard-working",
+    "explanation": "\"Diligent\" means showing care and conscientiousness in one's work; therefore, \"hard-working\" is its direct synonym.",
+    "source_pdf": "JSMU Entrance Test Question Bank.pdf",
+    "tags": [
+      "inferred"
+    ]
+  },
+  {
+    "id": "eng_0006",
+    "orig_id": "Q2",
+    "subject": "English",
+    "topic": "Synonyms & Antonyms",
+    "question": "Choose the correct antonym of Transparent:",
+    "options": [
+      "Clear",
+      "Opaque",
+      "Bright",
+      "Visible"
+    ],
+    "correct_answer": "Opaque",
+    "explanation": "\"Transparent\" describes an object allowing light to pass through clearly, whereas \"opaque\" refers to an object that blocks light.",
+    "source_pdf": "JSMU Entrance Test Question Bank.pdf",
+    "tags": [
+      "inferred"
+    ]
+  },
+  {
+    "id": "eng_0007",
+    "orig_id": "Q3",
+    "subject": "English",
+    "topic": "Prepositions & Articles",
+    "question": "Fill in the blank: He has been living in Karachi _____ 2018.",
+    "options": [
+      "for",
+      "since",
+      "from",
+      "by"
+    ],
+    "correct_answer": "since",
+    "explanation": "\"Since\" is used with the present perfect continuous tense to specify a particular starting point in time.",
+    "source_pdf": "JSMU Entrance Test Question Bank.pdf",
+    "tags": [
+      "inferred"
+    ]
+  },
+  {
+    "id": "eng_0008",
+    "orig_id": "Q4",
+    "subject": "English",
+    "topic": "Spelling",
+    "question": "Choose the correctly spelled word:",
+    "options": [
+      "Necessary",
+      "Neccessary",
+      "Necesary",
+      "Neccesary"
+    ],
+    "correct_answer": "Necessary",
+    "explanation": "The word \"Necessary\" is correctly spelled with a single 'c' and double 's'.",
+    "source_pdf": "JSMU Entrance Test Question Bank.pdf",
+    "tags": [
+      "inferred"
+    ]
+  },
+  {
+    "id": "eng_0009",
+    "orig_id": "Q5",
+    "subject": "English",
+    "topic": "Grammar",
+    "question": "Identify the grammatically correct sentence:",
+    "options": [
+      "Each of the boys have a pen.",
+      "Each of the boys has a pen.",
+      "Each of the boys are having a pen.",
+      "Each boys has a pen."
+    ],
+    "correct_answer": "Each of the boys has a pen.",
+    "explanation": "\"Each\" is a singular indefinite pronoun requiring the singular verb \"has.\"",
+    "source_pdf": "JSMU Entrance Test Question Bank.pdf",
+    "tags": [
+      "inferred"
+    ]
+  },
+  {
+    "id": "eng_0010",
+    "orig_id": "Q6",
+    "subject": "English",
+    "topic": "Narration",
+    "question": "Change into indirect speech: She said, \"I am going to the library.\"",
+    "options": [
+      "She said that she is going to the library.",
+      "She said that she was going to the library.",
+      "She said that I was going to the library.",
+      "She said she goes to the library."
+    ],
+    "correct_answer": "She said that she was going to the library.",
+    "explanation": "In indirect speech reported in the past, present continuous tense shifts to past continuous (\"was going\") and pronoun changes to \"she.\"",
+    "source_pdf": "JSMU Entrance Test Question Bank.pdf",
+    "tags": [
+      "inferred"
+    ]
+  },
+  {
+    "id": "eng_0011",
+    "orig_id": "Q7",
+    "subject": "English",
+    "topic": "Prepositions & Articles",
+    "question": "Choose the correct preposition: The book is lying _____ the table.",
+    "options": [
+      "in",
+      "on",
+      "into",
+      "of"
+    ],
+    "correct_answer": "on",
+    "explanation": "\"On\" denotes physical resting contact upon a horizontal upper surface.",
+    "source_pdf": "JSMU Entrance Test Question Bank.pdf",
+    "tags": [
+      "inferred"
+    ]
+  },
+  {
+    "id": "eng_0012",
+    "orig_id": "Q8",
+    "subject": "English",
+    "topic": "Idioms",
+    "question": "What is the meaning of the idiom \"break a leg\"?",
+    "options": [
+      "To get injured",
+      "Good luck",
+      "To run away",
+      "To give up"
+    ],
+    "correct_answer": "Good luck",
+    "explanation": "\"Break a leg\" is an idiomatic theater expression used to wish someone good luck before a performance.",
+    "source_pdf": "JSMU Entrance Test Question Bank.pdf",
+    "tags": [
+      "inferred"
+    ]
+  },
+  {
+    "id": "eng_0013",
+    "orig_id": "Q9",
+    "subject": "English",
+    "topic": "Parts of Speech",
+    "question": "Identify the adjective in the sentence: \"The brave nurse helped the patient.\"",
+    "options": [
+      "nurse",
+      "brave",
+      "helped",
+      "patient"
+    ],
+    "correct_answer": "brave",
+    "explanation": "\"Brave\" is an adjective attributing a descriptive quality to the noun \"nurse.\"",
+    "source_pdf": "JSMU Entrance Test Question Bank.pdf",
+    "tags": [
+      "inferred"
+    ]
+  },
+  {
+    "id": "eng_0014",
+    "orig_id": "Q10",
+    "subject": "English",
+    "topic": "Conditionals",
+    "question": "Fill in the blank: Unless you _____ hard, you will not succeed.",
+    "options": [
+      "work",
+      "worked",
+      "will work",
+      "working"
+    ],
+    "correct_answer": "work",
+    "explanation": "In a first conditional clause introduced by \"unless\", the simple present tense (\"work\") expresses future conditions.",
+    "source_pdf": "JSMU Entrance Test Question Bank.pdf",
+    "tags": [
+      "inferred"
+    ]
+  },
+  {
+    "id": "eng_0015",
+    "orig_id": "Q11",
+    "subject": "English",
+    "topic": "Synonyms & Antonyms",
+    "question": "FORBID:",
+    "options": [
+      "Prohibit",
+      "Chide",
+      "Permit",
+      "Constraint"
+    ],
+    "correct_answer": "Prohibit",
+    "explanation": "\"Forbid\" means to disallow or command someone not to do something, matching \"Prohibit\".",
+    "source_pdf": "JSMU Entrance Test Question Bank.pdf",
+    "tags": [
+      "verified"
+    ]
+  },
+  {
+    "id": "eng_0016",
+    "orig_id": "Q12",
+    "subject": "English",
+    "topic": "Synonyms & Antonyms",
+    "question": "SHABBY:",
+    "options": [
+      "Organized",
+      "Untidy",
+      "Reluctant",
+      "Sensible"
+    ],
+    "correct_answer": "Untidy",
+    "explanation": "\"Shabby\" denotes being in a worn out, disheveled, or untidy condition.",
+    "source_pdf": "JSMU Entrance Test Question Bank.pdf",
+    "tags": [
+      "verified"
+    ]
+  },
+  {
+    "id": "eng_0017",
+    "orig_id": "Q13",
+    "subject": "English",
+    "topic": "Error Spotting",
+    "question": "Identify the error: CHECK STEM: TRUNCATED CONTEXT",
+    "options": [
+      "It's",
+      "Go",
+      "Besides",
+      "Beginning",
+      "No error"
+    ],
+    "correct_answer": "Beginning",
+    "explanation": "Official key verified as D from source past paper exam key.",
+    "source_pdf": "JSMU Entrance Test Question Bank.pdf",
+    "tags": [
+      "verified",
+      "truncated_stem"
+    ]
+  },
+  {
+    "id": "eng_0018",
+    "orig_id": "Q14",
+    "subject": "English",
+    "topic": "Error Spotting",
+    "question": "Identify the error: CHECK STEM: TRUNCATED CONTEXT",
+    "options": [
+      "The guests",
+      "Broke",
+      "Glass",
+      "At",
+      "No error"
+    ],
+    "correct_answer": "Broke",
+    "explanation": "Official key verified as B from source past paper exam key.",
+    "source_pdf": "JSMU Entrance Test Question Bank.pdf",
+    "tags": [
+      "verified",
+      "truncated_stem"
+    ]
+  },
+  {
+    "id": "eng_0019",
+    "orig_id": "Q15",
+    "subject": "English",
+    "topic": "Synonyms & Antonyms",
+    "question": "Choose the synonym of begin:",
+    "options": [
+      "End",
+      "Start",
+      "Stop",
+      "Delay"
+    ],
+    "correct_answer": "Start",
+    "explanation": "Both \"begin\" and \"start\" express commencing an action or process.",
+    "source_pdf": "JSMU Entrance Test Question Bank.pdf",
+    "tags": [
+      "verified"
+    ]
+  },
+  {
+    "id": "eng_0020",
+    "orig_id": "Q16",
+    "subject": "English",
+    "topic": "Synonyms & Antonyms",
+    "question": "Choose the synonym of brave:",
+    "options": [
+      "Fearful",
+      "Bold",
+      "Cowardly",
+      "Weak"
+    ],
+    "correct_answer": "Bold",
+    "explanation": "\"Bold\" means courageous and ready to face danger, directly synonymous with \"brave.\"",
+    "source_pdf": "JSMU Entrance Test Question Bank.pdf",
+    "tags": [
+      "verified"
+    ]
+  },
+  {
+    "id": "eng_0021",
+    "orig_id": "Q17",
+    "subject": "English",
+    "topic": "Synonyms & Antonyms",
+    "question": "Choose the antonym of strong:",
+    "options": [
+      "Powerful",
+      "Weak",
+      "Tall",
+      "Firm"
+    ],
+    "correct_answer": "Weak",
+    "explanation": "\"Weak\" is the diametrical opposite of \"strong\" in physical power or constitution.",
+    "source_pdf": "JSMU Entrance Test Question Bank.pdf",
+    "tags": [
+      "verified"
+    ]
+  },
+  {
+    "id": "eng_0022",
+    "orig_id": "Q18",
+    "subject": "English",
+    "topic": "Synonyms & Antonyms",
+    "question": "Choose the antonym of happy:",
+    "options": [
+      "Joyful",
+      "Cheerful",
+      "Sad",
+      "Glad"
+    ],
+    "correct_answer": "Sad",
+    "explanation": "\"Sad\" represents an emotional state of sorrow, opposite to \"happy.\"",
+    "source_pdf": "JSMU Entrance Test Question Bank.pdf",
+    "tags": [
+      "verified"
+    ]
+  },
+  {
+    "id": "eng_0023",
+    "orig_id": "Q19",
+    "subject": "English",
+    "topic": "Punctuation",
+    "question": "Correctly punctuated sentence:",
+    "options": [
+      "he is a doctor.",
+      "He is a Doctor.",
+      "He is a doctor.",
+      "he Is a Doctor."
+    ],
+    "correct_answer": "He is a doctor.",
+    "explanation": "Proper sentence capitalization begins with an uppercase letter, ends with a period, and keeps common nouns like \"doctor\" in lowercase.",
+    "source_pdf": "JSMU Entrance Test Question Bank.pdf",
+    "tags": [
+      "verified"
+    ]
+  },
+  {
+    "id": "eng_0024",
+    "orig_id": "Q20",
+    "subject": "English",
+    "topic": "Grammar",
+    "question": "Fill in the blank: \"She _____ going to school.\"",
+    "options": [
+      "are",
+      "is",
+      "am",
+      "were"
+    ],
+    "correct_answer": "is",
+    "explanation": "The singular third-person pronoun \"She\" takes the singular auxiliary verb \"is\".",
+    "source_pdf": "JSMU Entrance Test Question Bank.pdf",
+    "tags": [
+      "verified"
+    ]
+  },
+  {
+    "id": "eng_0025",
+    "orig_id": "Q21",
+    "subject": "English",
+    "topic": "Spelling",
+    "question": "Choose the correct spelling:",
+    "options": [
+      "Enviroment",
+      "Environment",
+      "Envaironment",
+      "Environmnt"
+    ],
+    "correct_answer": "Environment",
+    "explanation": "The word is spelled \"Environment\" with an 'n' following the letter 'o'.",
+    "source_pdf": "JSMU Entrance Test Question Bank.pdf",
+    "tags": [
+      "verified"
+    ]
+  },
+  {
+    "id": "eng_0026",
+    "orig_id": "Q22",
+    "subject": "English",
+    "topic": "Synonyms & Antonyms",
+    "question": "Choose the synonym of fast:",
+    "options": [
+      "Quick",
+      "Slow",
+      "Lazy",
+      "Dull"
+    ],
+    "correct_answer": "Quick",
+    "explanation": "\"Quick\" means moving with high speed, matching \"fast.\"",
+    "source_pdf": "JSMU Entrance Test Question Bank.pdf",
+    "tags": [
+      "verified"
+    ]
+  },
+  {
+    "id": "eng_0027",
+    "orig_id": "Q23",
+    "subject": "English",
+    "topic": "Synonyms & Antonyms",
+    "question": "Choose the antonym of hot:",
+    "options": [
+      "Warm",
+      "Cold",
+      "Dry",
+      "Wet"
+    ],
+    "correct_answer": "Cold",
+    "explanation": "\"Cold\" is the thermodynamic and sensory opposite of \"hot.\"",
+    "source_pdf": "JSMU Entrance Test Question Bank.pdf",
+    "tags": [
+      "verified"
+    ]
+  },
+  {
+    "id": "eng_0028",
+    "orig_id": "Q24",
+    "subject": "English",
+    "topic": "Prepositions & Articles",
+    "question": "\"The cat is _____ the table.\"",
+    "options": [
+      "on",
+      "at",
+      "in",
+      "into"
+    ],
+    "correct_answer": "on",
+    "explanation": "\"On\" indicates positioning upon the upper surface of an object.",
+    "source_pdf": "JSMU Entrance Test Question Bank.pdf",
+    "tags": [
+      "verified"
+    ]
+  },
+  {
+    "id": "eng_0029",
+    "orig_id": "Q25",
+    "subject": "English",
+    "topic": "Prepositions & Articles",
+    "question": "Choose the correct article: \"_____ apple a day keeps the doctor away.\"",
+    "options": [
+      "A",
+      "An",
+      "The",
+      "None"
+    ],
+    "correct_answer": "An",
+    "explanation": "Singular countable nouns beginning with a vowel sound (/ae/) require the article \"An.\"",
+    "source_pdf": "JSMU Entrance Test Question Bank.pdf",
+    "tags": [
+      "verified"
+    ]
+  },
+  {
+    "id": "eng_0030",
+    "orig_id": "Q26",
+    "subject": "English",
+    "topic": "Grammar",
+    "question": "Choose the correct verb form: \"He _____ his homework daily.\"",
+    "options": [
+      "do",
+      "did",
+      "does",
+      "doing"
+    ],
+    "correct_answer": "does",
+    "explanation": "Regular habitual actions (\"daily\") take the simple present third-person singular inflection (\"does\").",
+    "source_pdf": "JSMU Entrance Test Question Bank.pdf",
+    "tags": [
+      "verified"
+    ]
+  },
+  {
+    "id": "eng_0031",
+    "orig_id": "Q27",
+    "subject": "English",
+    "topic": "Grammar",
+    "question": "Plural of child is:",
+    "options": [
+      "Childs",
+      "Children",
+      "Childes",
+      "Childrens"
+    ],
+    "correct_answer": "Children",
+    "explanation": "\"Child\" follows an irregular pluralization pattern resulting in \"children.\"",
+    "source_pdf": "JSMU Entrance Test Question Bank.pdf",
+    "tags": [
+      "verified"
+    ]
+  },
+  {
+    "id": "eng_0032",
+    "orig_id": "Q28",
+    "subject": "English",
+    "topic": "Grammar",
+    "question": "Past tense of eat is:",
+    "options": [
+      "Eated",
+      "Eating",
+      "Ate",
+      "Eats"
+    ],
+    "correct_answer": "Ate",
+    "explanation": "\"Eat\" is an irregular strong verb with simple past tense form \"ate.\"",
+    "source_pdf": "JSMU Entrance Test Question Bank.pdf",
+    "tags": [
+      "verified"
+    ]
+  },
+  {
+    "id": "eng_0033",
+    "orig_id": "Q29",
+    "subject": "English",
+    "topic": "Prepositions & Articles",
+    "question": "Choose the correct preposition: \"She sat _____ the chair.\"",
+    "options": [
+      "in",
+      "on",
+      "at",
+      "over"
+    ],
+    "correct_answer": "on",
+    "explanation": "\"On\" is standard usage to describe resting one's weight upon a chair's seat.",
+    "source_pdf": "JSMU Entrance Test Question Bank.pdf",
+    "tags": [
+      "verified"
+    ]
+  },
+  {
+    "id": "eng_0034",
+    "orig_id": "Q30",
+    "subject": "English",
+    "topic": "Synonyms & Antonyms",
+    "question": "Choose the synonym of small:",
+    "options": [
+      "Tiny",
+      "Big",
+      "Large",
+      "Huge"
+    ],
+    "correct_answer": "Tiny",
+    "explanation": "\"Tiny\" denotes diminutive size, matching the definition of \"small.\"",
+    "source_pdf": "JSMU Entrance Test Question Bank.pdf",
+    "tags": [
+      "verified"
+    ]
+  },
+  {
+    "id": "eng_0035",
+    "orig_id": "Q31",
+    "subject": "English",
+    "topic": "Synonyms & Antonyms",
+    "question": "Choose the antonym of clean:",
+    "options": [
+      "Dirty",
+      "Clear",
+      "Neat",
+      "Pure"
+    ],
+    "correct_answer": "Dirty",
+    "explanation": "\"Dirty\" refers to being soiled or unwashed, opposite to \"clean.\"",
+    "source_pdf": "JSMU Entrance Test Question Bank.pdf",
+    "tags": [
+      "verified"
+    ]
+  },
+  {
+    "id": "eng_0036",
+    "orig_id": "Q32",
+    "subject": "English",
+    "topic": "Grammar",
+    "question": "Choose the correct sentence:",
+    "options": [
+      "he go to college.",
+      "He go to college.",
+      "He goes to college.",
+      "he goes to College."
+    ],
+    "correct_answer": "He goes to college.",
+    "explanation": "The sentence requires subject-verb agreement (\"He goes\"), uppercase sentence opening (\"He\"), and lowercase for the general noun \"college.\"",
+    "source_pdf": "JSMU Entrance Test Question Bank.pdf",
+    "tags": [
+      "verified"
+    ]
+  },
+  {
+    "id": "eng_0037",
+    "orig_id": "Q33",
+    "subject": "English",
+    "topic": "Synonyms & Antonyms",
+    "question": "Choose the synonym of angry:",
+    "options": [
+      "Happy",
+      "Calm",
+      "Furious",
+      "Relaxed"
+    ],
+    "correct_answer": "Furious",
+    "explanation": "\"Furious\" signifies intense displeasure and wrath, serving as a synonym for \"angry.\"",
+    "source_pdf": "JSMU Entrance Test Question Bank.pdf",
+    "tags": [
+      "verified"
+    ]
+  },
+  {
+    "id": "eng_0038",
+    "orig_id": "Q34",
+    "subject": "English",
+    "topic": "Synonyms & Antonyms",
+    "question": "Choose the antonym of difficult:",
+    "options": [
+      "Hard",
+      "Simple",
+      "Tough",
+      "Complex"
+    ],
+    "correct_answer": "Simple",
+    "explanation": "\"Simple\" denotes ease of comprehension or execution, opposite to \"difficult.\"",
+    "source_pdf": "JSMU Entrance Test Question Bank.pdf",
+    "tags": [
+      "verified"
+    ]
+  },
+  {
+    "id": "eng_0039",
+    "orig_id": "Q35",
+    "subject": "English",
+    "topic": "Synonyms & Antonyms",
+    "question": "Awful (antonym):",
+    "options": [
+      "Terrible",
+      "Pleasant",
+      "Disgusting",
+      "Bad"
+    ],
+    "correct_answer": "Pleasant",
+    "explanation": "\"Awful\" denotes something overwhelmingly bad or unpleasant; its opposite is \"pleasant.\"",
+    "source_pdf": "JSMU Entrance Test Question Bank.pdf",
+    "tags": [
+      "verified",
+      "duplicate"
+    ]
+  },
+  {
+    "id": "eng_0040",
+    "orig_id": "Q36",
+    "subject": "English",
+    "topic": "Synonyms & Antonyms",
+    "question": "Vigilant (synonym):",
+    "options": [
+      "Lazy",
+      "Watchful",
+      "Sleepy",
+      "Calm"
+    ],
+    "correct_answer": "Watchful",
+    "explanation": "\"Vigilant\" refers to keeping careful watch for difficulties or danger, identical to \"watchful.\"",
+    "source_pdf": "JSMU Entrance Test Question Bank.pdf",
+    "tags": [
+      "verified",
+      "duplicate"
+    ]
+  },
+  {
+    "id": "eng_0041",
+    "orig_id": "Q37",
+    "subject": "English",
+    "topic": "Synonyms & Antonyms",
+    "question": "Amateur (synonym):",
+    "options": [
+      "Beginner",
+      "Expert",
+      "Professional",
+      "Scholar"
+    ],
+    "correct_answer": "Beginner",
+    "explanation": "An \"amateur\" is a novice or non-professional engaging in an activity for enjoyment, equivalent to \"beginner.\"",
+    "source_pdf": "JSMU Entrance Test Question Bank.pdf",
+    "tags": [
+      "verified",
+      "duplicate"
+    ]
+  },
+  {
+    "id": "gk_0001",
+    "orig_id": "Q38",
+    "subject": "General Knowledge",
+    "topic": "Geography",
+    "question": "What is the capital of Pakistan?",
+    "options": [
+      "Lahore",
+      "Karachi",
+      "Islamabad",
+      "Peshawar"
+    ],
+    "correct_answer": "Islamabad",
+    "explanation": "Islamabad was established as the federal capital of Pakistan in the 1960s, succeeding Karachi.",
+    "source_pdf": "JSMU Entrance Test Question Bank.pdf",
+    "tags": [
+      "inferred"
+    ]
+  },
+  {
+    "id": "gk_0002",
+    "orig_id": "Q39",
+    "subject": "General Knowledge",
+    "topic": "Geography",
+    "question": "Which is the largest continent in the world by land area?",
+    "options": [
+      "Africa",
+      "Europe",
+      "Asia",
+      "North America"
+    ],
+    "correct_answer": "Asia",
+    "explanation": "Asia spans roughly 44.58 million square kilometers, making it the largest continent on Earth.",
+    "source_pdf": "JSMU Entrance Test Question Bank.pdf",
+    "tags": [
+      "inferred"
+    ]
+  },
+  {
+    "id": "gk_0003",
+    "orig_id": "Q40",
+    "subject": "General Knowledge",
+    "topic": "History",
+    "question": "Who is the founder of Pakistan?",
+    "options": [
+      "Allama Iqbal",
+      "Quaid-e-Azam Muhammad Ali Jinnah",
+      "Liaquat Ali Khan",
+      "Sir Syed Ahmed Khan"
+    ],
+    "correct_answer": "Quaid-e-Azam Muhammad Ali Jinnah",
+    "explanation": "Quaid-e-Azam Muhammad Ali Jinnah led the Pakistan Movement, successfully creating Pakistan on 14 August 1947.",
+    "source_pdf": "JSMU Entrance Test Question Bank.pdf",
+    "tags": [
+      "inferred"
+    ]
+  },
+  {
+    "id": "gk_0004",
+    "orig_id": "Q41",
+    "subject": "General Knowledge",
+    "topic": "Geography",
+    "question": "Which is the largest ocean on Earth?",
+    "options": [
+      "Atlantic Ocean",
+      "Indian Ocean",
+      "Pacific Ocean",
+      "Arctic Ocean"
+    ],
+    "correct_answer": "Pacific Ocean",
+    "explanation": "The Pacific Ocean covers over 30% of Earth's total surface area, surpassing all other ocean basins.",
+    "source_pdf": "JSMU Entrance Test Question Bank.pdf",
+    "tags": [
+      "inferred"
+    ]
+  },
+  {
+    "id": "gk_0005",
+    "orig_id": "Q42",
+    "subject": "General Knowledge",
+    "topic": "Geography",
+    "question": "How many provinces are there in Pakistan?",
+    "options": [
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "correct_answer": "4",
+    "explanation": "Pakistan comprises four administrative provinces: Punjab, Sindh, Khyber Pakhtunkhwa, and Balochistan.",
+    "source_pdf": "JSMU Entrance Test Question Bank.pdf",
+    "tags": [
+      "inferred"
+    ]
+  },
+  {
+    "id": "math_0001",
+    "orig_id": "Q43",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "question": "If 3x - 5 = 10, then the value of x is:",
+    "options": [
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "correct_answer": "5",
+    "explanation": "Adding 5 gives 3x = 15; dividing both sides by 3 yields x = 5.",
+    "source_pdf": "JSMU Entrance Test Question Bank.pdf",
+    "tags": [
+      "inferred"
+    ]
+  },
+  {
+    "id": "math_0002",
+    "orig_id": "Q44",
+    "subject": "Mathematics",
+    "topic": "Geometry",
+    "question": "The area of a circle with radius r is given by:",
+    "options": [
+      "2 * pi * r",
+      "pi * r^2",
+      "pi * r",
+      "4 * pi * r^2"
+    ],
+    "correct_answer": "pi * r^2",
+    "explanation": "The geometric formula for the area enclosed within a circle of radius r is A = pi * r^2.",
+    "source_pdf": "JSMU Entrance Test Question Bank.pdf",
+    "tags": [
+      "inferred"
+    ]
+  },
+  {
+    "id": "math_0003",
+    "orig_id": "Q45",
+    "subject": "Mathematics",
+    "topic": "Trigonometry",
+    "question": "What is the value of sin(90°)?",
+    "options": [
+      "0",
+      "1/2",
+      "1",
+      "-1"
+    ],
+    "correct_answer": "1",
+    "explanation": "On the unit trigonometric circle, the y-coordinate at 90° is precisely 1.",
+    "source_pdf": "JSMU Entrance Test Question Bank.pdf",
+    "tags": [
+      "inferred"
+    ]
+  },
+  {
+    "id": "math_0004",
+    "orig_id": "Q46",
+    "subject": "Mathematics",
+    "topic": "Calculus",
+    "question": "What is the derivative of x^3 with respect to x?",
+    "options": [
+      "x^2",
+      "2x^2",
+      "3x^2",
+      "3x^3"
+    ],
+    "correct_answer": "3x^2",
+    "explanation": "Applying the calculus power rule d/dx[x^n] = n * x^(n-1) gives 3x^2.",
+    "source_pdf": "JSMU Entrance Test Question Bank.pdf",
+    "tags": [
+      "inferred"
+    ]
+  },
+  {
+    "id": "math_0005",
+    "orig_id": "Q47",
+    "subject": "Mathematics",
+    "topic": "Probability",
+    "question": "If a coin is tossed once, what is the probability of getting a head?",
+    "options": [
+      "1/4",
+      "1/2",
+      "1/3",
+      "1"
+    ],
+    "correct_answer": "1/2",
+    "explanation": "There is 1 favorable outcome (head) out of 2 equiprobable possibilities (heads, tails), resulting in 1/2.",
+    "source_pdf": "JSMU Entrance Test Question Bank.pdf",
+    "tags": [
+      "inferred"
+    ]
+  },
+  {
+    "id": "math_0006",
+    "orig_id": "Q48",
+    "subject": "Mathematics",
+    "topic": "Geometry",
+    "question": "Rectangular has how many sides?",
+    "options": [
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "correct_answer": "4",
+    "explanation": "A rectangle is a four-sided polygon (quadrilateral) with four right interior angles.",
+    "source_pdf": "JSMU Entrance Test Question Bank.pdf",
+    "tags": [
+      "verified"
+    ]
   }
 ]
+
+
